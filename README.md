@@ -32,6 +32,24 @@ Run `scripts\setup.cmd` again and check that it finishes successfully. Then run 
 
 If Uvicorn reports that port 3000 is already in use, set `ADDA_PORT=3001` in `.env`, start again and open [http://127.0.0.1:3001](http://127.0.0.1:3001). If the correct address still fails, check the first red error in **F12 → Console** or the first failed `/assets/` request in **Network**.
 
+## Test from a phone or another network with Cloudflare
+
+After setup, install Cloudflare's tunnel client once in Windows Command Prompt.
+
+~~~bat
+winget install --id Cloudflare.cloudflared -e
+~~~
+
+Reopen Command Prompt in the project folder and run the following command.
+
+~~~bat
+scripts\cloudflare-test.cmd
+~~~
+
+Open the printed HTTPS link ending in `trycloudflare.com` on any internet-connected device. Sign in as **tester** with the random password printed in the same terminal. The link is public, and Cloudflare handles the HTTPS traffic. Keep credentials private and use only sample data. On a work laptop, use this only if your company permits public tunnels.
+
+Keep the laptop awake and the window open. Ctrl+C ends sharing and discards the temporary database. Each launch creates a new link and login. Devices using the same login share test progress. Your usual localhost app and database stay separate. No domain, Cloudflare account or inbound firewall rule is needed. If a Cloudflare configuration file is already present, Quick Tunnels may be unavailable on that profile.
+
 ## Upgrade an existing installation
 
 Stop the server with Ctrl+C. In the existing checkout run the following commands one at a time. Confirm the backup succeeded before updating. Keep your database and existing administrator account.
