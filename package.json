@@ -1,0 +1,32 @@
+{
+  "name": "ai-expert-adda",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python tools/import_content.py && tsc --noEmit && vite build",
+    "dev": "vite",
+    "test:math": "node --test --test-isolation=none --import tsx tests/math.test.ts",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.2.8",
+    "@fontsource-variable/plus-jakarta-sans": "5.2.8",
+    "jstat": "1.9.6",
+    "katex": "0.16.33",
+    "lucide-react": "0.468.0",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "react-markdown": "10.1.0",
+    "rehype-katex": "7.0.1",
+    "remark-gfm": "4.0.1",
+    "remark-math": "6.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "playwright": "^1.58.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.0",
+    "vite": "^7.0.0"
+  }
+}

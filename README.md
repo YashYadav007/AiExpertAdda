@@ -1,0 +1,71 @@
+# AI Expert Adda
+
+Because AI experts aren’t born. They’re trained.
+
+AI Expert Adda is a locally hosted study space for colleagues preparing for the Workera AI Expert examination. Core 1 includes the 20-skill **Statistical Thinking and Applications Fundamentals** module in English and Hinglish, with worked examples, reveal-answer checks, interactive labs, personal notes, bookmarks and reading progress.
+
+![English Statistics lesson](screenshots/03-lesson-english-1920.png)
+
+## Start on Windows
+
+Install Python 3.12 with the Python launcher and Node.js 22.12 or later. Extract or clone the repository into a writable local folder on an NTFS volume. From Command Prompt in the project root, run:
+
+```bat
+scripts\setup.cmd
+scripts\create-admin.cmd adda-admin "Site Administrator"
+scripts\start.cmd
+```
+
+Enter and confirm a unique administrator password when prompted. The minimum length is 12 characters. Open [http://127.0.0.1:3000](http://127.0.0.1:3000) and sign in. Open **Administration** using the settings icon, then create an individual student account for each colleague.
+
+The server runs in the startup terminal. Press **Ctrl+C** for a graceful shutdown. From a second Command Prompt, `scripts\stop.cmd` stops the process recorded by the startup script. Restart with `scripts\start.cmd`.
+
+Setup needs access to the approved Python and npm package registries. After setup, the application serves the compiled frontend, API, guide and fonts from the same machine and works without any external service.
+
+## Backup on Windows
+
+Run `scripts\backup.cmd` to create a timestamped SQLite snapshot under `backups\`. You may pass a new destination path as the first argument. Protect backups with the same access controls as the live database.
+
+To verify and restore a backup, stop the app and restore into a fresh filename:
+
+```bat
+.venv\Scripts\python.exe -m backend.manage restore backups\your-backup.sqlite3 data\restored.sqlite3
+```
+
+Set `ADDA_DB=data/restored.sqlite3` in `.env` and start the app. The restored database keeps the saved accounts and progress. Existing sessions are revoked during restore. This procedure preserves the previous database file.
+
+## Company network deployment
+
+Use loopback for initial setup. For colleague access, obtain company approval for the listener, firewall scope, TLS certificate and storage location. Use the internal hostname or IP covered by the certificate. Put the certificate and private key in an approved location, grant the service account access, and set these values in `.env`:
+
+```dotenv
+ADDA_HOST=0.0.0.0
+ADDA_PORT=3000
+ADDA_SECURE_COOKIE=1
+ADDA_TLS_CERT=C:/approved/adda-cert.pem
+ADDA_TLS_KEY=C:/approved/adda-key.pem
+```
+
+Start the app and verify `https://<internal-hostname>:3000/` locally and from an authorized colleague’s computer. Restrict inbound TCP access to the approved network and keep the laptop awake while serving. Use OS access controls for the application directory, database, TLS key and backups. Each colleague needs an individual app account.
+
+## Source material
+
+The Hinglish file is preserved byte-for-byte from the source repository. The supplied repository and workspace attachments did not contain the original English README, so the English Markdown is a **derived English companion**. It follows the same skill identifiers, explanations, equations, worked examples and checks. Practice material carries no claim of official Workera exam-question coverage. [Hinglish source](https://github.com/YashYadav007/DOCUMENTAISTUDY/blob/main/Statistical_Thinking_Fundamentals_Hinglish.md)
+
+## Development and verification
+
+Run `npm ci`, install `requirements.txt` in the active Python environment, and run `npm run build`. The FastAPI server serves `dist` after a successful production build. The frontend build also invokes the curriculum importer.
+
+Install `httpx==0.28.1` for the backend suite, and install Chromium for browser QA with `npx playwright install chromium`. To use a compatible installed browser, set `CHROMIUM_PATH` to its executable. Set `ADDA_SCREENSHOTS=1` before the browser suite to update the screenshot inventory.
+
+```text
+python -m unittest discover -s tests -p "test_*.py"
+npm run test:math
+npm run test:browser
+```
+
+See [architecture](ARCHITECTURE.md), [project state](PROJECT_STATE.md) and [handover](HANDOVER.md).
+
+## Captured views
+
+See [screenshots](screenshots/) for the login, homepage, English lesson, Hinglish Bayes lab, hypothesis lab and mobile layouts.

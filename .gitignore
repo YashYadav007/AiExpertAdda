@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+.env
+data/
+backups/
+__pycache__/
+*.sqlite*
+*.pid
+src/content.generated.json
+
+backend/content.generated.json
