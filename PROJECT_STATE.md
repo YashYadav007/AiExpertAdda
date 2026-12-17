@@ -30,4 +30,4 @@ The English guide is a derived companion. Labs use shared English control labels
 
 The final Linux production build passed. Five backend/import tests cover authentication, CSRF, authorization, record isolation, reset/deactivation/revocation, throttling, importer validation and backup restoration. Five numerical test groups check examples from the guide. Chromium passes the end-to-end suite and inspects both language variants for all 20 skills, plus responsive captures at 1920×1080, 1366×768 and 390×844. Reviewable screenshots are in `screenshots/`.
 
-GitHub rejected private repository creation for the connected integration with HTTP 403. The handover ZIP is available from the task workspace.
+The project repository is [YashYadav007/AiExpertAdda](https://github.com/YashYadav007/AiExpertAdda). The handover ZIP is also available from the task workspace.
