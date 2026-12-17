@@ -1,3 +1,4 @@
+import mimetypes
 import os
 import secrets
 import sqlite3
@@ -194,4 +195,7 @@ def change_user(user_id: int,body: Change,admin=Depends(administrator)):
     return {"ok":True}
 
 if (ROOT / "dist").is_dir():
+    # Windows registry associations can override Python's default MIME types.
+    mimetypes.add_type("text/javascript", ".js")
+    mimetypes.add_type("text/css", ".css")
     app.mount("/", StaticFiles(directory=ROOT/"dist",html=True),name="frontend")

@@ -26,6 +26,12 @@ On subsequent runs, open Command Prompt in the project folder and run `scripts\s
 
 Setup needs access to the approved Python and npm package registries. After setup, the application serves the compiled frontend, API, guide and fonts from the same machine and works without any external service.
 
+### If the page is blank
+
+Run `scripts\setup.cmd` again and check that it finishes successfully. Then run `scripts\start.cmd` and leave that terminal open. Wait for Uvicorn to print its listening address, then open that address in Chrome or Edge. The default is [http://127.0.0.1:3000](http://127.0.0.1:3000). The startup script serves both the page and its API. Opening `index.html` directly or serving the source folder with Live Server skips that startup path.
+
+If Uvicorn reports that port 3000 is already in use, set `ADDA_PORT=3001` in `.env`, start again and open [http://127.0.0.1:3001](http://127.0.0.1:3001). If the correct address still fails, check the first red error in **F12 → Console** or the first failed `/assets/` request in **Network**.
+
 ## Backup on Windows
 
 Run `scripts\backup.cmd` to create a timestamped SQLite snapshot under `backups\`. You may pass a new destination path as the first argument. Protect backups with the same access controls as the live database.

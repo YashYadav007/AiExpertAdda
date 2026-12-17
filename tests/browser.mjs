@@ -32,8 +32,8 @@ with database() as db:
 const server = spawn(
   python,
   [
-    "-m",
-    "uvicorn",
+    "-c",
+    "import mimetypes, runpy; mimetypes.add_type('text/plain', '.js'); runpy.run_module('uvicorn', run_name='__main__')",
     "backend.main:app",
     "--port",
     "3107",
@@ -65,6 +65,13 @@ try {
     executablePath: process.env.CHROMIUM_PATH || undefined,
     args: ["--no-sandbox"],
   });
+  const missingScript = await browser.newPage();
+  await missingScript.route("**/assets/*.js", (route) => route.abort());
+  await missingScript.goto(url);
+  await missingScript.getByText("The app has not loaded yet.").waitFor({
+    timeout: 8000,
+  });
+  await missingScript.close();
   const page = await browser.newPage({
     viewport: { width: 1920, height: 1080 },
   });
@@ -90,6 +97,13 @@ try {
       });
   }
   await page.goto(url);
+  const moduleScript = await page
+    .locator('script[type="module"][src]')
+    .getAttribute("src");
+  assert.ok(moduleScript);
+  const moduleResponse = await page.request.get(new URL(moduleScript, url).href);
+  assert.equal(moduleResponse.status(), 200);
+  assert.match(moduleResponse.headers()["content-type"], /^text\/javascript\b/);
   await page.getByRole("button", { name: "Sign up" }).click();
   await page
     .getByText("Nice try, future AI expert.", { exact: false })
