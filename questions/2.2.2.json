@@ -1,0 +1,1296 @@
+[
+  {
+    "id": 22201,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The figure shows repeated averages from a strongly right-skewed population. Which quantity has become more symmetric?",
+    "payload": {
+      "options": [
+        "Raw population values",
+        "Sampling distribution of the mean"
+      ],
+      "plot": {
+        "x": "Batch mean (n = 30)",
+        "y": "Batches",
+        "series": [
+          {
+            "points": [
+              [
+                0.05,
+                0
+              ],
+              [
+                0.15000000000000002,
+                0
+              ],
+              [
+                0.25,
+                0
+              ],
+              [
+                0.35,
+                0
+              ],
+              [
+                0.45,
+                0
+              ],
+              [
+                0.55,
+                15
+              ],
+              [
+                0.65,
+                68
+              ],
+              [
+                0.75,
+                197
+              ],
+              [
+                0.8500000000000001,
+                362
+              ],
+              [
+                0.9500000000000001,
+                423
+              ],
+              [
+                1.05,
+                383
+              ],
+              [
+                1.1500000000000001,
+                268
+              ],
+              [
+                1.25,
+                153
+              ],
+              [
+                1.35,
+                83
+              ],
+              [
+                1.45,
+                32
+              ],
+              [
+                1.55,
+                12
+              ],
+              [
+                1.6500000000000001,
+                2
+              ],
+              [
+                1.75,
+                2
+              ]
+            ],
+            "kind": "bars"
+          }
+        ]
+      }
+    },
+    "answer": "Sampling distribution of the mean",
+    "explanation": "Averaging independent observations changes the distribution of the estimate.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22202,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An engineer draws 50 calls once and plots the individual durations. Is this a histogram of sample means?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes because n is large"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Each bar summarizes durations in one sample. Repeated samples would supply the means.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22203,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which simulation directly illustrates the CLT?",
+    "payload": {
+      "options": [
+        "Sort one batch and plot its ranks",
+        "Repeat independent batches and store each average"
+      ]
+    },
+    "answer": "Repeat independent batches and store each average",
+    "explanation": "Each batch yields one realization of the statistic whose distribution is being studied.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22204,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A workload has infinite variance. Can the classical iid finite-variance CLT be invoked?",
+    "payload": {
+      "options": [
+        "Yes for n above 30",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "The classical standardization requires a finite positive population variance.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22205,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Video frames are nearly identical across consecutive timestamps. Which assumption is most questionable?",
+    "payload": {
+      "options": [
+        "Finite variance of pixel intensity",
+        "A numerical mean can be calculated",
+        "Independence"
+      ]
+    },
+    "answer": "Independence",
+    "explanation": "Serial dependence changes the information contributed by each frame.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22206,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A dataset is severely skewed with finite variance. Is 30 observations a universal guarantee of normal sample means?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Convergence speed depends on the population shape and tail behavior.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22207,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Population SD is 10 for iid measurements. For means of 100 observations, what is the spread?",
+    "payload": {
+      "options": [
+        ".1",
+        "1",
+        "10"
+      ]
+    },
+    "answer": "1",
+    "explanation": "The standard deviation falls by the square root of 100.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22208,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "For iid errors with variance 64, what is the variance of a 16-item mean?",
+    "payload": {
+      "options": [
+        "16",
+        "8",
+        "4"
+      ]
+    },
+    "answer": "4",
+    "explanation": "The mean variance divides by n while SD divides by its square root.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22209,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which center is expected for repeated unbiased averages of a population with mean 72?",
+    "payload": {
+      "options": [
+        "0",
+        "72",
+        "72 divided by n",
+        "7.2"
+      ]
+    },
+    "answer": "72",
+    "explanation": "Linearity of expectation cancels the averaging divisor.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22210,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "For iid normal observations, when is the sample mean exactly normal?",
+    "payload": {
+      "options": [
+        "At any positive sample size",
+        "Only in the large-sample limit"
+      ]
+    },
+    "answer": "At any positive sample size",
+    "explanation": "Linear combinations of independent normal variables are normal.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22211,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A sample mean has approximate law N(50,1). Which interval holds roughly 68% of means?",
+    "payload": {
+      "options": [
+        "50 to 51",
+        "49 to 51",
+        "48 to 52"
+      ]
+    },
+    "answer": "49 to 51",
+    "explanation": "One standard deviation on either side captures roughly 68% under normality.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22212,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A rare click rate is estimated from a sample with one expected click. Why doubt a bell approximation?",
+    "payload": {
+      "options": [
+        "The data must be continuous for any CLT",
+        "Too few expected successes"
+      ]
+    },
+    "answer": "Too few expected successes",
+    "explanation": "A binary mean can be approximated with sufficient outcomes of both kinds. Here the distribution can be strongly skewed.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22213,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which result describes convergence of a sample average toward its population mean?",
+    "payload": {
+      "options": [
+        "Bayes’ theorem",
+        "The normal empirical rule",
+        "Law of large numbers"
+      ]
+    },
+    "answer": "Law of large numbers",
+    "explanation": "The law describes stabilization of the average, while the CLT describes scaled fluctuations.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22214,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "What happens to unstandardized averages as iid sample size grows at fixed finite variance?",
+    "payload": {
+      "options": [
+        "They concentrate around μ",
+        "They approach a standard normal with unit spread"
+      ]
+    },
+    "answer": "They concentrate around μ",
+    "explanation": "Their variance shrinks as σ²/n. Standardizing is needed for the nondegenerate limit.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22215,
+    "skill": "2.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A constant population has zero variance. What happens to the usual standardized CLT expression?",
+    "payload": {
+      "options": [
+        "An exact standard normal",
+        "Division by zero"
+      ]
+    },
+    "answer": "Division by zero",
+    "explanation": "The numerator and denominator both vanish when every value is fixed.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22216,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A researcher simulates 1,000 batches of 40 invoices. Which actions produce the sampling distribution of the mean?",
+    "payload": {
+      "options": [
+        "Compute one average per batch",
+        "Plot those 1,000 averages",
+        "Pool all 40,000 raw amounts as the mean distribution"
+      ]
+    },
+    "answer": [
+      "Compute one average per batch",
+      "Plot those 1,000 averages"
+    ],
+    "explanation": "The observational unit for the sampling distribution is a batch statistic.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22217,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Repeated independent samples come from a skewed finite-variance population. What happens as batch size increases?",
+    "payload": {
+      "options": [
+        "The variance of the raw population shrinks",
+        "Standardized means approach normality",
+        "Individual observations must become symmetric",
+        "Means concentrate near the population mean"
+      ]
+    },
+    "answer": [
+      "Means concentrate near the population mean",
+      "Standardized means approach normality"
+    ],
+    "explanation": "Averaging changes estimator variability and shape while the population stays fixed.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22218,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which examples can violate the classical iid CLT conditions?",
+    "payload": {
+      "options": [
+        "Independent bounded observations from one distribution with positive variance",
+        "Repeated copies of one random record",
+        "An infinite-variance source"
+      ]
+    },
+    "answer": [
+      "Repeated copies of one random record",
+      "An infinite-variance source"
+    ],
+    "explanation": "Copies lack independence and infinite variance removes the classical finite scale.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22219,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What should be checked before relying on n=30 for a normal approximation?",
+    "payload": {
+      "options": [
+        "Whether the sample mean is an integer",
+        "Degree of skewness",
+        "Dependence between sampled items"
+      ]
+    },
+    "answer": [
+      "Degree of skewness",
+      "Dependence between sampled items"
+    ],
+    "explanation": "Skewness affects convergence speed and dependence can invalidate the standard approximation.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22220,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For μ=30, σ=12 and iid n=36, which claims hold?",
+    "payload": {
+      "options": [
+        "Variance of the mean equals 2",
+        "Expected sample mean 30",
+        "SE equals 2",
+        "The variance of the mean is four"
+      ]
+    },
+    "answer": [
+      "Expected sample mean 30",
+      "SE equals 2",
+      "The variance of the mean is four"
+    ],
+    "explanation": "The SE is 12/6 and variance is its square, four.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22221,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which quantities appear in the classical standardized sample mean?",
+    "payload": {
+      "options": [
+        "Deviation of the sample mean from μ",
+        "Population SD divided by √n",
+        "Population variance used directly as the denominator"
+      ]
+    },
+    "answer": [
+      "Deviation of the sample mean from μ",
+      "Population SD divided by √n"
+    ],
+    "explanation": "The numerator is centered and divided by the standard deviation of the mean.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22222,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For iid normal observations with variance σ², which are exact even at n=4?",
+    "payload": {
+      "options": [
+        "The mean has variance σ²/4",
+        "The mean is normally distributed",
+        "Each batch must have zero sample skewness",
+        "SD of each observation is σ/2"
+      ]
+    },
+    "answer": [
+      "The mean is normally distributed",
+      "The mean has variance σ²/4"
+    ],
+    "explanation": "Normality of the sampling distribution imposes no exact symmetry on a realized sample.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22223,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A team approximates a sample proportion by a normal variable. Which checks are useful?",
+    "payload": {
+      "options": [
+        "A requirement that the individual indicator be continuous",
+        "Adequate expected successes",
+        "Adequate expected failures"
+      ]
+    },
+    "answer": [
+      "Adequate expected successes",
+      "Adequate expected failures"
+    ],
+    "explanation": "A proportion is an average of binary observations and may need enough outcomes of each kind.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22224,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which claims distinguish the law of large numbers and the CLT?",
+    "payload": {
+      "options": [
+        "The LLN requires every finite mean to equal μ exactly",
+        "The CLT gives a limiting shape after scaling",
+        "The LLN describes stabilization"
+      ]
+    },
+    "answer": [
+      "The LLN describes stabilization",
+      "The CLT gives a limiting shape after scaling"
+    ],
+    "explanation": "Convergence describes behavior over increasing sample sizes, leaving finite-sample variation.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22225,
+    "skill": "2.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A simulation increases the number of repetitions while keeping batch size fixed. Which outcomes are plausible?",
+    "payload": {
+      "options": [
+        "A guaranteed smaller theoretical SE of each batch mean",
+        "A smoother empirical histogram",
+        "A more stable estimate of the SE"
+      ]
+    },
+    "answer": [
+      "A smoother empirical histogram",
+      "A more stable estimate of the SE"
+    ],
+    "explanation": "The number of replications affects simulation accuracy. Batch size controls each estimator’s spread.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22226,
+    "skill": "2.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. What is plotted.",
+    "payload": {
+      "options": [
+        "Population data",
+        "Sampling distribution",
+        "One sample"
+      ],
+      "items": [
+        "Every delivery time",
+        "Times in one batch",
+        "Averages across many batches"
+      ]
+    },
+    "answer": [
+      "Population data",
+      "One sample",
+      "Sampling distribution"
+    ],
+    "explanation": "A sampling distribution collects one statistic from each repeated sample. Individual records belong to a different distribution.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22227,
+    "skill": "2.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Classical conditions.",
+    "payload": {
+      "options": [
+        "Identical marginal law",
+        "Independence assumption",
+        "Nondegenerate scale"
+      ],
+      "items": [
+        "Common distribution",
+        "Separate unrelated draws",
+        "Finite positive variance"
+      ]
+    },
+    "answer": [
+      "Identical marginal law",
+      "Independence assumption",
+      "Nondegenerate scale"
+    ],
+    "explanation": "The classical iid argument needs independent draws from the same distribution with finite variance. Identical copies violate independence.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22228,
+    "skill": "2.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Standardization.",
+    "payload": {
+      "options": [
+        "Improve limiting approximation under conditions",
+        "Center the mean",
+        "Scale by SE"
+      ],
+      "items": [
+        "Subtract μ",
+        "Divide by σ/√n",
+        "Increase n"
+      ]
+    },
+    "answer": [
+      "Center the mean",
+      "Scale by SE",
+      "Improve limiting approximation under conditions"
+    ],
+    "explanation": "The sample mean has expectation μ and variance σ²/n for iid finite-variance observations. Its SE is σ/√n.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22229,
+    "skill": "2.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Approximations.",
+    "payload": {
+      "options": [
+        "May need many observations",
+        "Check expected counts",
+        "Exact normal mean"
+      ],
+      "items": [
+        "Normal iid inputs",
+        "Strongly skewed finite-variance inputs",
+        "Rare binary events"
+      ]
+    },
+    "answer": [
+      "Exact normal mean",
+      "May need many observations",
+      "Check expected counts"
+    ],
+    "explanation": "Normal inputs yield Normal averages exactly. With skewed inputs Normal shape is generally an approximation even when mean and variance formulas are exact.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22230,
+    "skill": "2.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Probability limits.",
+    "payload": {
+      "options": [
+        "Scale of mean fluctuations",
+        "Convergence of averages",
+        "Limiting standardized fluctuations"
+      ],
+      "items": [
+        "LLN",
+        "CLT",
+        "SE"
+      ]
+    },
+    "answer": [
+      "Convergence of averages",
+      "Limiting standardized fluctuations",
+      "Scale of mean fluctuations"
+    ],
+    "explanation": "Increasing sample size concentrates the average around its expectation while leaving the source distribution unchanged.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22231,
+    "skill": "2.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort chart entries by observational unit.",
+    "payload": {
+      "options": [
+        "Individual value",
+        "Batch statistic"
+      ],
+      "items": [
+        "One invoice cost",
+        "One user latency",
+        "Average of ten costs",
+        "Weekly mean latency"
+      ]
+    },
+    "answer": [
+      "Individual value",
+      "Individual value",
+      "Batch statistic",
+      "Batch statistic"
+    ],
+    "explanation": "A sampling distribution collects one statistic from each repeated sample. Individual records belong to a different distribution.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22232,
+    "skill": "2.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort sampling plans for the classical iid CLT.",
+    "payload": {
+      "options": [
+        "Violates conditions",
+        "Meets conditions"
+      ],
+      "items": [
+        "Independent fair die rolls",
+        "Identical copies of one random draw",
+        "Independent uniform draws",
+        "Independent draws with infinite variance"
+      ]
+    },
+    "answer": [
+      "Meets conditions",
+      "Violates conditions",
+      "Meets conditions",
+      "Violates conditions"
+    ],
+    "explanation": "The classical iid argument needs independent draws from the same distribution with finite variance. Identical copies violate independence.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22233,
+    "skill": "2.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort iid quantities as n increases with positive fixed population variance.",
+    "payload": {
+      "options": [
+        "Shrinks",
+        "Stays fixed"
+      ],
+      "items": [
+        "SE of the mean",
+        "Expected sample mean",
+        "Population SD",
+        "Variance of the mean"
+      ]
+    },
+    "answer": [
+      "Shrinks",
+      "Stays fixed",
+      "Stays fixed",
+      "Shrinks"
+    ],
+    "explanation": "The sample mean has expectation μ and variance σ²/n for iid finite-variance observations. Its SE is σ/√n.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22234,
+    "skill": "2.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort claims about sample means.",
+    "payload": {
+      "options": [
+        "Exact for any iid data with finite variance",
+        "Normal model exact but generally approximate for skewed iid data"
+      ],
+      "items": [
+        "Mean expectation equals μ",
+        "Normal shape for a mean of 10,000",
+        "Mean variance equals σ²/n",
+        "Normal Z reference at n=10,000"
+      ]
+    },
+    "answer": [
+      "Exact for any iid data with finite variance",
+      "Normal model exact but generally approximate for skewed iid data",
+      "Exact for any iid data with finite variance",
+      "Normal model exact but generally approximate for skewed iid data"
+    ],
+    "explanation": "Normal inputs yield Normal averages exactly. With skewed inputs Normal shape is generally an approximation even when mean and variance formulas are exact.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22235,
+    "skill": "2.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes under larger iid samples.",
+    "payload": {
+      "options": [
+        "Concerns individual population values",
+        "Concerns the mean estimator"
+      ],
+      "items": [
+        "Lower SE",
+        "Original skewness",
+        "More concentrated sample means",
+        "Unchanged individual SD"
+      ]
+    },
+    "answer": [
+      "Concerns the mean estimator",
+      "Concerns individual population values",
+      "Concerns the mean estimator",
+      "Concerns individual population values"
+    ],
+    "explanation": "Increasing sample size concentrates the average around its expectation while leaving the source distribution unchanged.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22236,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What would one dot represent in a simulation of the sampling distribution of average latency?",
+    "payload": {},
+    "answer": [
+      "One mean from a fresh sample of fixed size. The collection describes repeated estimates rather than individual times."
+    ],
+    "explanation": "One mean from a fresh sample of fixed size. The collection describes repeated estimates rather than individual times.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "One mean from a fresh sample of fixed size",
+        "The collection describes repeated estimates rather than individual times"
+      ],
+      "concepts": [
+        "Repeated means",
+        "The collection describes repeated estimates rather than individual times"
+      ],
+      "misconceptions": [
+        "Plotting every raw latency as a mean"
+      ],
+      "example_feedback": "A complete response also explains why. The collection describes repeated estimates rather than individual times."
+    }
+  },
+  {
+    "id": 22237,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why do more simulation repetitions produce smoother histograms without improving each estimate?",
+    "payload": {},
+    "answer": [
+      "Repetitions approximate the distribution more accurately. Each mean still uses the original sample size."
+    ],
+    "explanation": "Repetitions approximate the distribution more accurately. Each mean still uses the original sample size.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Repetitions approximate the distribution more accurately",
+        "Each mean still uses the original sample size"
+      ],
+      "concepts": [
+        "Repeated means",
+        "Each mean still uses the original sample size"
+      ],
+      "misconceptions": [
+        "Confusing repetitions with observations per mean"
+      ],
+      "example_feedback": "A complete response also explains why. Each mean still uses the original sample size."
+    }
+  },
+  {
+    "id": 22238,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain why a long run of correlated sensor readings needs caution before applying the usual iid CLT.",
+    "payload": {},
+    "answer": [
+      "Nearby readings may share noise. The usual independent-sample variance formula may underestimate uncertainty."
+    ],
+    "explanation": "Nearby readings may share noise. The usual independent-sample variance formula may underestimate uncertainty.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Nearby readings may share noise",
+        "The usual independent-sample variance formula may underestimate uncertainty"
+      ],
+      "concepts": [
+        "Conditions",
+        "The usual independent-sample variance formula may underestimate uncertainty"
+      ],
+      "misconceptions": [
+        "Assuming many rows remove dependence"
+      ],
+      "example_feedback": "A complete response also explains why. The usual independent-sample variance formula may underestimate uncertainty."
+    }
+  },
+  {
+    "id": 22239,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What goes wrong with the conventional CLT argument if the population has infinite variance?",
+    "payload": {},
+    "answer": [
+      "The required finite variance is absent. The usual square-root scaling and Normal conclusion are not guaranteed."
+    ],
+    "explanation": "The required finite variance is absent. The usual square-root scaling and Normal conclusion are not guaranteed.",
+    "concept": "Conditions",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The required finite variance is absent",
+        "The usual square-root scaling and Normal conclusion are not guaranteed"
+      ],
+      "concepts": [
+        "Conditions",
+        "The usual square-root scaling and Normal conclusion are not guaranteed"
+      ],
+      "misconceptions": [
+        "Applying a universal thirty-row rule"
+      ],
+      "example_feedback": "A complete response also explains why. The usual square-root scaling and Normal conclusion are not guaranteed."
+    }
+  },
+  {
+    "id": 22240,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why do sample means cluster near the population mean for large independent samples of finite variance?",
+    "payload": {},
+    "answer": [
+      "The expected mean remains the population mean. Variance of the average falls as one over sample size."
+    ],
+    "explanation": "The expected mean remains the population mean. Variance of the average falls as one over sample size.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The expected mean remains the population mean",
+        "Variance of the average falls as one over sample size"
+      ],
+      "concepts": [
+        "Scaling",
+        "Variance of the average falls as one over sample size"
+      ],
+      "misconceptions": [
+        "Claiming the population narrows"
+      ],
+      "example_feedback": "A complete response also explains why. Variance of the average falls as one over sample size."
+    }
+  },
+  {
+    "id": 22241,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Compare histogram widths for means of 25 and 100 independent draws from the same population.",
+    "payload": {},
+    "answer": [
+      "The latter standard deviation is half as large. Standard error scales inversely with the square root of sample size."
+    ],
+    "explanation": "The latter standard deviation is half as large. Standard error scales inversely with the square root of sample size.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The latter standard deviation is half as large",
+        "Standard error scales inversely with the square root of sample size"
+      ],
+      "concepts": [
+        "Scaling",
+        "Standard error scales inversely with the square root of sample size"
+      ],
+      "misconceptions": [
+        "Dividing the width by four"
+      ],
+      "example_feedback": "A complete response also explains why. Standard error scales inversely with the square root of sample size."
+    }
+  },
+  {
+    "id": 22242,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A population is exactly Normal. Do averages of three independent draws require an asymptotic argument?",
+    "payload": {},
+    "answer": [
+      "No, the average is exactly Normal. Linear combinations of independent Normal variables remain Normal."
+    ],
+    "explanation": "No, the average is exactly Normal. Linear combinations of independent Normal variables remain Normal.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, the average is exactly Normal",
+        "Linear combinations of independent Normal variables remain Normal"
+      ],
+      "concepts": [
+        "Normal approximations",
+        "Linear combinations of independent Normal variables remain Normal"
+      ],
+      "misconceptions": [
+        "Requiring thirty samples"
+      ],
+      "example_feedback": "A complete response also explains why. Linear combinations of independent Normal variables remain Normal."
+    }
+  },
+  {
+    "id": 22243,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might a rare-event sample proportion look far from Normal despite a few dozen independent trials?",
+    "payload": {},
+    "answer": [
+      "Most samples may contain no events. A small expected success count creates a discrete skewed distribution."
+    ],
+    "explanation": "Most samples may contain no events. A small expected success count creates a discrete skewed distribution.",
+    "concept": "Normal approximations",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Most samples may contain no events",
+        "A small expected success count creates a discrete skewed distribution"
+      ],
+      "concepts": [
+        "Normal approximations",
+        "A small expected success count creates a discrete skewed distribution"
+      ],
+      "misconceptions": [
+        "Using sample size alone"
+      ],
+      "example_feedback": "A complete response also explains why. A small expected success count creates a discrete skewed distribution."
+    }
+  },
+  {
+    "id": 22244,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Does a bell-shaped histogram of batch averages establish Normal raw data?",
+    "payload": {},
+    "answer": [
+      "No, aggregation can produce approximate normality. Inspect individual observations to assess their distribution."
+    ],
+    "explanation": "No, aggregation can produce approximate normality. Inspect individual observations to assess their distribution.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, aggregation can produce approximate normality",
+        "Inspect individual observations to assess their distribution"
+      ],
+      "concepts": [
+        "Limits",
+        "Inspect individual observations to assess their distribution"
+      ],
+      "misconceptions": [
+        "Transferring the shape to inputs"
+      ],
+      "example_feedback": "A complete response also explains why. Inspect individual observations to assess their distribution."
+    }
+  },
+  {
+    "id": 22245,
+    "skill": "2.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Can averaging many readings remove a fixed sensor offset?",
+    "payload": {},
+    "answer": [
+      "The average remains centered on the biased reading mean. Reduced random spread does not remove systematic error."
+    ],
+    "explanation": "The average remains centered on the biased reading mean. Reduced random spread does not remove systematic error.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The average remains centered on the biased reading mean",
+        "Reduced random spread does not remove systematic error"
+      ],
+      "concepts": [
+        "Limits",
+        "Reduced random spread does not remove systematic error"
+      ],
+      "misconceptions": [
+        "Equating precision with accuracy"
+      ],
+      "example_feedback": "A complete response also explains why. Reduced random spread does not remove systematic error."
+    }
+  },
+  {
+    "id": 22246,
+    "skill": "2.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For iid observations with mean 25, enter the expected mean of a batch of 40.",
+    "payload": {},
+    "answer": [
+      "25"
+    ],
+    "explanation": "Averaging preserves the expectation of each observation.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22247,
+    "skill": "2.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A sample mean is 52 with null center 50 and SE 1. Enter the standardized value.",
+    "payload": {},
+    "answer": [
+      "2"
+    ],
+    "explanation": "The mean is two standard errors above the center.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22248,
+    "skill": "2.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For iid observations of variance 36, enter the variance of a mean of nine.",
+    "payload": {},
+    "answer": [
+      "4"
+    ],
+    "explanation": "Divide the variance by nine.",
+    "concept": "Scaling",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22249,
+    "skill": "2.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A simulation draws 400 batches of 25 calls and stores one average per batch. How many averages are plotted?",
+    "payload": {},
+    "answer": [
+      "400"
+    ],
+    "explanation": "Each batch contributes exactly one mean.",
+    "concept": "Repeated means",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22250,
+    "skill": "2.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "What is the limiting variance of the standardized mean under classical CLT conditions?",
+    "payload": {},
+    "answer": [
+      "1"
+    ],
+    "explanation": "The limit is standard normal with unit variance.",
+    "concept": "Limits",
+    "reference": "learn/2.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

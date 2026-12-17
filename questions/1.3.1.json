@@ -1,0 +1,1224 @@
+[
+  {
+    "id": 13101,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Of 100 images, 40 are noisy, 30 blurry and 10 both. How many need either repair?",
+    "payload": {
+      "options": [
+        "10",
+        "50",
+        "70",
+        "60"
+      ]
+    },
+    "answer": "60",
+    "explanation": "The ten overlapping images appear twice in the raw sum.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13102,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which event is included in inclusive OR but excluded by exactly one?",
+    "payload": {
+      "options": [
+        "Neither occurs",
+        "Both occur"
+      ]
+    },
+    "answer": "Both occur",
+    "explanation": "Inclusive OR retains the intersection while exactly one removes it.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13103,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A and B are independent with probabilities .5 each. What is their union probability?",
+    "payload": {
+      "options": [
+        ".25",
+        "1",
+        ".5",
+        ".75"
+      ]
+    },
+    "answer": ".75",
+    "explanation": "Subtract their .25 intersection from the sum of one.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13104,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "80% of crops pass blur and 90% of those pass contrast. What share passes both?",
+    "payload": {
+      "options": [
+        "85%",
+        "72%",
+        "90%",
+        "70%"
+      ]
+    },
+    "answer": "72%",
+    "explanation": "The second percentage applies only to survivors of the first filter.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13105,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A request cannot be simultaneously accepted and rejected. What is the overlap?",
+    "payload": {
+      "options": [
+        "The product of the rates",
+        "Zero"
+      ]
+    },
+    "answer": "Zero",
+    "explanation": "The two states have no common outcomes.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13106,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A joint chance is .18 and one event has chance .15. Is this feasible?",
+    "payload": {
+      "options": [
+        "Yes for dependent events",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "The intersection is a subset of each event so cannot exceed .15.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13107,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Three independent flips each have head probability .6. Which shortcut finds at least one head?",
+    "payload": {
+      "options": [
+        "One minus the chance of all tails",
+        "One minus the chance of all heads"
+      ]
+    },
+    "answer": "One minus the chance of all tails",
+    "explanation": "The only way to miss every head is to draw three tails.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13108,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A monitor fires on 7% of runs. Which probability describes silence?",
+    "payload": {
+      "options": [
+        ".07",
+        ".93",
+        ".86",
+        ".49"
+      ]
+    },
+    "answer": ".93",
+    "explanation": "Firing and silence partition the runs.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13109,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A report needs neither delay nor failure. Which expression is correct?",
+    "payload": {
+      "options": [
+        "Complement of their union",
+        "Complement of their intersection",
+        "Delay without failure"
+      ]
+    },
+    "answer": "Complement of their union",
+    "explanation": "Neither excludes every outcome that has at least one issue.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13110,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A filter rejects unless both checks pass. Which events trigger rejection?",
+    "payload": {
+      "options": [
+        "At least one check fails",
+        "Both checks must fail"
+      ]
+    },
+    "answer": "At least one check fails",
+    "explanation": "Negating an AND produces an OR of the negations.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13111,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A search excludes documents in either blocked category. Which documents survive?",
+    "payload": {
+      "options": [
+        "Outside at least one category",
+        "Outside both categories"
+      ]
+    },
+    "answer": "Outside both categories",
+    "explanation": "Negating the union requires both exclusion criteria to be false.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13112,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A queue needs jobs with A but without B. Which probability gives its share?",
+    "payload": {
+      "options": [
+        "P(A)−P(A∩B)",
+        "P(A∪B)−P(A∩B)",
+        "P(A)−P(B)"
+      ]
+    },
+    "answer": "P(A)−P(A∩B)",
+    "explanation": "Only jobs shared with B should be removed from A.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13113,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Three sets have a common overlap. After subtracting all pair overlaps from the marginal sum, what next?",
+    "payload": {
+      "options": [
+        "Subtract the triple overlap again",
+        "Add the triple overlap once",
+        "Stop because all overlapping pairs have been removed"
+      ]
+    },
+    "answer": "Add the triple overlap once",
+    "explanation": "A triple member has been counted three times then removed three times.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13114,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "For three dependent filters, what is the final factor in the all-pass rule?",
+    "payload": {
+      "options": [
+        "Pass third given only the second",
+        "Pass third given both earlier passes"
+      ]
+    },
+    "answer": "Pass third given both earlier passes",
+    "explanation": "The general chain rule conditions on the complete preceding intersection.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13115,
+    "skill": "1.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two events each have probability .7. How small can their overlap be?",
+    "payload": {
+      "options": [
+        ".4",
+        ".7",
+        "0",
+        ".49"
+      ]
+    },
+    "answer": ".4",
+    "explanation": "The union cannot exceed one, forcing an overlap of at least 1.4 minus one.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13116,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Two screeners each flag 30 cases and agree on 12 flags. What follows?",
+    "payload": {
+      "options": [
+        "48 distinct flags",
+        "36 cases have exactly one flag",
+        "18 unique flags per screener",
+        "60 distinct flags"
+      ]
+    },
+    "answer": [
+      "48 distinct flags",
+      "18 unique flags per screener",
+      "36 cases have exactly one flag"
+    ],
+    "explanation": "The shared twelve must be removed once from the raw sum, and once from each individual count for unique flags.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13117,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When can probabilities of two events be added directly for their union?",
+    "payload": {
+      "options": [
+        "They are mutually exclusive",
+        "Their overlap has probability zero",
+        "They are independent with positive probabilities"
+      ]
+    },
+    "answer": [
+      "They are mutually exclusive",
+      "Their overlap has probability zero"
+    ],
+    "explanation": "Inclusion–exclusion subtracts the overlap term, which vanishes only for zero overlap.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13118,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A stage passes 70% and the next passes half of survivors. What follows?",
+    "payload": {
+      "options": [
+        "35% pass both",
+        "65% fail both stages",
+        "The second passes half of all original items necessarily",
+        "35% pass the first and fail the second"
+      ]
+    },
+    "answer": [
+      "35% pass both",
+      "35% pass the first and fail the second"
+    ],
+    "explanation": "The survivor group is divided equally into two .35 paths. The second rate is conditional.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13119,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which bounds apply to P(A∩B)?",
+    "payload": {
+      "options": [
+        "At most P(B)",
+        "Always at least P(A)P(B)",
+        "At most P(A)"
+      ]
+    },
+    "answer": [
+      "At most P(A)",
+      "At most P(B)"
+    ],
+    "explanation": "An intersection is a subset of either event and can even be empty despite positive marginals.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13120,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For two independent fair coins, which events have probability .75?",
+    "payload": {
+      "options": [
+        "At least one head",
+        "Exactly one head",
+        "Two tails",
+        "At least one tail"
+      ]
+    },
+    "answer": [
+      "At least one head",
+      "At least one tail"
+    ],
+    "explanation": "Each at-least-one event excludes a single one of four patterns. Exactly one retains two patterns.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13121,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "An alert is the complement of all checks passing. Which descriptions are equivalent?",
+    "payload": {
+      "options": [
+        "It is false that every check passes",
+        "Precisely one check fails",
+        "One or more checks fail"
+      ]
+    },
+    "answer": [
+      "One or more checks fail",
+      "It is false that every check passes"
+    ],
+    "explanation": "The complement includes multiple failures as well as a single failure.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13122,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which statements describe the complement of A union B?",
+    "payload": {
+      "options": [
+        "At least one complement occurs",
+        "Neither event occurs",
+        "Both complements occur"
+      ]
+    },
+    "answer": [
+      "Neither event occurs",
+      "Both complements occur"
+    ],
+    "explanation": "An outcome outside the union lies outside each set.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13123,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When is the statement “A and B” false?",
+    "payload": {
+      "options": [
+        "Only A occurs",
+        "Neither occurs",
+        "Only B occurs",
+        "Both occur"
+      ]
+    },
+    "answer": [
+      "Only A occurs",
+      "Neither occurs",
+      "Only B occurs"
+    ],
+    "explanation": "Failing either requirement suffices for the conjunction to be false.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13124,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which quantities enter three-event inclusion–exclusion with a plus sign?",
+    "payload": {
+      "options": [
+        "Triple intersection",
+        "Pairwise intersections",
+        "Individual event probabilities"
+      ]
+    },
+    "answer": [
+      "Individual event probabilities",
+      "Triple intersection"
+    ],
+    "explanation": "Pair overlaps are subtracted after the individual sum. The triple is then restored.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13125,
+    "skill": "1.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which calculations give the chance of A alone?",
+    "payload": {
+      "options": [
+        "P(A) minus P(B) for all event pairs",
+        "P(A intersect complement of B)",
+        "P(A) minus the probability of B alone",
+        "P(A) minus the overlap"
+      ]
+    },
+    "answer": [
+      "P(A) minus the overlap",
+      "P(A intersect complement of B)"
+    ],
+    "explanation": "Only the part of B inside A needs removal.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13126,
+    "skill": "1.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Inclusive union.",
+    "payload": {
+      "options": [
+        "First event without second",
+        "Overlap counted twice before correction",
+        "Outside union"
+      ],
+      "items": [
+        "A alone",
+        "Both",
+        "Neither"
+      ]
+    },
+    "answer": [
+      "First event without second",
+      "Overlap counted twice before correction",
+      "Outside union"
+    ],
+    "explanation": "Inclusive OR accepts either event and their overlap. Subtract one duplicate copy when adding marginal counts.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13127,
+    "skill": "1.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Intersection rules.",
+    "payload": {
+      "options": [
+        "Marginal times conditional",
+        "Product of marginals",
+        "Zero joint mass"
+      ],
+      "items": [
+        "General pair",
+        "Independent pair",
+        "Disjoint pair"
+      ]
+    },
+    "answer": [
+      "Marginal times conditional",
+      "Product of marginals",
+      "Zero joint mass"
+    ],
+    "explanation": "AND requires simultaneous membership. Multiply a first probability by the second conditional on the first.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13128,
+    "skill": "1.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Complements.",
+    "payload": {
+      "options": [
+        "Complement of none",
+        "Complement of any failure",
+        "Complement of two or more"
+      ],
+      "items": [
+        "At least one",
+        "All pass",
+        "At most one"
+      ]
+    },
+    "answer": [
+      "Complement of none",
+      "Complement of any failure",
+      "Complement of two or more"
+    ],
+    "explanation": "The complement contains exactly outcomes where the stated event fails. Negating at least one leaves none.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13129,
+    "skill": "1.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Logical negation.",
+    "payload": {
+      "options": [
+        "A intersect complement of B",
+        "Complement of union",
+        "Complement of intersection"
+      ],
+      "items": [
+        "Neither A nor B",
+        "Not both",
+        "Only A"
+      ]
+    },
+    "answer": [
+      "Complement of union",
+      "Complement of intersection",
+      "A intersect complement of B"
+    ],
+    "explanation": "Negating a conjunction accepts every outcome except simultaneous success. Negating a union requires both events absent.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13130,
+    "skill": "1.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Three stages.",
+    "payload": {
+      "options": [
+        "Restore once",
+        "Add first",
+        "Subtract next"
+      ],
+      "items": [
+        "Single-event terms",
+        "Pairwise intersections",
+        "Triple overlap"
+      ]
+    },
+    "answer": [
+      "Add first",
+      "Subtract next",
+      "Restore once"
+    ],
+    "explanation": "Inclusion–exclusion alternates signs to count each member once. Pair subtractions remove the triple overlap too often so restore it.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13131,
+    "skill": "1.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort scan conditions for noisy OR blurry.",
+    "payload": {
+      "options": [
+        "Excluded",
+        "Selected"
+      ],
+      "items": [
+        "Blurry only",
+        "Clean and sharp",
+        "Noisy only",
+        "Both noisy and blurry"
+      ]
+    },
+    "answer": [
+      "Selected",
+      "Excluded",
+      "Selected",
+      "Selected"
+    ],
+    "explanation": "Inclusive OR accepts either event and their overlap. Subtract one duplicate copy when adding marginal counts.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13132,
+    "skill": "1.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort file records for English AND low-light.",
+    "payload": {
+      "options": [
+        "Exclude",
+        "Keep"
+      ],
+      "items": [
+        "English low-light PDF",
+        "Hindi low-light photo",
+        "English daylight PDF",
+        "English low-light photo"
+      ]
+    },
+    "answer": [
+      "Keep",
+      "Exclude",
+      "Exclude",
+      "Keep"
+    ],
+    "explanation": "AND requires simultaneous membership. Multiply a first probability by the second conditional on the first.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13133,
+    "skill": "1.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort two-flip sequences by the complement of at least one head.",
+    "payload": {
+      "options": [
+        "Outside complement",
+        "In complement"
+      ],
+      "items": [
+        "HH",
+        "TT",
+        "HT",
+        "TH"
+      ]
+    },
+    "answer": [
+      "Outside complement",
+      "In complement",
+      "Outside complement",
+      "Outside complement"
+    ],
+    "explanation": "The complement contains exactly outcomes where the stated event fails. Negating at least one leaves none.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13134,
+    "skill": "1.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify checks for the rule NOT (A AND B).",
+    "payload": {
+      "options": [
+        "Rule true",
+        "Rule false"
+      ],
+      "items": [
+        "Both fail",
+        "A fails alone",
+        "B fails alone",
+        "Both pass"
+      ]
+    },
+    "answer": [
+      "Rule true",
+      "Rule true",
+      "Rule true",
+      "Rule false"
+    ],
+    "explanation": "Negating a conjunction accepts every outcome except simultaneous success. Negating a union requires both events absent.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13135,
+    "skill": "1.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort components in three-set inclusion–exclusion.",
+    "payload": {
+      "options": [
+        "Negative sign",
+        "Positive sign"
+      ],
+      "items": [
+        "P(A∩B)",
+        "P(B∩C)",
+        "P(A)",
+        "P(A∩B∩C)"
+      ]
+    },
+    "answer": [
+      "Negative sign",
+      "Negative sign",
+      "Positive sign",
+      "Positive sign"
+    ],
+    "explanation": "Inclusion–exclusion alternates signs to count each member once. Pair subtractions remove the triple overlap too often so restore it.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13136,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain how to count unique users who opened email or clicked a notification.",
+    "payload": {},
+    "answer": [
+      "Add the two audience counts. Subtract users appearing in both lists once."
+    ],
+    "explanation": "Add the two audience counts. Subtract users appearing in both lists once.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Add the two audience counts",
+        "Subtract users appearing in both lists once"
+      ],
+      "concepts": [
+        "Union",
+        "Subtract users appearing in both lists once"
+      ],
+      "misconceptions": [
+        "Counting overlap twice"
+      ],
+      "example_feedback": "A complete response also explains why. Subtract users appearing in both lists once."
+    }
+  },
+  {
+    "id": 13137,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "When is the sum of two defect probabilities already the probability of either defect?",
+    "payload": {},
+    "answer": [
+      "When joint probability is zero. No probability mass then needs a double-count correction."
+    ],
+    "explanation": "When joint probability is zero. No probability mass then needs a double-count correction.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "When joint probability is zero",
+        "No probability mass then needs a double-count correction"
+      ],
+      "concepts": [
+        "Union",
+        "No probability mass then needs a double-count correction"
+      ],
+      "misconceptions": [
+        "Requiring independence"
+      ],
+      "example_feedback": "A complete response also explains why. No probability mass then needs a double-count correction."
+    }
+  },
+  {
+    "id": 13138,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A pipeline accepts only accurate and fast responses. How can you estimate its acceptance rate without assuming independence?",
+    "payload": {},
+    "answer": [
+      "Measure the accurate fraction. Multiply by the fast fraction among accurate responses."
+    ],
+    "explanation": "Measure the accurate fraction. Multiply by the fast fraction among accurate responses.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Measure the accurate fraction",
+        "Multiply by the fast fraction among accurate responses"
+      ],
+      "concepts": [
+        "Intersection",
+        "Multiply by the fast fraction among accurate responses"
+      ],
+      "misconceptions": [
+        "Using fast fraction among all responses"
+      ],
+      "example_feedback": "A complete response also explains why. Multiply by the fast fraction among accurate responses."
+    }
+  },
+  {
+    "id": 13139,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why can a joint event never be more likely than either requirement?",
+    "payload": {},
+    "answer": [
+      "The intersection lies inside each event. Its mass therefore cannot exceed either marginal."
+    ],
+    "explanation": "The intersection lies inside each event. Its mass therefore cannot exceed either marginal.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The intersection lies inside each event",
+        "Its mass therefore cannot exceed either marginal"
+      ],
+      "concepts": [
+        "Intersection",
+        "Its mass therefore cannot exceed either marginal"
+      ],
+      "misconceptions": [
+        "Comparing it only with the larger marginal"
+      ],
+      "example_feedback": "A complete response also explains why. Its mass therefore cannot exceed either marginal."
+    }
+  },
+  {
+    "id": 13140,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A fleet needs at least one functioning server. Express reliability using failure events.",
+    "payload": {},
+    "answer": [
+      "Subtract the probability all fail from one. Only multiply failure probabilities under joint independence."
+    ],
+    "explanation": "Subtract the probability all fail from one. Only multiply failure probabilities under joint independence.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Subtract the probability all fail from one",
+        "Only multiply failure probabilities under joint independence"
+      ],
+      "concepts": [
+        "Complements",
+        "Only multiply failure probabilities under joint independence"
+      ],
+      "misconceptions": [
+        "Subtracting the chance any fail"
+      ],
+      "example_feedback": "A complete response also explains why. Only multiply failure probabilities under joint independence."
+    }
+  },
+  {
+    "id": 13141,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain why the opposite of fewer than five tickets includes exactly five.",
+    "payload": {},
+    "answer": [
+      "The complement is five or more. Together the groups cover every count without overlap."
+    ],
+    "explanation": "The complement is five or more. Together the groups cover every count without overlap.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The complement is five or more",
+        "Together the groups cover every count without overlap"
+      ],
+      "concepts": [
+        "Complements",
+        "Together the groups cover every count without overlap"
+      ],
+      "misconceptions": [
+        "Starting at six"
+      ],
+      "example_feedback": "A complete response also explains why. Together the groups cover every count without overlap."
+    }
+  },
+  {
+    "id": 13142,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Translate failure of a rule requiring both ID and address verification.",
+    "payload": {},
+    "answer": [
+      "At least one check failed. Both failing also satisfies the negated rule."
+    ],
+    "explanation": "At least one check failed. Both failing also satisfies the negated rule.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "At least one check failed",
+        "Both failing also satisfies the negated rule"
+      ],
+      "concepts": [
+        "Logical equivalence",
+        "Both failing also satisfies the negated rule"
+      ],
+      "misconceptions": [
+        "Requiring two failures"
+      ],
+      "example_feedback": "A complete response also explains why. Both failing also satisfies the negated rule."
+    }
+  },
+  {
+    "id": 13143,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "An alert triggers on smoke or heat. What evidence establishes no alert under a perfect rule?",
+    "payload": {},
+    "answer": [
+      "Smoke must be absent. Heat must also be absent."
+    ],
+    "explanation": "Smoke must be absent. Heat must also be absent.",
+    "concept": "Logical equivalence",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Smoke must be absent",
+        "Heat must also be absent"
+      ],
+      "concepts": [
+        "Logical equivalence",
+        "Heat must also be absent"
+      ],
+      "misconceptions": [
+        "Negating just one input"
+      ],
+      "example_feedback": "A complete response also explains why. Heat must also be absent."
+    }
+  },
+  {
+    "id": 13144,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "When combining three overlapping mailing lists, why add back the triple overlap after pair corrections?",
+    "payload": {},
+    "answer": [
+      "Triple members were counted three times. Three pair subtractions remove all copies so one must return."
+    ],
+    "explanation": "Triple members were counted three times. Three pair subtractions remove all copies so one must return.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Triple members were counted three times",
+        "Three pair subtractions remove all copies so one must return"
+      ],
+      "concepts": [
+        "Several events",
+        "Three pair subtractions remove all copies so one must return"
+      ],
+      "misconceptions": [
+        "Assuming pairs exclude triple members"
+      ],
+      "example_feedback": "A complete response also explains why. Three pair subtractions remove all copies so one must return."
+    }
+  },
+  {
+    "id": 13145,
+    "skill": "1.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How could you turn overlapping fault labels into disjoint groups to calculate any fault?",
+    "payload": {},
+    "answer": [
+      "Assign records to the first applicable fault in a fixed order. Sum those mutually exclusive group frequencies."
+    ],
+    "explanation": "Assign records to the first applicable fault in a fixed order. Sum those mutually exclusive group frequencies.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Assign records to the first applicable fault in a fixed order",
+        "Sum those mutually exclusive group frequencies"
+      ],
+      "concepts": [
+        "Several events",
+        "Sum those mutually exclusive group frequencies"
+      ],
+      "misconceptions": [
+        "Dropping records with several labels"
+      ],
+      "example_feedback": "A complete response also explains why. Sum those mutually exclusive group frequencies."
+    }
+  },
+  {
+    "id": 13146,
+    "skill": "1.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For independent events with chances .2 and .3, enter the intersection.",
+    "payload": {},
+    "answer": [
+      "0.06"
+    ],
+    "explanation": "Multiply the marginal probabilities.",
+    "concept": "Intersection",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13147,
+    "skill": "1.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A union covers 85% of records. What percentage lies outside both sets?",
+    "payload": {},
+    "answer": [
+      "15",
+      "15%",
+      "15 %"
+    ],
+    "explanation": "Subtract the union percentage from 100.",
+    "concept": "Complements",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13148,
+    "skill": "1.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A and B have probabilities .6 and .4 with overlap .1. Enter the probability of A alone.",
+    "payload": {},
+    "answer": [
+      "0.5"
+    ],
+    "explanation": "Remove the intersection from A.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13149,
+    "skill": "1.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Two disjoint retries succeed with probabilities .1 and .4 respectively. Enter the chance of either success.",
+    "payload": {},
+    "answer": [
+      "0.5"
+    ],
+    "explanation": "Disjoint outcomes contribute their probabilities directly.",
+    "concept": "Union",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13150,
+    "skill": "1.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Two independent fair flips are made. Enter the chance of exactly one head.",
+    "payload": {},
+    "answer": [
+      "0.5"
+    ],
+    "explanation": "HT and TH are two of the four equally probable outcomes.",
+    "concept": "Several events",
+    "reference": "learn/1.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

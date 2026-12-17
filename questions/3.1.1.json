@@ -1,0 +1,1270 @@
+[
+  {
+    "id": 31101,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A prediction rule has SSE 2 and SST 8. What does R² report?",
+    "payload": {
+      "options": [
+        ".75",
+        ".25",
+        "−.25",
+        ".5"
+      ]
+    },
+    "answer": ".75",
+    "explanation": "The error fraction is one quarter. Subtract it from one to obtain the improvement.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31102,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model predicts the evaluation mean on every row with nonconstant targets. What is R²?",
+    "payload": {
+      "options": [
+        "1",
+        "0",
+        "Undefined"
+      ]
+    },
+    "answer": "0",
+    "explanation": "The model and constant baseline have identical squared error.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31103,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "All target values equal five. Why is ordinary R² undefined?",
+    "payload": {
+      "options": [
+        "SST vanishes",
+        "The sample mean is positive"
+      ]
+    },
+    "answer": "SST vanishes",
+    "explanation": "The baseline already has zero error so the ordinary ratio divides by zero.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31104,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A held-out R² is −.4. Which statement follows?",
+    "payload": {
+      "options": [
+        "The slope must be negative",
+        "SSE is 1.4 times SST"
+      ]
+    },
+    "answer": "SSE is 1.4 times SST",
+    "explanation": "Rearrange R²=1−SSE/SST. The sign describes baseline performance.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31105,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which setting guarantees nonnegative training R² for a nonconstant response?",
+    "payload": {
+      "options": [
+        "Every regression evaluated on new data",
+        "OLS with an intercept"
+      ]
+    },
+    "answer": "OLS with an intercept",
+    "explanation": "The fitted model can reproduce the mean-only fit, so optimal squared error cannot be higher.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31106,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An analyst reports negative R² for a model forced through zero. What is plausible?",
+    "payload": {
+      "options": [
+        "The constrained fit loses to the mean",
+        "All negative scores signal data corruption"
+      ]
+    },
+    "answer": "The constrained fit loses to the mean",
+    "explanation": "The mean predictor may be unavailable under the constraint.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31107,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An extra predictor barely improves training R² while adjusted R² falls. Why?",
+    "payload": {
+      "options": [
+        "Training SSE must have increased",
+        "The improvement fails to offset the penalty"
+      ]
+    },
+    "answer": "The improvement fails to offset the penalty",
+    "explanation": "Adjusted R² accounts for residual degrees of freedom beyond raw fit.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31108,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Nested OLS with intercept gains an extra feature. Can ordinary training R² fall on the same data?",
+    "payload": {
+      "options": [
+        "Yes due to the adjustment penalty",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "The old solution remains available with coefficient zero on the new feature.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31109,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model has n=6 and five predictors plus intercept. Why avoid the usual adjusted R² formula?",
+    "payload": {
+      "options": [
+        "Residual degrees of freedom equal zero",
+        "R² must equal zero"
+      ]
+    },
+    "answer": "Residual degrees of freedom equal zero",
+    "explanation": "The denominator n−p−1 vanishes.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31110,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The scatter has an exact downward linear trend. With simple OLS and intercept, which pair fits?",
+    "payload": {
+      "options": [
+        "r=−1 and R²=−1",
+        "r=−1 and R²=1",
+        "r=+1 and R²=1"
+      ],
+      "plot": {
+        "x": "x",
+        "y": "y",
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                20
+              ],
+              [
+                1,
+                19
+              ],
+              [
+                2,
+                18
+              ],
+              [
+                3,
+                17
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                5,
+                15
+              ],
+              [
+                6,
+                14
+              ],
+              [
+                7,
+                13
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "kind": "dots"
+          }
+        ]
+      }
+    },
+    "answer": "r=−1 and R²=1",
+    "explanation": "Squaring the perfect negative correlation yields positive one.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31111,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A simple training regression with intercept has r=−.6. Which R² applies?",
+    "payload": {
+      "options": [
+        "−.36",
+        ".64",
+        ".36"
+      ]
+    },
+    "answer": ".36",
+    "explanation": "The squared correlation loses direction.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31112,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "In multiple regression, is the full R² generally the square of one predictor’s correlation?",
+    "payload": {
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Several predictors may jointly explain variation that no single marginal correlation captures.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31113,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An overall regression F test rejects. What does it support under the assumptions?",
+    "payload": {
+      "options": [
+        "Every slope is individually significant",
+        "At least one slope differs from zero"
+      ]
+    },
+    "answer": "At least one slope differs from zero",
+    "explanation": "The joint null sets all slopes to zero. Rejection does not identify which slope matters.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31114,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Training R² approaches one but test performance collapses. What deserves investigation?",
+    "payload": {
+      "options": [
+        "A guaranteed causal mechanism",
+        "Overfitting or leakage"
+      ]
+    },
+    "answer": "Overfitting or leakage",
+    "explanation": "In-sample fit can exploit information that fails to generalize to fresh data.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31115,
+    "skill": "3.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fitted model has high R² and a curved residual pattern. Which conclusion is justified?",
+    "payload": {
+      "options": [
+        "Large R² verifies linearity",
+        "Model form still needs investigation"
+      ]
+    },
+    "answer": "Model form still needs investigation",
+    "explanation": "Aggregate squared error can be small despite systematic residual structure.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31116,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For nonconstant targets, when is ordinary R² exactly zero?",
+    "payload": {
+      "options": [
+        "Every prediction equals the actual value",
+        "Squared errors sum to total target variation",
+        "Predictions have zero mean",
+        "Every prediction equals the evaluation mean"
+      ]
+    },
+    "answer": [
+      "Every prediction equals the evaluation mean",
+      "Squared errors sum to total target variation"
+    ],
+    "explanation": "R² compares error with variation around the mean. Matching that error gives zero.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31117,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which changes preserve R² for fixed paired observations?",
+    "payload": {
+      "options": [
+        "Convert both series from metres to cm",
+        "Add five to both predictions and outcomes",
+        "Add five to predictions alone",
+        "Rescale just the targets"
+      ]
+    },
+    "answer": [
+      "Convert both series from metres to cm",
+      "Add five to both predictions and outcomes"
+    ],
+    "explanation": "The first two operations preserve the ratio of residual to total squared deviations.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31118,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "On a holdout set a forecast incurs squared loss 140 against mean baseline loss 100. Which conclusions follow?",
+    "payload": {
+      "options": [
+        "The evaluation mean wins on squared error",
+        "The correlation must be negative",
+        "R² is −.4"
+      ]
+    },
+    "answer": [
+      "R² is −.4",
+      "The evaluation mean wins on squared error"
+    ],
+    "explanation": "Subtracting the ratio from one gives −0.4. Direction of association is unspecified.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31119,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Why might training R² be positive while deployment R² is negative?",
+    "payload": {
+      "options": [
+        "The relationship changed",
+        "The fit learned sample noise",
+        "Negative residuals necessarily dominate"
+      ]
+    },
+    "answer": [
+      "The relationship changed",
+      "The fit learned sample noise"
+    ],
+    "explanation": "Distribution change and overfitting can inflate future squared loss regardless of residual sign.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31120,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "An extra predictor lowers adjusted R² in a nested full-rank OLS fit with intercept. What is possible?",
+    "payload": {
+      "options": [
+        "The adjusted score must be negative",
+        "Ordinary R² rose slightly",
+        "Ordinary R² stayed unchanged",
+        "Ordinary training R² necessarily fell"
+      ]
+    },
+    "answer": [
+      "Ordinary R² stayed unchanged",
+      "Ordinary R² rose slightly"
+    ],
+    "explanation": "Additional coefficients cannot worsen the optimized training sum of squares but consume degrees of freedom.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31121,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which inputs help convert ordinary to adjusted R² for intercept regression?",
+    "payload": {
+      "options": [
+        "Predictor count",
+        "Observation count",
+        "Mean residual sign"
+      ]
+    },
+    "answer": [
+      "Observation count",
+      "Predictor count"
+    ],
+    "explanation": "The correction compares residual and total degrees of freedom.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31122,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When does squaring a Pearson coefficient conceal information?",
+    "payload": {
+      "options": [
+        "Distinguishing positive from negative slopes",
+        "Distinguishing r=.8 from r=−.8",
+        "Distinguishing magnitudes .2 and .9"
+      ]
+    },
+    "answer": [
+      "Distinguishing positive from negative slopes",
+      "Distinguishing r=.8 from r=−.8"
+    ],
+    "explanation": "Squaring loses sign while preserving order of absolute strengths.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31123,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which can coexist with a perfect positive correlation between predictions and observations?",
+    "payload": {
+      "options": [
+        "The relationship must curve",
+        "Poor squared-error performance",
+        "Predictions constant across rows",
+        "A systematic offset"
+      ]
+    },
+    "answer": [
+      "A systematic offset",
+      "Poor squared-error performance"
+    ],
+    "explanation": "A shifted line preserves correlation and may have very large errors. Constant predictions make correlation undefined.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31124,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A high R² accompanies a U-shaped residual plot. What should be considered?",
+    "payload": {
+      "options": [
+        "A nonlinear feature",
+        "Held-out comparison with a curved fit",
+        "Declaring every prediction unbiased"
+      ]
+    },
+    "answer": [
+      "A nonlinear feature",
+      "Held-out comparison with a curved fit"
+    ],
+    "explanation": "Structured errors suggest missed curvature even when much variation is captured.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31125,
+    "skill": "3.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which checks complement an aggregate validation R²?",
+    "payload": {
+      "options": [
+        "Report typical absolute error in target units",
+        "Inspect errors by region",
+        "Infer a causal effect directly"
+      ]
+    },
+    "answer": [
+      "Inspect errors by region",
+      "Report typical absolute error in target units"
+    ],
+    "explanation": "Subgroups can fail despite good averages. Absolute errors give operational scale absent from R².",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31126,
+    "skill": "3.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Squared errors.",
+    "payload": {
+      "options": [
+        "Mean baseline error sum of squares",
+        "Prediction error sum of squares",
+        "Explained sum of squares in intercept OLS"
+      ],
+      "items": [
+        "SSE",
+        "SST",
+        "SSR"
+      ]
+    },
+    "answer": [
+      "Prediction error sum of squares",
+      "Mean baseline error sum of squares",
+      "Explained sum of squares in intercept OLS"
+    ],
+    "explanation": "Compare residual squared loss with loss from predicting the evaluation mean. Lower SSE than SST gives positive R².",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31127,
+    "skill": "3.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Evaluation scores.",
+    "payload": {
+      "options": [
+        "Mean baseline error matched",
+        "Exact predictions on nonconstant data",
+        "Baseline has lower SSE"
+      ],
+      "items": [
+        "R² of one",
+        "R² of zero",
+        "Negative R²"
+      ]
+    },
+    "answer": [
+      "Exact predictions on nonconstant data",
+      "Mean baseline error matched",
+      "Baseline has lower SSE"
+    ],
+    "explanation": "Negative R² means the error ratio exceeds one. Training OLS with intercept can always choose the sample mean and cannot do worse.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31128,
+    "skill": "3.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Parameter penalty.",
+    "payload": {
+      "options": [
+        "Number of cases",
+        "Predictors excluding intercept",
+        "Residual degrees of freedom"
+      ],
+      "items": [
+        "n",
+        "p",
+        "n−p−1"
+      ]
+    },
+    "answer": [
+      "Number of cases",
+      "Predictors excluding intercept",
+      "Residual degrees of freedom"
+    ],
+    "explanation": "Nested OLS can retain the old solution, so training SSE cannot rise. Additional predictors consume degrees of freedom and adjusted fit may rise or fall.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31129,
+    "skill": "3.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Simple regression.",
+    "payload": {
+      "options": [
+        "Strong downward linear relationship",
+        "Strong upward linear relationship",
+        "Weak linear association"
+      ],
+      "items": [
+        "r near −1",
+        "r near zero",
+        "r near +1"
+      ]
+    },
+    "answer": [
+      "Strong downward linear relationship",
+      "Weak linear association",
+      "Strong upward linear relationship"
+    ],
+    "explanation": "For simple training OLS with intercept square Pearson r. Direction disappears and magnitudes above about .7071 give R² above one half.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31130,
+    "skill": "3.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Fit assessment.",
+    "payload": {
+      "options": [
+        "Performance on separate observations",
+        "Pattern in errors",
+        "Joint slope evidence"
+      ],
+      "items": [
+        "Global F test",
+        "Residual plot",
+        "Held-out score"
+      ]
+    },
+    "answer": [
+      "Joint slope evidence",
+      "Pattern in errors",
+      "Performance on separate observations"
+    ],
+    "explanation": "Explained training variation describes in-sample fit. Residual patterns, causal interpretation and out-of-sample behavior need other checks.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31131,
+    "skill": "3.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort held-out cases for SST 100.",
+    "payload": {
+      "options": [
+        "Beats mean baseline",
+        "Worse than mean baseline"
+      ],
+      "items": [
+        "SSE 101",
+        "SSE 99",
+        "SSE 210",
+        "SSE 12"
+      ]
+    },
+    "answer": [
+      "Worse than mean baseline",
+      "Beats mean baseline",
+      "Worse than mean baseline",
+      "Beats mean baseline"
+    ],
+    "explanation": "Compare residual squared loss with loss from predicting the evaluation mean. Lower SSE than SST gives positive R².",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31132,
+    "skill": "3.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort models on nonconstant targets.",
+    "payload": {
+      "options": [
+        "Nonnegative R² guaranteed",
+        "Negative R² possible"
+      ],
+      "items": [
+        "Ordinary training OLS with intercept",
+        "Held-out regression",
+        "Constant mean prediction",
+        "Training fit without intercept"
+      ]
+    },
+    "answer": [
+      "Nonnegative R² guaranteed",
+      "Negative R² possible",
+      "Nonnegative R² guaranteed",
+      "Negative R² possible"
+    ],
+    "explanation": "Negative R² means the error ratio exceeds one. Training OLS with intercept can always choose the sample mean and cannot do worse.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31133,
+    "skill": "3.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes when extra predictors enter nested training OLS with intercept and fixed rows.",
+    "payload": {
+      "options": [
+        "Cannot increase",
+        "Can increase"
+      ],
+      "items": [
+        "Training SSE",
+        "Residual degrees of freedom",
+        "Adjusted R²",
+        "Training R²"
+      ]
+    },
+    "answer": [
+      "Cannot increase",
+      "Cannot increase",
+      "Can increase",
+      "Can increase"
+    ],
+    "explanation": "Nested OLS can retain the old solution, so training SSE cannot rise. Additional predictors consume degrees of freedom and adjusted fit may rise or fall.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31134,
+    "skill": "3.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort simple OLS training fits with intercept by R² above or below .5.",
+    "payload": {
+      "options": [
+        "Above .5",
+        "Below .5"
+      ],
+      "items": [
+        "r=.8",
+        "r=.6",
+        "r=−.9",
+        "r=−.2"
+      ]
+    },
+    "answer": [
+      "Above .5",
+      "Below .5",
+      "Above .5",
+      "Below .5"
+    ],
+    "explanation": "For simple training OLS with intercept square Pearson r. Direction disappears and magnitudes above about .7071 give R² above one half.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31135,
+    "skill": "3.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort possible interpretations of high training R² with intercept OLS.",
+    "payload": {
+      "options": [
+        "Supported by the fit",
+        "Needs separate evidence"
+      ],
+      "items": [
+        "Causal effect",
+        "Strong test-set performance",
+        "Strong in-sample baseline improvement",
+        "Small SSE relative to SST"
+      ]
+    },
+    "answer": [
+      "Needs separate evidence",
+      "Needs separate evidence",
+      "Supported by the fit",
+      "Supported by the fit"
+    ],
+    "explanation": "Explained training variation describes in-sample fit. Residual patterns, causal interpretation and out-of-sample behavior need other checks.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31136,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain why a mean-only predictor on its own nonconstant training set gets R² zero.",
+    "payload": {},
+    "answer": [
+      "Its squared loss is the total centered sum of squares. The error ratio is one and R² subtracts it from one."
+    ],
+    "explanation": "Its squared loss is the total centered sum of squares. The error ratio is one and R² subtracts it from one.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Its squared loss is the total centered sum of squares",
+        "The error ratio is one and R² subtracts it from one"
+      ],
+      "concepts": [
+        "Mean baseline",
+        "The error ratio is one and R² subtracts it from one"
+      ],
+      "misconceptions": [
+        "Equating zero with perfect predictions"
+      ],
+      "example_feedback": "A complete response also explains why. The error ratio is one and R² subtracts it from one."
+    }
+  },
+  {
+    "id": 31137,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A validation slice has constant target values. Why is ordinary R² problematic?",
+    "payload": {},
+    "answer": [
+      "Total variation about the slice mean is zero. The usual error ratio divides by zero so report a direct error metric."
+    ],
+    "explanation": "Total variation about the slice mean is zero. The usual error ratio divides by zero so report a direct error metric.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Total variation about the slice mean is zero",
+        "The usual error ratio divides by zero so report a direct error metric"
+      ],
+      "concepts": [
+        "Mean baseline",
+        "The usual error ratio divides by zero so report a direct error metric"
+      ],
+      "misconceptions": [
+        "Assuming the formula always yields zero"
+      ],
+      "example_feedback": "A complete response also explains why. The usual error ratio divides by zero so report a direct error metric."
+    }
+  },
+  {
+    "id": 31138,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A forecast tracks every peak but systematically overshoots. How can R² become negative?",
+    "payload": {},
+    "answer": [
+      "A large offset can dominate squared loss. Error can exceed the evaluation-mean baseline despite strong correlation."
+    ],
+    "explanation": "A large offset can dominate squared loss. Error can exceed the evaluation-mean baseline despite strong correlation.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "A large offset can dominate squared loss",
+        "Error can exceed the evaluation-mean baseline despite strong correlation"
+      ],
+      "concepts": [
+        "Negative scores",
+        "Error can exceed the evaluation-mean baseline despite strong correlation"
+      ],
+      "misconceptions": [
+        "Assuming correct ordering guarantees positive R²"
+      ],
+      "example_feedback": "A complete response also explains why. Error can exceed the evaluation-mean baseline despite strong correlation."
+    }
+  },
+  {
+    "id": 31139,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why investigate a negative training R² for an allegedly exact ordinary least squares fit with intercept on varying targets?",
+    "payload": {},
+    "answer": [
+      "The intercept-only mean fit is available. Optimized squared loss cannot exceed that baseline so check data and scoring."
+    ],
+    "explanation": "The intercept-only mean fit is available. Optimized squared loss cannot exceed that baseline so check data and scoring.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The intercept-only mean fit is available",
+        "Optimized squared loss cannot exceed that baseline so check data and scoring"
+      ],
+      "concepts": [
+        "Negative scores",
+        "Optimized squared loss cannot exceed that baseline so check data and scoring"
+      ],
+      "misconceptions": [
+        "Assuming every regression can have negative training R²"
+      ],
+      "example_feedback": "A complete response also explains why. Optimized squared loss cannot exceed that baseline so check data and scoring."
+    }
+  },
+  {
+    "id": 31140,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A model gains a predictor and tiny training R² improvement. Why inspect adjusted R²?",
+    "payload": {},
+    "answer": [
+      "Ordinary training fit can improve by chance. Adjusted R² penalizes the loss of residual degrees of freedom."
+    ],
+    "explanation": "Ordinary training fit can improve by chance. Adjusted R² penalizes the loss of residual degrees of freedom.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Ordinary training fit can improve by chance",
+        "Adjusted R² penalizes the loss of residual degrees of freedom"
+      ],
+      "concepts": [
+        "Adjusted scores",
+        "Adjusted R² penalizes the loss of residual degrees of freedom"
+      ],
+      "misconceptions": [
+        "Assuming every gain justifies complexity"
+      ],
+      "example_feedback": "A complete response also explains why. Adjusted R² penalizes the loss of residual degrees of freedom."
+    }
+  },
+  {
+    "id": 31141,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Does choosing the largest adjusted R² guarantee deployment performance?",
+    "payload": {},
+    "answer": [
+      "It remains an in-sample comparison. Evaluate separately on representative unseen cases."
+    ],
+    "explanation": "It remains an in-sample comparison. Evaluate separately on representative unseen cases.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It remains an in-sample comparison",
+        "Evaluate separately on representative unseen cases"
+      ],
+      "concepts": [
+        "Adjusted scores",
+        "Evaluate separately on representative unseen cases"
+      ],
+      "misconceptions": [
+        "Treating the penalty as validation"
+      ],
+      "example_feedback": "A complete response also explains why. Evaluate separately on representative unseen cases."
+    }
+  },
+  {
+    "id": 31142,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Can you infer whether revenue rises with spend from a simple regression R² of .64 alone?",
+    "payload": {},
+    "answer": [
+      "No, the sign is lost. Both positive and negative correlations of magnitude .8 yield that value with an intercept."
+    ],
+    "explanation": "No, the sign is lost. Both positive and negative correlations of magnitude .8 yield that value with an intercept.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, the sign is lost",
+        "Both positive and negative correlations of magnitude .8 yield that value with an intercept"
+      ],
+      "concepts": [
+        "Correlation",
+        "Both positive and negative correlations of magnitude .8 yield that value with an intercept"
+      ],
+      "misconceptions": [
+        "Reporting a positive slope automatically"
+      ],
+      "example_feedback": "A complete response also explains why. Both positive and negative correlations of magnitude .8 yield that value with an intercept."
+    }
+  },
+  {
+    "id": 31143,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why avoid using the squared correlation of one feature with target as the R² of a multivariable fit?",
+    "payload": {},
+    "answer": [
+      "Multiple predictors jointly determine fitted values. A single pairwise relationship omits additional conditional information."
+    ],
+    "explanation": "Multiple predictors jointly determine fitted values. A single pairwise relationship omits additional conditional information.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Multiple predictors jointly determine fitted values",
+        "A single pairwise relationship omits additional conditional information"
+      ],
+      "concepts": [
+        "Correlation",
+        "A single pairwise relationship omits additional conditional information"
+      ],
+      "misconceptions": [
+        "Extending the simple regression identity to each feature"
+      ],
+      "example_feedback": "A complete response also explains why. A single pairwise relationship omits additional conditional information."
+    }
+  },
+  {
+    "id": 31144,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A regional model has high R² but costly errors on expensive homes. What should be inspected?",
+    "payload": {},
+    "answer": [
+      "Review residuals within the high-price segment. Measure losses in currency against business tolerance."
+    ],
+    "explanation": "Review residuals within the high-price segment. Measure losses in currency against business tolerance.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Review residuals within the high-price segment",
+        "Measure losses in currency against business tolerance"
+      ],
+      "concepts": [
+        "Model checks",
+        "Measure losses in currency against business tolerance"
+      ],
+      "misconceptions": [
+        "Relying on total explained variation"
+      ],
+      "example_feedback": "A complete response also explains why. Measure losses in currency against business tolerance."
+    }
+  },
+  {
+    "id": 31145,
+    "skill": "3.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why compare regressors on the same evaluation records?",
+    "payload": {},
+    "answer": [
+      "The denominator depends on target variation. Using different slices can change R² independently of relative errors."
+    ],
+    "explanation": "The denominator depends on target variation. Using different slices can change R² independently of relative errors.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The denominator depends on target variation",
+        "Using different slices can change R² independently of relative errors"
+      ],
+      "concepts": [
+        "Model checks",
+        "Using different slices can change R² independently of relative errors"
+      ],
+      "misconceptions": [
+        "Treating R² as independent of sample mix"
+      ],
+      "example_feedback": "A complete response also explains why. Using different slices can change R² independently of relative errors."
+    }
+  },
+  {
+    "id": 31146,
+    "skill": "3.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "SSE is 56 and SST is 8. Enter R².",
+    "payload": {},
+    "answer": [
+      "-6"
+    ],
+    "explanation": "Compute one minus 56 divided by eight.",
+    "concept": "Negative scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31147,
+    "skill": "3.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "In simple OLS with intercept and nonconstant variables, R²=.81 and slope is positive. Enter r.",
+    "payload": {},
+    "answer": [
+      "0.9"
+    ],
+    "explanation": "Take the positive square root because the slope is positive.",
+    "concept": "Correlation",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31148,
+    "skill": "3.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For n=30 with two predictors plus an intercept, enter the residual degrees of freedom.",
+    "payload": {},
+    "answer": [
+      "27"
+    ],
+    "explanation": "Subtract three estimated coefficients from 30.",
+    "concept": "Adjusted scores",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31149,
+    "skill": "3.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For OLS with intercept, SST=80 and SSE=20. Enter explained sum of squares.",
+    "payload": {},
+    "answer": [
+      "60"
+    ],
+    "explanation": "The ordinary in-sample decomposition gives 80 minus 20.",
+    "concept": "Mean baseline",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31150,
+    "skill": "3.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "MSR is 12 and residual MSE is 3. Enter the overall F statistic.",
+    "payload": {},
+    "answer": [
+      "4"
+    ],
+    "explanation": "Divide the explained mean square by the residual mean square.",
+    "concept": "Model checks",
+    "reference": "learn/3.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

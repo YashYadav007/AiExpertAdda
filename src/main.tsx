@@ -43,6 +43,7 @@ import "katex/dist/katex.min.css";
 import curriculum from "./content.generated.json";
 import { SkillLab } from "./Labs";
 import "./style.css";
+import { Assessment } from "./Assessment";
 
 type Language = "en" | "hi";
 type User = {
@@ -212,11 +213,10 @@ function SignIn({ onLogin }: { onLogin: (a: Auth) => void }) {
         <section className="login-art">
           <div className="art-copy">
             <span className="eyebrow">
-              <span className="dot" /> THE COLLEAGUES’ STUDY CLUB
+              <span className="dot" /> WORKERA STUDY GROUP
             </span>
             <h1>
-              Build your
-              <br /> AI <em>expertise.</em>
+              AI Expert <em>Adda</em>
             </h1>
             <p>
               Because AI experts aren’t born.
@@ -676,18 +676,13 @@ function Home({
   const last = progress.visits[0]?.skill,
     done = Object.values(progress.records).filter((r) => r.completed).length;
   const icons = [Layers3, Cpu, FlaskConical, Sparkles];
-  const descriptions = [
-    "Start with foundational statistics and build the intuition behind the formulas.",
-    "Core AI learning materials are pending.",
-    "Specialization materials are pending.",
-    "Generative AI materials are pending.",
-  ];
+  const descriptions = ["Statistics · 20 skills", "", "", ""];
   return (
     <main className="page home">
       <div className="welcome">
         <div>
           <h1>Welcome, {user.display_name}.</h1>
-          <p>Pick up where you left off or explore your learning path.</p>
+          <p>AI Expert study plan</p>
         </div>
         <div className="greeting-icon">
           <Sparkles size={30} />
@@ -841,6 +836,7 @@ function StudySessions({
   );
 }
 function StatsPage({
+  csrf,
   progress,
   go,
   tab,
@@ -848,6 +844,7 @@ function StatsPage({
   progress: Progress;
   go: (route: string) => void;
   tab: string;
+  csrf: string;
 }) {
   const done = Object.values(progress.records).filter(
     (r) => r.completed,
@@ -877,21 +874,13 @@ function StatsPage({
         ))}
       </div>
       {tab === "test" ? (
-        <section className="surface">
-          <h2>Assessments are pending</h2>
-          <p>
-            Domain, subdomain and skill tests will be available when their
-            question banks are added.
-          </p>
-        </section>
+        <Assessment api={api} csrf={csrf} go={go} />
       ) : tab === "progress" ? (
         <>
+          <Assessment historyOnly api={api} csrf={csrf} go={go} />
           <section className="surface">
             <h2>Reading progress</h2>
-            <p>
-              {done} of 20 skills read. Assessment mastery has no recorded
-              results.
-            </p>
+            <p>{done} of 20 skills read.</p>
             <ProgressBar completed={done} />
             <div className="progress-list">
               {skills.map((s) => (
@@ -1462,6 +1451,16 @@ function App() {
             Learn
           </button>
           <button
+            aria-current={
+              route === "test" || route.startsWith("attempt/")
+                ? "page"
+                : undefined
+            }
+            onClick={() => go("test")}
+          >
+            Tests
+          </button>
+          <button
             aria-current={route === "progress" ? "page" : undefined}
             onClick={() => go("progress")}
           >
@@ -1534,12 +1533,23 @@ function App() {
             <p>Opening the lesson…</p>
           </main>
         )
+      ) : /^attempt\/\d+$/.test(route) ? (
+        <main className="page attempt">
+          <a href="#test">← Statistics tests</a>
+          <Assessment
+            api={api}
+            key={route}
+            csrf={csrf}
+            go={go}
+            id={Number(route.split("/")[1])}
+          />
+        </main>
       ) : route === "admin" && user.role === "admin" ? (
         <Admin csrf={csrf} onError={handleError} />
       ) : route === "core" ? (
         <Core go={go} />
       ) : ["statistics", "progress", "test"].includes(route) ? (
-        <StatsPage tab={route} progress={progress} go={go} />
+        <StatsPage csrf={csrf} tab={route} progress={progress} go={go} />
       ) : (
         <Home user={user} progress={progress} go={go} />
       )}

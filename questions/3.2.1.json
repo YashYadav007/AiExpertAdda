@@ -1,0 +1,1637 @@
+[
+  {
+    "id": 32101,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Actual latency is 120 and predicted latency is 100. Which residual follows?",
+    "payload": {
+      "options": [
+        "−20",
+        "+20",
+        "0.2"
+      ]
+    },
+    "answer": "+20",
+    "explanation": "Subtract the prediction from the observation. The model underpredicts by twenty.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32102,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fitted residual is negative. What should the developer infer?",
+    "payload": {
+      "options": [
+        "Prediction falls below the observation",
+        "Prediction exceeds the observation"
+      ]
+    },
+    "answer": "Prediction exceeds the observation",
+    "explanation": "A negative actual-minus-predicted value indicates overprediction.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32103,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Large positive and negative residuals cancel. Which summary still captures size?",
+    "payload": {
+      "options": [
+        "Mean absolute error",
+        "Mean signed error"
+      ]
+    },
+    "answer": "Mean absolute error",
+    "explanation": "Absolute values prevent cancellation of opposite signs.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32104,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "What issue is visible in the residual plot as fitted values grow?",
+    "payload": {
+      "options": [
+        "Unequal error variance",
+        "Strong serial dependence alone",
+        "A shift in the average alone"
+      ],
+      "plot": {
+        "x": "Fitted",
+        "y": "Residual",
+        "series": [
+          {
+            "points": [
+              [
+                1,
+                -0.1
+              ],
+              [
+                1,
+                -0.05
+              ],
+              [
+                1,
+                0.05
+              ],
+              [
+                1,
+                0.1
+              ],
+              [
+                2,
+                -0.2
+              ],
+              [
+                2,
+                -0.1
+              ],
+              [
+                2,
+                0.1
+              ],
+              [
+                2,
+                0.2
+              ],
+              [
+                3,
+                -0.3
+              ],
+              [
+                3,
+                -0.15
+              ],
+              [
+                3,
+                0.15
+              ],
+              [
+                3,
+                0.3
+              ],
+              [
+                4,
+                -0.4
+              ],
+              [
+                4,
+                -0.2
+              ],
+              [
+                4,
+                0.2
+              ],
+              [
+                4,
+                0.4
+              ],
+              [
+                5,
+                -0.5
+              ],
+              [
+                5,
+                -0.25
+              ],
+              [
+                5,
+                0.25
+              ],
+              [
+                5,
+                0.5
+              ],
+              [
+                6,
+                -0.6
+              ],
+              [
+                6,
+                -0.3
+              ],
+              [
+                6,
+                0.3
+              ],
+              [
+                6,
+                0.6
+              ],
+              [
+                7,
+                -0.7
+              ],
+              [
+                7,
+                -0.35
+              ],
+              [
+                7,
+                0.35
+              ],
+              [
+                7,
+                0.7
+              ],
+              [
+                8,
+                -0.8
+              ],
+              [
+                8,
+                -0.4
+              ],
+              [
+                8,
+                0.4
+              ],
+              [
+                8,
+                0.8
+              ],
+              [
+                9,
+                -0.9
+              ],
+              [
+                9,
+                -0.45
+              ],
+              [
+                9,
+                0.45
+              ],
+              [
+                9,
+                0.9
+              ],
+              [
+                10,
+                -1.0
+              ],
+              [
+                10,
+                -0.5
+              ],
+              [
+                10,
+                0.5
+              ],
+              [
+                10,
+                1.0
+              ],
+              [
+                11,
+                -1.1
+              ],
+              [
+                11,
+                -0.55
+              ],
+              [
+                11,
+                0.55
+              ],
+              [
+                11,
+                1.1
+              ],
+              [
+                12,
+                -1.2
+              ],
+              [
+                12,
+                -0.6
+              ],
+              [
+                12,
+                0.6
+              ],
+              [
+                12,
+                1.2
+              ],
+              [
+                13,
+                -1.3
+              ],
+              [
+                13,
+                -0.65
+              ],
+              [
+                13,
+                0.65
+              ],
+              [
+                13,
+                1.3
+              ],
+              [
+                14,
+                -1.4
+              ],
+              [
+                14,
+                -0.7
+              ],
+              [
+                14,
+                0.7
+              ],
+              [
+                14,
+                1.4
+              ],
+              [
+                15,
+                -1.5
+              ],
+              [
+                15,
+                -0.75
+              ],
+              [
+                15,
+                0.75
+              ],
+              [
+                15,
+                1.5
+              ],
+              [
+                16,
+                -1.6
+              ],
+              [
+                16,
+                -0.8
+              ],
+              [
+                16,
+                0.8
+              ],
+              [
+                16,
+                1.6
+              ],
+              [
+                17,
+                -1.7
+              ],
+              [
+                17,
+                -0.85
+              ],
+              [
+                17,
+                0.85
+              ],
+              [
+                17,
+                1.7
+              ],
+              [
+                18,
+                -1.8
+              ],
+              [
+                18,
+                -0.9
+              ],
+              [
+                18,
+                0.9
+              ],
+              [
+                18,
+                1.8
+              ],
+              [
+                19,
+                -1.9
+              ],
+              [
+                19,
+                -0.95
+              ],
+              [
+                19,
+                0.95
+              ],
+              [
+                19,
+                1.9
+              ],
+              [
+                20,
+                -2.0
+              ],
+              [
+                20,
+                -1.0
+              ],
+              [
+                20,
+                1.0
+              ],
+              [
+                20,
+                2.0
+              ],
+              [
+                21,
+                -2.1
+              ],
+              [
+                21,
+                -1.05
+              ],
+              [
+                21,
+                1.05
+              ],
+              [
+                21,
+                2.1
+              ],
+              [
+                22,
+                -2.2
+              ],
+              [
+                22,
+                -1.1
+              ],
+              [
+                22,
+                1.1
+              ],
+              [
+                22,
+                2.2
+              ]
+            ],
+            "kind": "dots"
+          }
+        ]
+      }
+    },
+    "answer": "Unequal error variance",
+    "explanation": "The vertical spread widens into a funnel around zero, suggesting heteroscedasticity.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32105,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A U-shaped residual pattern recurs across validation folds. What should be investigated?",
+    "payload": {
+      "options": [
+        "A missing nonlinear term",
+        "Only a larger intercept"
+      ]
+    },
+    "answer": "A missing nonlinear term",
+    "explanation": "A constant shift cannot remove curvature that varies with fitted values.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32106,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A time-order residual graph shows repeated weekly cycles. Which assumption deserves attention?",
+    "payload": {
+      "options": [
+        "Independence across time",
+        "The target must be categorical"
+      ]
+    },
+    "answer": "Independence across time",
+    "explanation": "Repeated runs suggest temporal dependence or a missing calendar effect.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32107,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An OLS model includes an intercept. Why is its training mean residual nearly zero?",
+    "payload": {
+      "options": [
+        "It proves errors are normally distributed",
+        "The fitted normal equations enforce it"
+      ]
+    },
+    "answer": "The fitted normal equations enforce it",
+    "explanation": "The intercept optimization forces the residual sum to vanish up to rounding.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32108,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Must a held-out sample have errors summing to zero?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes for every fitted OLS model"
+      ]
+    },
+    "answer": "No",
+    "explanation": "The algebraic constraint applies to the observations used during fitting.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32109,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The Q–Q plot bends strongly at both ends. What is the immediate concern?",
+    "payload": {
+      "options": [
+        "A guaranteed change in the mean slope",
+        "Tail departures from normality"
+      ]
+    },
+    "answer": "Tail departures from normality",
+    "explanation": "The plot compares ordered residual quantiles with a normal reference.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32110,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which plotted observation has highest leverage in simple linear regression with intercept?",
+    "payload": {
+      "options": [
+        "The central point with the largest vertical deviation",
+        "The point closest to the predictor mean",
+        "The isolated point at the far right"
+      ],
+      "plot": {
+        "x": "Predictor",
+        "y": "Response",
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0.7596289294438369
+              ],
+              [
+                1,
+                1.853507288340607
+              ],
+              [
+                2,
+                2.9611973565233254
+              ],
+              [
+                3,
+                3.0350465903423087
+              ],
+              [
+                4,
+                4.339488297551608
+              ],
+              [
+                5,
+                5.1738131040056325
+              ],
+              [
+                6,
+                6.348418416792216
+              ],
+              [
+                7,
+                7.826726007851117
+              ],
+              [
+                8,
+                8.202237038229041
+              ],
+              [
+                9,
+                9.336236415326495
+              ],
+              [
+                5,
+                24
+              ],
+              [
+                29,
+                29
+              ]
+            ],
+            "kind": "dots"
+          }
+        ]
+      }
+    },
+    "answer": "The isolated point at the far right",
+    "explanation": "Leverage depends on distance from the predictor mean and the spread of X.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32111,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An ordinary-sized file has unusually high processing time relative to the fit. What does that suggest first?",
+    "payload": {
+      "options": [
+        "A response outlier",
+        "Necessarily high leverage"
+      ]
+    },
+    "answer": "A response outlier",
+    "explanation": "A large vertical discrepancy concerns the response. Leverage depends on predictor configuration.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32112,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A distant predictor lies exactly on the original fitted line. What can coexist?",
+    "payload": {
+      "options": [
+        "High leverage and little influence",
+        "Large residual by necessity"
+      ]
+    },
+    "answer": "High leverage and little influence",
+    "explanation": "Adding a point with zero discrepancy can leave the fitted coefficients unchanged.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32113,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Deleting one point rotates a regression line substantially. What has been demonstrated?",
+    "payload": {
+      "options": [
+        "Normality",
+        "Heteroscedasticity",
+        "Influence"
+      ]
+    },
+    "answer": "Influence",
+    "explanation": "Influence measures change in the fit when an observation is removed.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32114,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why inspect a point with high Cook’s distance?",
+    "payload": {
+      "options": [
+        "It combines leverage and residual information",
+        "It directly estimates error independence"
+      ]
+    },
+    "answer": "It combines leverage and residual information",
+    "explanation": "Cook’s distance summarizes changes to fitted values driven by both discrepancy and position.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32115,
+    "skill": "3.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "How does external studentization estimate residual scale?",
+    "payload": {
+      "options": [
+        "With the observation omitted",
+        "Using only the largest residual",
+        "Using the predictor SD only"
+      ]
+    },
+    "answer": "With the observation omitted",
+    "explanation": "Deleting the point prevents it from inflating its own scale estimate.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32116,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A residual is −6 under observed minus fitted. What follows?",
+    "payload": {
+      "options": [
+        "Absolute error is six",
+        "The forecast overshoots",
+        "The outcome is negative",
+        "Squared loss is 36"
+      ]
+    },
+    "answer": [
+      "The forecast overshoots",
+      "Squared loss is 36",
+      "Absolute error is six"
+    ],
+    "explanation": "The fitted value is six higher than the observed value regardless of the outcome sign.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32117,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which operations remove residual direction?",
+    "payload": {
+      "options": [
+        "Multiplying by two",
+        "Dividing by a positive scale",
+        "Taking absolute values",
+        "Squaring"
+      ]
+    },
+    "answer": [
+      "Taking absolute values",
+      "Squaring"
+    ],
+    "explanation": "Magnitude and square discard signs. Positive scaling preserves them.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32118,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A residual time sequence shows long runs above zero. What merits investigation?",
+    "payload": {
+      "options": [
+        "Serial dependence",
+        "A missing temporal trend",
+        "Constant variance is disproved by signs alone"
+      ]
+    },
+    "answer": [
+      "Serial dependence",
+      "A missing temporal trend"
+    ],
+    "explanation": "Persistent signs point to time structure, distinct from changing spread.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32119,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which patterns warrant checking the conditional mean function?",
+    "payload": {
+      "options": [
+        "A steadily rising residual average",
+        "Random symmetric noise of equal spread",
+        "Systematic waves around zero"
+      ]
+    },
+    "answer": [
+      "Systematic waves around zero",
+      "A steadily rising residual average"
+    ],
+    "explanation": "Predictable average errors indicate remaining signal.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32120,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For unweighted OLS with intercept on training data, which sums vanish up to rounding?",
+    "payload": {
+      "options": [
+        "Sum of absolute residuals in every fit",
+        "Residual sum of squares",
+        "Sum of residuals times fitted values",
+        "Sum of residuals"
+      ]
+    },
+    "answer": [
+      "Sum of residuals",
+      "Sum of residuals times fitted values"
+    ],
+    "explanation": "Residuals are orthogonal to the constant and fitted vector. Absolute errors do not cancel.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32121,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Where can nonzero mean residuals arise without a software bug?",
+    "payload": {
+      "options": [
+        "An exact unweighted training OLS solution with intercept",
+        "Fresh test data",
+        "Regression forced through the origin"
+      ]
+    },
+    "answer": [
+      "Fresh test data",
+      "Regression forced through the origin"
+    ],
+    "explanation": "The intercept normal equation applies only to the corresponding training fit.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32122,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which changes leave ordinary hat values unchanged in a full-rank intercept fit?",
+    "payload": {
+      "options": [
+        "Changing only responses",
+        "Adding an independent predictor always",
+        "Rescaling a predictor by a nonzero factor"
+      ]
+    },
+    "answer": [
+      "Changing only responses",
+      "Rescaling a predictor by a nonzero factor"
+    ],
+    "explanation": "The projector depends on the design column space, unchanged by unit conversion or response edits.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32123,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A point has unusual features and nearly zero error. What remains possible?",
+    "payload": {
+      "options": [
+        "A small deletion effect",
+        "It must be a large vertical outlier",
+        "Leverage must be zero",
+        "High leverage"
+      ]
+    },
+    "answer": [
+      "High leverage",
+      "A small deletion effect"
+    ],
+    "explanation": "Feature position and residual magnitude are distinct. A well-aligned point may hardly change the fit.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32124,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A single record changes the fitted slope markedly. Which actions are justified?",
+    "payload": {
+      "options": [
+        "Compare fits with and without the record",
+        "Delete it solely because it changes the slope",
+        "Check measurement provenance"
+      ]
+    },
+    "answer": [
+      "Check measurement provenance",
+      "Compare fits with and without the record"
+    ],
+    "explanation": "Influence warrants sensitivity analysis. Valid extreme data may be informative.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32125,
+    "skill": "3.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which features commonly combine to produce large Cook’s distance?",
+    "payload": {
+      "options": [
+        "High leverage",
+        "A negative residual sign specifically",
+        "Large standardized residual magnitude"
+      ]
+    },
+    "answer": [
+      "Large standardized residual magnitude",
+      "High leverage"
+    ],
+    "explanation": "Influence increases with squared error and leverage, independently of direction.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32126,
+    "skill": "3.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Residual arithmetic.",
+    "payload": {
+      "options": [
+        "Zero residual",
+        "Positive residual",
+        "Negative residual"
+      ],
+      "items": [
+        "Observed above fitted",
+        "Observed below fitted",
+        "Observed equals fitted"
+      ]
+    },
+    "answer": [
+      "Positive residual",
+      "Negative residual",
+      "Zero residual"
+    ],
+    "explanation": "Subtract prediction from observation. Positive residuals indicate underprediction and negative ones indicate overprediction.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32127,
+    "skill": "3.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Plot reading.",
+    "payload": {
+      "options": [
+        "Unequal variance",
+        "Possible serial dependence",
+        "Missing curvature"
+      ],
+      "items": [
+        "Residual U-shape",
+        "Widening funnel",
+        "Repeating cycles"
+      ]
+    },
+    "answer": [
+      "Missing curvature",
+      "Unequal variance",
+      "Possible serial dependence"
+    ],
+    "explanation": "A pattern in the residual center suggests missing mean structure. Changing width around a stable center points to nonconstant variance.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32128,
+    "skill": "3.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Training properties.",
+    "payload": {
+      "options": [
+        "Unobserved deviation",
+        "Zero sum",
+        "New outcome minus prediction"
+      ],
+      "items": [
+        "Intercept OLS training errors",
+        "Population error",
+        "Held-out residual"
+      ]
+    },
+    "answer": [
+      "Zero sum",
+      "Unobserved deviation",
+      "New outcome minus prediction"
+    ],
+    "explanation": "The OLS normal equations force orthogonality to the training design including the constant. They cannot establish independence or normality.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32129,
+    "skill": "3.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Unusual observations.",
+    "payload": {
+      "options": [
+        "Leverage concern",
+        "Response outlier concern",
+        "Influence concern"
+      ],
+      "items": [
+        "Extreme X",
+        "Large vertical discrepancy",
+        "Large refit change"
+      ]
+    },
+    "answer": [
+      "Leverage concern",
+      "Response outlier concern",
+      "Influence concern"
+    ],
+    "explanation": "Leverage depends on predictor location. Vertical discrepancy measures response error and influence concerns the change after omission.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32130,
+    "skill": "3.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Influence measures.",
+    "payload": {
+      "options": [
+        "Overall deletion effect on fit",
+        "Leverage",
+        "Scaled change in a coefficient"
+      ],
+      "items": [
+        "Hat diagonal",
+        "Cook’s distance",
+        "DFBETAS"
+      ]
+    },
+    "answer": [
+      "Leverage",
+      "Overall deletion effect on fit",
+      "Scaled change in a coefficient"
+    ],
+    "explanation": "Deletion diagnostics estimate what changes if a row is omitted. They may be computed using full-fit formulas without explicitly refitting.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32131,
+    "skill": "3.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort pairs given as (actual, prediction).",
+    "payload": {
+      "options": [
+        "Underprediction",
+        "Overprediction"
+      ],
+      "items": [
+        "(3,1)",
+        "(120,100)",
+        "(6,9)",
+        "(75,90)"
+      ]
+    },
+    "answer": [
+      "Underprediction",
+      "Underprediction",
+      "Overprediction",
+      "Overprediction"
+    ],
+    "explanation": "Subtract prediction from observation. Positive residuals indicate underprediction and negative ones indicate overprediction.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32132,
+    "skill": "3.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort follow-up checks for regression patterns.",
+    "payload": {
+      "options": [
+        "Investigate spread",
+        "Investigate mean structure"
+      ],
+      "items": [
+        "Repeated weekly mean shift",
+        "U-shaped average residual",
+        "Widening band around zero",
+        "Narrowing band around zero"
+      ]
+    },
+    "answer": [
+      "Investigate mean structure",
+      "Investigate mean structure",
+      "Investigate spread",
+      "Investigate spread"
+    ],
+    "explanation": "A pattern in the residual center suggests missing mean structure. Changing width around a stable center points to nonconstant variance.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32133,
+    "skill": "3.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort claims about full-rank training OLS with intercept.",
+    "payload": {
+      "options": [
+        "Algebraic property",
+        "Requires separate assessment"
+      ],
+      "items": [
+        "Independent errors",
+        "Residuals orthogonal to included predictors",
+        "Normal errors",
+        "Mean residual zero"
+      ]
+    },
+    "answer": [
+      "Requires separate assessment",
+      "Algebraic property",
+      "Requires separate assessment",
+      "Algebraic property"
+    ],
+    "explanation": "The OLS normal equations force orthogonality to the training design including the constant. They cannot establish independence or normality.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32134,
+    "skill": "3.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort observations relative to X centered near 0 and a fitted line y=x.",
+    "payload": {
+      "options": [
+        "Ordinary X far off trend",
+        "Unusual X on trend"
+      ],
+      "items": [
+        "(1,−70)",
+        "(100,100)",
+        "(−90,−90)",
+        "(0,80)"
+      ]
+    },
+    "answer": [
+      "Ordinary X far off trend",
+      "Unusual X on trend",
+      "Unusual X on trend",
+      "Ordinary X far off trend"
+    ],
+    "explanation": "Leverage depends on predictor location. Vertical discrepancy measures response error and influence concerns the change after omission.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32135,
+    "skill": "3.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort diagnostic steps by use of deletion information.",
+    "payload": {
+      "options": [
+        "Uses omission or deletion effect",
+        "Uses full fit alone"
+      ],
+      "items": [
+        "Internal studentization",
+        "Raw fitted residual",
+        "External studentization",
+        "Cook’s distance"
+      ]
+    },
+    "answer": [
+      "Uses full fit alone",
+      "Uses full fit alone",
+      "Uses omission or deletion effect",
+      "Uses omission or deletion effect"
+    ],
+    "explanation": "Deletion diagnostics estimate what changes if a row is omitted. They may be computed using full-fit formulas without explicitly refitting.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32136,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A demand model predicts 80 orders and sees 97. Interpret the residual.",
+    "payload": {},
+    "answer": [
+      "Observed minus predicted gives positive seventeen. The forecast underestimates demand by seventeen orders."
+    ],
+    "explanation": "Observed minus predicted gives positive seventeen. The forecast underestimates demand by seventeen orders.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Observed minus predicted gives positive seventeen",
+        "The forecast underestimates demand by seventeen orders"
+      ],
+      "concepts": [
+        "Signed errors",
+        "The forecast underestimates demand by seventeen orders"
+      ],
+      "misconceptions": [
+        "Reversing the sign"
+      ],
+      "example_feedback": "A complete response also explains why. The forecast underestimates demand by seventeen orders."
+    }
+  },
+  {
+    "id": 32137,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why can average signed error be near zero despite unreliable delivery estimates?",
+    "payload": {},
+    "answer": [
+      "Overestimates cancel underestimates. Absolute or squared errors retain error magnitude."
+    ],
+    "explanation": "Overestimates cancel underestimates. Absolute or squared errors retain error magnitude.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Overestimates cancel underestimates",
+        "Absolute or squared errors retain error magnitude"
+      ],
+      "concepts": [
+        "Signed errors",
+        "Absolute or squared errors retain error magnitude"
+      ],
+      "misconceptions": [
+        "Taking cancellation as proof of accuracy"
+      ],
+      "example_feedback": "A complete response also explains why. Absolute or squared errors retain error magnitude."
+    }
+  },
+  {
+    "id": 32138,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A residual cloud grows wider for larger invoices while staying centered. What is the concern?",
+    "payload": {},
+    "answer": [
+      "Conditional variance appears nonconstant. Uncertainty for large invoices may be underestimated by a common spread."
+    ],
+    "explanation": "Conditional variance appears nonconstant. Uncertainty for large invoices may be underestimated by a common spread.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Conditional variance appears nonconstant",
+        "Uncertainty for large invoices may be underestimated by a common spread"
+      ],
+      "concepts": [
+        "Diagnostic patterns",
+        "Uncertainty for large invoices may be underestimated by a common spread"
+      ],
+      "misconceptions": [
+        "Inferring mean bias from width alone"
+      ],
+      "example_feedback": "A complete response also explains why. Uncertainty for large invoices may be underestimated by a common spread."
+    }
+  },
+  {
+    "id": 32139,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Residuals form a smooth arc against fitted values. Suggest a next step.",
+    "payload": {},
+    "answer": [
+      "Investigate a missing nonlinear relationship. Compare an appropriate curved model on held-out data and recheck residuals."
+    ],
+    "explanation": "Investigate a missing nonlinear relationship. Compare an appropriate curved model on held-out data and recheck residuals.",
+    "concept": "Diagnostic patterns",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Investigate a missing nonlinear relationship",
+        "Compare an appropriate curved model on held-out data and recheck residuals"
+      ],
+      "concepts": [
+        "Diagnostic patterns",
+        "Compare an appropriate curved model on held-out data and recheck residuals"
+      ],
+      "misconceptions": [
+        "Only increasing the sample size"
+      ],
+      "example_feedback": "A complete response also explains why. Compare an appropriate curved model on held-out data and recheck residuals."
+    }
+  },
+  {
+    "id": 32140,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why is a zero training residual sum weak evidence of model adequacy for least squares with an intercept?",
+    "payload": {},
+    "answer": [
+      "The fitted intercept forces this constraint. Curvature or unequal spread can remain despite cancellation."
+    ],
+    "explanation": "The fitted intercept forces this constraint. Curvature or unequal spread can remain despite cancellation.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The fitted intercept forces this constraint",
+        "Curvature or unequal spread can remain despite cancellation"
+      ],
+      "concepts": [
+        "OLS properties",
+        "Curvature or unequal spread can remain despite cancellation"
+      ],
+      "misconceptions": [
+        "Treating a fitted identity as independent evidence"
+      ],
+      "example_feedback": "A complete response also explains why. Curvature or unequal spread can remain despite cancellation."
+    }
+  },
+  {
+    "id": 32141,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Can zero residual correlation with a fitted predictor rule out missed nonlinear structure?",
+    "payload": {},
+    "answer": [
+      "No, linear orthogonality can arise from the fit. A symmetric nonlinear pattern can still be visible in residuals."
+    ],
+    "explanation": "No, linear orthogonality can arise from the fit. A symmetric nonlinear pattern can still be visible in residuals.",
+    "concept": "OLS properties",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, linear orthogonality can arise from the fit",
+        "A symmetric nonlinear pattern can still be visible in residuals"
+      ],
+      "concepts": [
+        "OLS properties",
+        "A symmetric nonlinear pattern can still be visible in residuals"
+      ],
+      "misconceptions": [
+        "Equating zero linear correlation with independence"
+      ],
+      "example_feedback": "A complete response also explains why. A symmetric nonlinear pattern can still be visible in residuals."
+    }
+  },
+  {
+    "id": 32142,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A record has typical features but an extraordinary response. Distinguish its potential residual and leverage.",
+    "payload": {},
+    "answer": [
+      "Its vertical error may be large. Ordinary feature position can still give low leverage."
+    ],
+    "explanation": "Its vertical error may be large. Ordinary feature position can still give low leverage.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Its vertical error may be large",
+        "Ordinary feature position can still give low leverage"
+      ],
+      "concepts": [
+        "Leverage",
+        "Ordinary feature position can still give low leverage"
+      ],
+      "misconceptions": [
+        "Defining leverage by response magnitude"
+      ],
+      "example_feedback": "A complete response also explains why. Ordinary feature position can still give low leverage."
+    }
+  },
+  {
+    "id": 32143,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why inspect an isolated training point that sits almost exactly on the fitted line?",
+    "payload": {},
+    "answer": [
+      "Its unusual predictors may give it high leverage. The line may already have been pulled toward it so compare a deletion fit."
+    ],
+    "explanation": "Its unusual predictors may give it high leverage. The line may already have been pulled toward it so compare a deletion fit.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Its unusual predictors may give it high leverage",
+        "The line may already have been pulled toward it so compare a deletion fit"
+      ],
+      "concepts": [
+        "Leverage",
+        "The line may already have been pulled toward it so compare a deletion fit"
+      ],
+      "misconceptions": [
+        "Assuming a tiny residual proves irrelevance"
+      ],
+      "example_feedback": "A complete response also explains why. The line may already have been pulled toward it so compare a deletion fit."
+    }
+  },
+  {
+    "id": 32144,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A data scientist proposes dropping every observation with a large Cook’s distance. Respond.",
+    "payload": {},
+    "answer": [
+      "The statistic flags influential cases for investigation. Verify data validity and report sensitivity before removal."
+    ],
+    "explanation": "The statistic flags influential cases for investigation. Verify data validity and report sensitivity before removal.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The statistic flags influential cases for investigation",
+        "Verify data validity and report sensitivity before removal"
+      ],
+      "concepts": [
+        "Influence",
+        "Verify data validity and report sensitivity before removal"
+      ],
+      "misconceptions": [
+        "Equating influence with data corruption"
+      ],
+      "example_feedback": "A complete response also explains why. Verify data validity and report sensitivity before removal."
+    }
+  },
+  {
+    "id": 32145,
+    "skill": "3.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Describe a direct way to check whether a single customer drives a regression conclusion.",
+    "payload": {},
+    "answer": [
+      "Refit without that customer. Compare coefficients and relevant predictions with the full fit."
+    ],
+    "explanation": "Refit without that customer. Compare coefficients and relevant predictions with the full fit.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Refit without that customer",
+        "Compare coefficients and relevant predictions with the full fit"
+      ],
+      "concepts": [
+        "Influence",
+        "Compare coefficients and relevant predictions with the full fit"
+      ],
+      "misconceptions": [
+        "Checking the customer’s residual alone"
+      ],
+      "example_feedback": "A complete response also explains why. Compare coefficients and relevant predictions with the full fit."
+    }
+  },
+  {
+    "id": 32146,
+    "skill": "3.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Observation 90, fitted value 110. Enter the raw residual.",
+    "payload": {},
+    "answer": [
+      "-20"
+    ],
+    "explanation": "Subtract 110 from 90.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32147,
+    "skill": "3.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Residuals are −10, 20 and 0. Enter MAE.",
+    "payload": {},
+    "answer": [
+      "10"
+    ],
+    "explanation": "Their absolute values sum to thirty across three observations.",
+    "concept": "Signed errors",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32148,
+    "skill": "3.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Residual 8, residual SD 4 and leverage .36. Enter the internally standardized residual.",
+    "payload": {},
+    "answer": [
+      "2.5"
+    ],
+    "explanation": "Divide eight by 4 × √.64.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32149,
+    "skill": "3.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "An intercept model has three predictors and 40 rows with full column rank. Enter mean leverage.",
+    "payload": {},
+    "answer": [
+      "0.1"
+    ],
+    "explanation": "The four fitted coefficients give total leverage four over forty rows.",
+    "concept": "Leverage",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32150,
+    "skill": "3.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Which named distance combines residual size and leverage to flag influence? Enter the surname only.",
+    "payload": {},
+    "answer": [
+      "Cook",
+      "Cook’s",
+      "Cook's",
+      "Cooks"
+    ],
+    "explanation": "Cook’s distance compares fitted values with and without an observation.",
+    "concept": "Influence",
+    "reference": "learn/3.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

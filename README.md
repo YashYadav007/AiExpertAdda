@@ -2,9 +2,9 @@
 
 Because AI experts aren’t born. They’re trained.
 
-AI Expert Adda is a locally hosted study space for colleagues preparing for the Workera AI Expert examination. Core 1 includes the 20-skill **Statistical Thinking and Applications Fundamentals** module in English and Hinglish, with worked examples, reveal-answer checks, interactive labs, personal notes, bookmarks and reading progress.
+AI Expert Adda is a locally hosted study space for colleagues preparing for the Workera AI Expert examination. Core 1 includes the 20-skill **Statistical Thinking and Applications Fundamentals** module in English and Hinglish, with worked examples, reveal-answer checks, interactive labs, personal notes, bookmarks and reading progress. The Tests section includes 1,000 original Statistics questions with server-side scoring.
 
-![English Statistics lesson](screenshots/03-lesson-english-1920.png)
+![English Statistics lesson](screenshots/after/03-lesson-english-1920.png)
 
 ## Start on Windows
 
@@ -31,6 +31,25 @@ Setup needs access to the approved Python and npm package registries. After setu
 Run `scripts\setup.cmd` again and check that it finishes successfully. Then run `scripts\start.cmd` and leave that terminal open. Wait for Uvicorn to print its listening address, then open that address in Chrome or Edge. The default is [http://127.0.0.1:3000](http://127.0.0.1:3000). The startup script serves both the page and its API. Opening `index.html` directly or serving the source folder with Live Server skips that startup path.
 
 If Uvicorn reports that port 3000 is already in use, set `ADDA_PORT=3001` in `.env`, start again and open [http://127.0.0.1:3001](http://127.0.0.1:3001). If the correct address still fails, check the first red error in **F12 → Console** or the first failed `/assets/` request in **Network**.
+
+## Upgrade an existing installation
+
+Stop the server with Ctrl+C. In the existing checkout run the following commands one at a time. Confirm the backup succeeded before updating. Keep your database and existing administrator account.
+
+```bat
+scripts\backup.cmd
+git pull --ff-only
+scripts\setup.cmd
+scripts\start.cmd
+```
+
+## Take a test
+
+Choose **Tests** in the main navigation. Pick the Statistics domain, one subdomain or one skill, then select five or ten questions. Standard spreads coverage, Adaptive uses your history and Revision starts with outstanding errors. Practice lets you check and lock individual answers. Exam withholds explanations until submission. Leave written questions enabled for rubric-based self-review or clear the checkbox for an entirely automatic score.
+
+Wait for **Saved** before refreshing. **My progress** lists unfinished and submitted attempts, lesson links, observed performance and estimated mastery. Blank objective responses remain in the score denominator. Written responses never count toward that score.
+
+The [question bank report](QUESTION_BANK.md) documents coverage, sample questions and review limits. This public repository includes the keys for practice. These are original study exercises and carry no claim of official Workera exam content.
 
 ## Backup on Windows
 
@@ -69,13 +88,21 @@ Run `npm ci`, install `requirements.txt` in the active Python environment, and r
 Install `httpx==0.28.1` for the backend suite, and install Chromium for browser QA with `npx playwright install chromium`. To use a compatible installed browser, set `CHROMIUM_PATH` to its executable. Set `ADDA_SCREENSHOTS=1` before the browser suite to update the screenshot inventory.
 
 ```text
+python -m backend.bank
 python -m unittest discover -s tests -p "test_*.py"
 npm run test:math
 npm run test:browser
 ```
 
-See [architecture](ARCHITECTURE.md), [project state](PROJECT_STATE.md) and [handover](HANDOVER.md).
+See [test results](TEST_REPORT.md), [architecture](ARCHITECTURE.md), [project state](PROJECT_STATE.md) and [handover](HANDOVER.md).
 
 ## Captured views
 
-See [screenshots](screenshots/) for the login, homepage, English lesson, Hinglish Bayes lab, hypothesis lab and mobile layouts.
+| View | Before | After |
+|---|---|---|
+| Login | [Original](screenshots/01-login-1920.png) | [Revised](screenshots/after/01-login-1920.png) |
+| Home | [Original](screenshots/02-home-1920.png) | [Revised](screenshots/after/02-home-1920.png) |
+| Lesson | [Original](screenshots/03-lesson-english-1920.png) | [Revised](screenshots/after/03-lesson-english-1920.png) |
+| Mobile lab | [Original](screenshots/08-mobile-lab.png) | [Revised](screenshots/after/08-mobile-lab.png) |
+
+[Setup](screenshots/after/09-setup.png) · [Graph question](screenshots/after/13-graph.png) · [Sorting](screenshots/after/10-drag.png) · [Mobile sorting](screenshots/after/11-mobile-sort.png) · [Results](screenshots/after/12-results.png)

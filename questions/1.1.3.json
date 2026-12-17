@@ -1,0 +1,1219 @@
+[
+  {
+    "id": 11301,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A and B have chances .4 and .5 with overlap .2. Which relationship fits?",
+    "payload": {
+      "options": [
+        "Mutually exclusive",
+        "Independent",
+        "Perfect positive dependence"
+      ]
+    },
+    "answer": "Independent",
+    "explanation": "The overlap equals .4 times .5 and is positive.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11302,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fair die shows an even number. Does knowing this change the chance of six?",
+    "payload": {
+      "options": [
+        "No, it remains one sixth",
+        "Yes, to one third",
+        "Yes, to one half"
+      ]
+    },
+    "answer": "Yes, to one third",
+    "explanation": "Filtering to three even faces doubles the probability of six.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11303,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two independent components have success rates .9 and .8. Chance both succeed?",
+    "payload": {
+      "options": [
+        ".85",
+        ".70",
+        ".98",
+        ".72"
+      ]
+    },
+    "answer": ".72",
+    "explanation": "Independence permits multiplication of the marginal success rates.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11304,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A raffle draws two different names. How does the first winner affect their own chance on draw two?",
+    "payload": {
+      "options": [
+        "It equals the original chance",
+        "It falls to zero"
+      ]
+    },
+    "answer": "It falls to zero",
+    "explanation": "The first winner is absent from the remaining list.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11305,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A randomly chosen marble is returned and the bag thoroughly mixed. Does its color inform the next draw?",
+    "payload": {
+      "options": [
+        "Yes, repeated colors become less likely",
+        "No, composition is restored"
+      ]
+    },
+    "answer": "No, composition is restored",
+    "explanation": "The independent sampling mechanism restores every original probability.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11306,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Four green and six yellow balls are sampled without replacement. Given green first, which factor gives a second green?",
+    "payload": {
+      "options": [
+        "4/10",
+        "3/10",
+        "3/9",
+        "4/9"
+      ]
+    },
+    "answer": "3/9",
+    "explanation": "One green and one total unit leave the bag.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11307,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A ticket cannot win both positive-probability prizes. Are the wins independent?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Their intersection is zero while the product of their marginal probabilities is positive.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11308,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An impossible event is paired with a fair coin event. Does the product criterion hold?",
+    "payload": {
+      "options": [
+        "Yes",
+        "No, disjointness always precludes it"
+      ]
+    },
+    "answer": "Yes",
+    "explanation": "Both the joint probability and the product equal zero in this boundary case.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11309,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two nontrivial independent alarms can trigger together. Which claim follows?",
+    "payload": {
+      "options": [
+        "Their union needs overlap correction",
+        "Their probabilities add directly",
+        "One event must imply the other"
+      ]
+    },
+    "answer": "Their union needs overlap correction",
+    "explanation": "Positive marginal probabilities yield positive overlap under independence.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11310,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two cameras share variable lighting. What might make their errors independent within each group?",
+    "payload": {
+      "options": [
+        "Pooling lighting levels blindly",
+        "Conditioning on the lighting level"
+      ]
+    },
+    "answer": "Conditioning on the lighting level",
+    "explanation": "A shared cause can induce marginal dependence even with independent sensor noise within levels.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11311,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "On a symmetric grid of load deviations X, error cost equals X² and is uncorrelated with X. Does zero correlation establish independence?",
+    "payload": {
+      "options": [
+        "Additional evidence is needed",
+        "Zero correlation suffices"
+      ]
+    },
+    "answer": "Additional evidence is needed",
+    "explanation": "A nonlinear deterministic connection can have zero covariance.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11312,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Flipping fair coin one is independent of coin two. Coin two is independent of tails on coin one. Are heads and tails on coin one independent?",
+    "payload": {
+      "options": [
+        "Yes by transitivity",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Heads and tails on the same flip are exclusive. Independence cannot be chained this way.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11313,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two servers share a single power supply. What should a reliability engineer check before multiplying outage rates?",
+    "payload": {
+      "options": [
+        "Common failures",
+        "Only whether each server has the same marginal outage rate"
+      ]
+    },
+    "answer": "Common failures",
+    "explanation": "A shared supply can knock both offline and make the joint risk exceed the product.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11314,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A deployment succeeds with probability .8 and monitoring works given success with probability .9. Joint chance?",
+    "payload": {
+      "options": [
+        ".85 from averaging the stages",
+        ".72 even without independence",
+        "Unknown unless independence holds"
+      ]
+    },
+    "answer": ".72 even without independence",
+    "explanation": "The chain rule takes the conditional second factor directly.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11315,
+    "skill": "1.1.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Five fair independent flips were heads. Chance the next flip is tails?",
+    "payload": {
+      "options": [
+        "Less than .5",
+        ".5",
+        "Greater than .5"
+      ]
+    },
+    "answer": ".5",
+    "explanation": "Independence keeps the next marginal chance fixed despite the streak.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11316,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For independent A and B with positive chances, what must hold?",
+    "payload": {
+      "options": [
+        "P(A given B)=P(A)",
+        "Their joint probability is zero",
+        "Their overlap equals their marginal product",
+        "P(B given A)=P(B)"
+      ]
+    },
+    "answer": [
+      "P(A given B)=P(A)",
+      "P(B given A)=P(B)",
+      "Their overlap equals their marginal product"
+    ],
+    "explanation": "Independent positive-probability events overlap by the product of their probabilities.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11317,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A fair coin and an independent fair die are observed. Which claims hold?",
+    "payload": {
+      "options": [
+        "Heads and six have chance 1/12",
+        "A head rules out a six",
+        "Heads makes an even face more likely",
+        "A six leaves heads probability at .5"
+      ]
+    },
+    "answer": [
+      "Heads and six have chance 1/12",
+      "A six leaves heads probability at .5"
+    ],
+    "explanation": "Information about either device leaves the other distribution unchanged.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11318,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A bag has two red and two blue tokens. Without replacement, after red first, which statements hold?",
+    "payload": {
+      "options": [
+        "Blue is now more likely",
+        "Second red still has chance .5",
+        "A second red has chance one third",
+        "Three tokens remain"
+      ]
+    },
+    "answer": [
+      "Blue is now more likely",
+      "Three tokens remain",
+      "A second red has chance one third"
+    ],
+    "explanation": "One red and two blue tokens remain, making blue twice as likely.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11319,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which mechanisms can introduce dependence between trials?",
+    "payload": {
+      "options": [
+        "Sharing an unobserved random failure source",
+        "Independent fresh draws from an unchanged distribution",
+        "Sampling a mixed finite bag without replacement"
+      ]
+    },
+    "answer": [
+      "Sampling a mixed finite bag without replacement",
+      "Sharing an unobserved random failure source"
+    ],
+    "explanation": "Changing the composition or sharing a cause can link outcomes.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11320,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What follows from two disjoint events of positive mass?",
+    "payload": {
+      "options": [
+        "Joint probability zero",
+        "Observing either rules out the other",
+        "The product rule for independent events applies"
+      ]
+    },
+    "answer": [
+      "Joint probability zero",
+      "Observing either rules out the other"
+    ],
+    "explanation": "The product of two positive masses cannot match zero.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11321,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "On one fair die which pairs are independent?",
+    "payload": {
+      "options": [
+        "Even and greater than four",
+        "Prime and face two",
+        "Odd and divisible by three",
+        "Even and face four"
+      ]
+    },
+    "answer": [
+      "Even and greater than four",
+      "Odd and divisible by three"
+    ],
+    "explanation": "Each of the first two intersections has one face out of six, matching .5 × 1/3. The last pair is nested.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11322,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which observations alone fail to establish statistical independence?",
+    "payload": {
+      "options": [
+        "Equal marginal probabilities",
+        "A zero sample correlation",
+        "A complete joint distribution equal to the product of marginals"
+      ]
+    },
+    "answer": [
+      "A zero sample correlation",
+      "Equal marginal probabilities"
+    ],
+    "explanation": "Correlation can miss nonlinear structure and equal rates leave the overlap unknown.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11323,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Two sensors share light conditions. What can happen?",
+    "payload": {
+      "options": [
+        "They can be dependent overall",
+        "Conditional independence always implies marginal independence",
+        "Their noise can be independent at fixed illumination"
+      ]
+    },
+    "answer": [
+      "They can be dependent overall",
+      "Their noise can be independent at fixed illumination"
+    ],
+    "explanation": "Varying a common input can induce dependence after pooling.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11324,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Two independent backup links each fail with probability .1. Which statements hold?",
+    "payload": {
+      "options": [
+        "At least one works with probability .99",
+        "Both fail with probability .01",
+        "Exactly one fails with probability .19",
+        "At least one fails with probability .2"
+      ]
+    },
+    "answer": [
+      "Both fail with probability .01",
+      "At least one works with probability .99"
+    ],
+    "explanation": "Subtract overlap when forming the failure union. Both failing is the complement of any working.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11325,
+    "skill": "1.1.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which joint probability rules remain valid under dependence with positive denominators?",
+    "payload": {
+      "options": [
+        "P(B)P(A given B)",
+        "P(A)P(B given A)",
+        "P(A)P(B) for every pair"
+      ]
+    },
+    "answer": [
+      "P(A)P(B given A)",
+      "P(B)P(A given B)"
+    ],
+    "explanation": "The chain rule allows either order when the second probability uses the first condition.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11326,
+    "skill": "1.1.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Checking independence.",
+    "payload": {
+      "options": [
+        "Exclusion",
+        "Positive dependence",
+        "Independence criterion"
+      ],
+      "items": [
+        "Joint equals product",
+        "B raises chance of A",
+        "B rules out positive A"
+      ]
+    },
+    "answer": [
+      "Independence criterion",
+      "Positive dependence",
+      "Exclusion"
+    ],
+    "explanation": "Independence means the intersection equals the marginal product. For positive probabilities this is equivalent to unchanged conditional risk.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11327,
+    "skill": "1.1.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Sampling mechanisms.",
+    "payload": {
+      "options": [
+        "Shrinking pool",
+        "Restored composition",
+        "Identical outcome"
+      ],
+      "items": [
+        "Return and mix",
+        "Keep the winner out",
+        "Repeat one recorded draw"
+      ]
+    },
+    "answer": [
+      "Restored composition",
+      "Shrinking pool",
+      "Identical outcome"
+    ],
+    "explanation": "Restoring the pool permits fresh independent draws. Depletion or copying ties the distribution of the next outcome to the first.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11328,
+    "skill": "1.1.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Overlaps on a die.",
+    "payload": {
+      "options": [
+        "Disjoint",
+        "Independent on a fair die",
+        "Nested events"
+      ],
+      "items": [
+        "Even and odd",
+        "Even and greater than four",
+        "Even and six"
+      ]
+    },
+    "answer": [
+      "Disjoint",
+      "Independent on a fair die",
+      "Nested events"
+    ],
+    "explanation": "List shared faces to test exclusion. For even and greater than four the shared six has probability 1/6, exactly half times one third.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11329,
+    "skill": "1.1.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Shared causes.",
+    "payload": {
+      "options": [
+        "Hold shared illumination fixed",
+        "Nonlinear link remains possible",
+        "Common environment can induce association"
+      ],
+      "items": [
+        "Pooling devices",
+        "Conditioning on lighting",
+        "Zero linear association"
+      ]
+    },
+    "answer": [
+      "Common environment can induce association",
+      "Hold shared illumination fixed",
+      "Nonlinear link remains possible"
+    ],
+    "explanation": "Similar marginal rates say nothing about overlap. Use the product rule or verify that conditioning leaves probability unchanged.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11330,
+    "skill": "1.1.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Operational risk.",
+    "payload": {
+      "options": [
+        "Use conditional second factor",
+        "Potential common failure",
+        "Multiply marginal success rates"
+      ],
+      "items": [
+        "Shared power",
+        "Independent backups",
+        "Dependent stages"
+      ]
+    },
+    "answer": [
+      "Potential common failure",
+      "Multiply marginal success rates",
+      "Use conditional second factor"
+    ],
+    "explanation": "Independent randomization separates risks. A repeated measurement or common failure source can couple the outcomes.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11331,
+    "skill": "1.1.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "For events with positive marginal probabilities, classify the evidence.",
+    "payload": {
+      "options": [
+        "Compatible with independence",
+        "Dependent"
+      ],
+      "items": [
+        "B raises the chance of A",
+        "Disjoint events",
+        "Conditioning on A leaves B unchanged",
+        "Overlap equals product"
+      ]
+    },
+    "answer": [
+      "Dependent",
+      "Dependent",
+      "Compatible with independence",
+      "Compatible with independence"
+    ],
+    "explanation": "Independence means the intersection equals the marginal product. For positive probabilities this is equivalent to unchanged conditional risk.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11332,
+    "skill": "1.1.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort draws from a mixed bag with two colors.",
+    "payload": {
+      "options": [
+        "Independent",
+        "Dependent"
+      ],
+      "items": [
+        "Return and randomize",
+        "Keep first token",
+        "Separate fresh bags and independent draws",
+        "Second color forced to match"
+      ]
+    },
+    "answer": [
+      "Independent",
+      "Dependent",
+      "Independent",
+      "Dependent"
+    ],
+    "explanation": "Restoring the pool permits fresh independent draws. Depletion or copying ties the distribution of the next outcome to the first.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11333,
+    "skill": "1.1.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort pairs on one fair die.",
+    "payload": {
+      "options": [
+        "Can coincide",
+        "Disjoint"
+      ],
+      "items": [
+        "Odd and greater than four",
+        "Prime and four",
+        "Even and prime",
+        "One and six"
+      ]
+    },
+    "answer": [
+      "Can coincide",
+      "Disjoint",
+      "Can coincide",
+      "Disjoint"
+    ],
+    "explanation": "List shared faces to test exclusion. For even and greater than four the shared six has probability 1/6, exactly half times one third.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11334,
+    "skill": "1.1.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort evidence about two positive-probability events.",
+    "payload": {
+      "options": [
+        "Establishes independence",
+        "Insufficient alone"
+      ],
+      "items": [
+        "Similar names for events",
+        "Equal marginal probabilities",
+        "Conditional equals marginal",
+        "Joint equals product"
+      ]
+    },
+    "answer": [
+      "Insufficient alone",
+      "Insufficient alone",
+      "Establishes independence",
+      "Establishes independence"
+    ],
+    "explanation": "Similar marginal rates say nothing about overlap. Use the product rule or verify that conditioning leaves probability unchanged.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11335,
+    "skill": "1.1.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort observations by dependence structure.",
+    "payload": {
+      "options": [
+        "Independent by design",
+        "Shared information"
+      ],
+      "items": [
+        "Two copies of one sensor feed",
+        "Duplicate measurement",
+        "Two independently seeded simulated flips",
+        "Independent draws with replacement"
+      ]
+    },
+    "answer": [
+      "Shared information",
+      "Shared information",
+      "Independent by design",
+      "Independent by design"
+    ],
+    "explanation": "Independent randomization separates risks. A repeated measurement or common failure source can couple the outcomes.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11336,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How can transaction logs challenge an assumption that two errors are independent?",
+    "payload": {},
+    "answer": [
+      "Estimate their joint frequency. Compare it with the product of the marginal rates allowing for sampling noise."
+    ],
+    "explanation": "Estimate their joint frequency. Compare it with the product of the marginal rates allowing for sampling noise.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Estimate their joint frequency",
+        "Compare it with the product of the marginal rates allowing for sampling noise"
+      ],
+      "concepts": [
+        "Product criterion",
+        "Compare it with the product of the marginal rates allowing for sampling noise"
+      ],
+      "misconceptions": [
+        "Comparing only the two marginals"
+      ],
+      "example_feedback": "A complete response also explains why. Compare it with the product of the marginal rates allowing for sampling noise."
+    }
+  },
+  {
+    "id": 11337,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A service is always online in a probability model. Discuss independence from a backup event.",
+    "payload": {},
+    "answer": [
+      "A certain event is independent of every event. Intersecting it with backup leaves the backup probability unchanged."
+    ],
+    "explanation": "A certain event is independent of every event. Intersecting it with backup leaves the backup probability unchanged.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "A certain event is independent of every event",
+        "Intersecting it with backup leaves the backup probability unchanged"
+      ],
+      "concepts": [
+        "Product criterion",
+        "Intersecting it with backup leaves the backup probability unchanged"
+      ],
+      "misconceptions": [
+        "Demanding both probabilities be below one"
+      ],
+      "example_feedback": "A complete response also explains why. Intersecting it with backup leaves the backup probability unchanged."
+    }
+  },
+  {
+    "id": 11338,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two winners are drawn without replacement. Explain the effect of the first winner on that person’s second chance.",
+    "payload": {},
+    "answer": [
+      "Their second chance falls to zero. Their entry is removed from the remaining pool."
+    ],
+    "explanation": "Their second chance falls to zero. Their entry is removed from the remaining pool.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Their second chance falls to zero",
+        "Their entry is removed from the remaining pool"
+      ],
+      "concepts": [
+        "Replacement",
+        "Their entry is removed from the remaining pool"
+      ],
+      "misconceptions": [
+        "Keeping the original odds"
+      ],
+      "example_feedback": "A complete response also explains why. Their entry is removed from the remaining pool."
+    }
+  },
+  {
+    "id": 11339,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Randomized tests reuse a fixed seed and produce identical nonconstant outcomes across runs. Assess independence across runs.",
+    "payload": {},
+    "answer": [
+      "Outcomes are dependent across the paired runs. Knowing one reveals the other."
+    ],
+    "explanation": "Outcomes are dependent across the paired runs. Knowing one reveals the other.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Outcomes are dependent across the paired runs",
+        "Knowing one reveals the other"
+      ],
+      "concepts": [
+        "Replacement",
+        "Knowing one reveals the other"
+      ],
+      "misconceptions": [
+        "Assuming random-looking output guarantees independence"
+      ],
+      "example_feedback": "A complete response also explains why. Knowing one reveals the other."
+    }
+  },
+  {
+    "id": 11340,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Can a request be both a success and a failure if those are exclusive final statuses? Discuss independence if each status has positive probability.",
+    "payload": {},
+    "answer": [
+      "The overlap is empty. The product of two positive probabilities is positive so they are dependent."
+    ],
+    "explanation": "The overlap is empty. The product of two positive probabilities is positive so they are dependent.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The overlap is empty",
+        "The product of two positive probabilities is positive so they are dependent"
+      ],
+      "concepts": [
+        "Exclusivity",
+        "The product of two positive probabilities is positive so they are dependent"
+      ],
+      "misconceptions": [
+        "Treating exclusion as independence"
+      ],
+      "example_feedback": "A complete response also explains why. The product of two positive probabilities is positive so they are dependent."
+    }
+  },
+  {
+    "id": 11341,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain how a zero-probability event can be both disjoint from and independent of another event.",
+    "payload": {},
+    "answer": [
+      "Their intersection has zero probability. The marginal product is also zero."
+    ],
+    "explanation": "Their intersection has zero probability. The marginal product is also zero.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Their intersection has zero probability",
+        "The marginal product is also zero"
+      ],
+      "concepts": [
+        "Exclusivity",
+        "The marginal product is also zero"
+      ],
+      "misconceptions": [
+        "Dividing by the impossible event"
+      ],
+      "example_feedback": "A complete response also explains why. The marginal product is also zero."
+    }
+  },
+  {
+    "id": 11342,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A fair die shows an even number. Does that change the chance of a multiple of three?",
+    "payload": {},
+    "answer": [
+      "It remains one third. Six is one of three even faces versus two multiples among six faces."
+    ],
+    "explanation": "It remains one third. Six is one of three even faces versus two multiples among six faces.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It remains one third",
+        "Six is one of three even faces versus two multiples among six faces"
+      ],
+      "concepts": [
+        "Conditioning",
+        "Six is one of three even faces versus two multiples among six faces"
+      ],
+      "misconceptions": [
+        "Counting six against all faces after filtering"
+      ],
+      "example_feedback": "A complete response also explains why. Six is one of three even faces versus two multiples among six faces."
+    }
+  },
+  {
+    "id": 11343,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A fair coin is tossed twice. Does learning the first toss determine whether the outcomes match?",
+    "payload": {},
+    "answer": [
+      "No, the match chance stays one half. Either first result leaves one matching second outcome among two."
+    ],
+    "explanation": "No, the match chance stays one half. Either first result leaves one matching second outcome among two.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, the match chance stays one half",
+        "Either first result leaves one matching second outcome among two"
+      ],
+      "concepts": [
+        "Conditioning",
+        "Either first result leaves one matching second outcome among two"
+      ],
+      "misconceptions": [
+        "Confusing the pair with the match indicator"
+      ],
+      "example_feedback": "A complete response also explains why. Either first result leaves one matching second outcome among two."
+    }
+  },
+  {
+    "id": 11344,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might multiplying two data-center outage rates underestimate simultaneous failures?",
+    "payload": {},
+    "answer": [
+      "Shared dependencies can create positive association. A common power loss can raise one failure probability given the other."
+    ],
+    "explanation": "Shared dependencies can create positive association. A common power loss can raise one failure probability given the other.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Shared dependencies can create positive association",
+        "A common power loss can raise one failure probability given the other"
+      ],
+      "concepts": [
+        "Risk models",
+        "A common power loss can raise one failure probability given the other"
+      ],
+      "misconceptions": [
+        "Assuming geographic labels ensure independence"
+      ],
+      "example_feedback": "A complete response also explains why. A common power loss can raise one failure probability given the other."
+    }
+  },
+  {
+    "id": 11345,
+    "skill": "1.1.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two features each have low marginal failure rates. What should be measured before claiming redundant protection?",
+    "payload": {},
+    "answer": [
+      "Measure joint failures under representative conditions. Compare conditional failure risk with baseline risk."
+    ],
+    "explanation": "Measure joint failures under representative conditions. Compare conditional failure risk with baseline risk.",
+    "concept": "Risk models",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Measure joint failures under representative conditions",
+        "Compare conditional failure risk with baseline risk"
+      ],
+      "concepts": [
+        "Risk models",
+        "Compare conditional failure risk with baseline risk"
+      ],
+      "misconceptions": [
+        "Assuming low risk implies independence"
+      ],
+      "example_feedback": "A complete response also explains why. Compare conditional failure risk with baseline risk."
+    }
+  },
+  {
+    "id": 11346,
+    "skill": "1.1.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Two independent checks each pass with probability .6. Enter the joint pass probability.",
+    "payload": {},
+    "answer": [
+      "0.36"
+    ],
+    "explanation": "Multiply .6 by .6.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11347,
+    "skill": "1.1.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Of 52 cards, four are aces. After drawing an ace without replacement, how many aces remain?",
+    "payload": {},
+    "answer": [
+      "3"
+    ],
+    "explanation": "Subtract one from the original four.",
+    "concept": "Replacement",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11348,
+    "skill": "1.1.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A has probability .3 and is independent of B with positive probability. Enter P(A given B).",
+    "payload": {},
+    "answer": [
+      "0.3"
+    ],
+    "explanation": "Conditioning on B leaves the probability unchanged.",
+    "concept": "Conditioning",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11349,
+    "skill": "1.1.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Two disjoint events of positive probability are statistically ___ (independent or dependent).",
+    "payload": {},
+    "answer": [
+      "dependent",
+      "dependent events"
+    ],
+    "explanation": "Their joint probability is zero while the product is positive.",
+    "concept": "Exclusivity",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11350,
+    "skill": "1.1.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For independent events with joint probability .15 and P(A)=.5, enter P(B).",
+    "payload": {},
+    "answer": [
+      "0.3"
+    ],
+    "explanation": "Solve .5 times P(B) equals .15.",
+    "concept": "Product criterion",
+    "reference": "learn/1.1.3",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

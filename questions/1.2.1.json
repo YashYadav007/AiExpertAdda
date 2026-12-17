@@ -1,0 +1,1216 @@
+[
+  {
+    "id": 12101,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A stopwatch stores whole seconds. How should the recorded values be modeled?",
+    "payload": {
+      "options": [
+        "Discrete",
+        "Continuous"
+      ]
+    },
+    "answer": "Discrete",
+    "explanation": "Rounding leaves a countable grid even if elapsed time varies continuously.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12102,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which model best describes the exact time until the next request in a Poisson process?",
+    "payload": {
+      "options": [
+        "Continuous",
+        "Discrete"
+      ]
+    },
+    "answer": "Continuous",
+    "explanation": "Elapsed time can vary over an interval while the number of requests is countable.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12103,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A document can have any nonnegative integer error count. Is finite support required for this to be discrete?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Countably infinite support also qualifies as discrete.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12104,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fair die shows 4 with probability 1/6. Which function returns that probability directly?",
+    "payload": {
+      "options": [
+        "PMF",
+        "Survival function above four",
+        "CDF at 4"
+      ]
+    },
+    "answer": "PMF",
+    "explanation": "The PMF isolates one outcome while the CDF includes lower faces.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12105,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "For continuous uniform latency, how likely is exactly 2.000… seconds?",
+    "payload": {
+      "options": [
+        "Zero",
+        "Equal to the density at two"
+      ]
+    },
+    "answer": "Zero",
+    "explanation": "A point has zero width so the integral over it vanishes.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12106,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An OCR score only takes values .1, .5 and .9. Does decimal notation force a continuous model?",
+    "payload": {
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Three possible values form a finite support regardless of notation.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12107,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A die CDF rises at face three. What does the jump measure?",
+    "payload": {
+      "options": [
+        "Mass at three",
+        "All mass below three",
+        "Remaining mass above three"
+      ]
+    },
+    "answer": "Mass at three",
+    "explanation": "The difference between the CDF at three and just before it is P(X=3).",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12108,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which CDF expression gives P(2<X≤5) for counts?",
+    "payload": {
+      "options": [
+        "F(5)−F(3)",
+        "F(5)−F(2)",
+        "F(5)−F(1)"
+      ]
+    },
+    "answer": "F(5)−F(2)",
+    "explanation": "Subtracting through two removes the excluded lower endpoint.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12109,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A proposed CDF falls as x increases. What should the reviewer conclude?",
+    "payload": {
+      "options": [
+        "Acceptable for a declining PDF",
+        "Invalid for both types"
+      ]
+    },
+    "answer": "Invalid for both types",
+    "explanation": "The event X≤x expands with x so cumulative probability cannot decline.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12110,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A random wait is uniform from 0 to 8 minutes. Chance it lies between 1 and 3?",
+    "payload": {
+      "options": [
+        ".375",
+        ".125",
+        ".25",
+        ".5"
+      ]
+    },
+    "answer": ".25",
+    "explanation": "The interval covers two of eight minutes.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12111,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "For a continuous score, how does changing X<7 to X≤7 affect probability?",
+    "payload": {
+      "options": [
+        "Adds the density at seven",
+        "No change"
+      ]
+    },
+    "answer": "No change",
+    "explanation": "The two events differ by a singleton of zero probability.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12112,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A queue length is integer valued. How does including an endpoint with positive mass change an interval probability?",
+    "payload": {
+      "options": [
+        "Adds the entire cumulative probability through the endpoint",
+        "Adds that point mass",
+        "No change"
+      ]
+    },
+    "answer": "Adds that point mass",
+    "explanation": "The endpoint is a possible discrete outcome with nonzero probability.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12113,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A PMF table totals .9 over all possible outcomes. What must be checked?",
+    "payload": {
+      "options": [
+        "Whether its graph encloses unit area",
+        "Missing or misallocated mass"
+      ]
+    },
+    "answer": "Missing or misallocated mass",
+    "explanation": "All discrete outcome probabilities must sum to one.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12114,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two histogram bins have equal density but unequal widths. Which has higher probability?",
+    "payload": {
+      "options": [
+        "They have equal probability",
+        "The wider bin"
+      ]
+    },
+    "answer": "The wider bin",
+    "explanation": "Mass is density times width for flat bins.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12115,
+    "skill": "1.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A uniform CDF has corners where its support begins and ends. Is that allowed?",
+    "payload": {
+      "options": [
+        "Yes",
+        "No, continuous CDFs must be smooth everywhere"
+      ]
+    },
+    "answer": "Yes",
+    "explanation": "Continuity allows a change of slope at a boundary.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12116,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which outputs have countable support?",
+    "payload": {
+      "options": [
+        "Exact time under an exponential model",
+        "A recorded star rating from 1 to 5",
+        "Number of API retries",
+        "Exact unrounded request duration under a continuous model"
+      ]
+    },
+    "answer": [
+      "Number of API retries",
+      "A recorded star rating from 1 to 5"
+    ],
+    "explanation": "Finite categories and integer counts can be listed one by one.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12117,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which distinctions matter when modeling rounded distance?",
+    "payload": {
+      "options": [
+        "The underlying process must have a PMF",
+        "The stored values can be discrete",
+        "The underlying distance can have a density"
+      ]
+    },
+    "answer": [
+      "The stored values can be discrete",
+      "The underlying distance can have a density"
+    ],
+    "explanation": "Recording precision may turn a continuous variable into a countable observation.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12118,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which conditions must a PMF satisfy?",
+    "payload": {
+      "options": [
+        "Masses sum to one",
+        "All masses are equal",
+        "Every mass must be strictly below one",
+        "Every mass is nonnegative"
+      ]
+    },
+    "answer": [
+      "Every mass is nonnegative",
+      "Masses sum to one"
+    ],
+    "explanation": "A valid count distribution can favor some values while preserving normalization.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12119,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A continuous density is positive at x. Which claims remain valid?",
+    "payload": {
+      "options": [
+        "The point mass equals the height",
+        "The probability at exactly x is zero",
+        "Nearby interval probabilities use integration"
+      ]
+    },
+    "answer": [
+      "The probability at exactly x is zero",
+      "Nearby interval probabilities use integration"
+    ],
+    "explanation": "The integral over a singleton is zero regardless of positive local height.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12120,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which properties hold for both discrete and continuous CDFs?",
+    "payload": {
+      "options": [
+        "They never decrease",
+        "They must be differentiable everywhere",
+        "Their values lie between zero and one",
+        "They approach one at the upper limit"
+      ]
+    },
+    "answer": [
+      "They never decrease",
+      "Their values lie between zero and one",
+      "They approach one at the upper limit"
+    ],
+    "explanation": "Cumulative events are nested. A discrete distribution can create jumps.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12121,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A CDF jumps from .2 to .7 at value 4. What follows?",
+    "payload": {
+      "options": [
+        "P(X<4)=.7",
+        "P(X≥4)=.5",
+        "P(X>4)=.3",
+        "P(X=4)=.5"
+      ]
+    },
+    "answer": [
+      "P(X=4)=.5",
+      "P(X>4)=.3"
+    ],
+    "explanation": "The left limit excludes four and the value at four includes its mass.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12122,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For Uniform(0,10), which probabilities equal .2?",
+    "payload": {
+      "options": [
+        "P(8≤X≤10)",
+        "P(4<X<6)",
+        "P(X=2)",
+        "P(1<X<3)"
+      ]
+    },
+    "answer": [
+      "P(1<X<3)",
+      "P(8≤X≤10)",
+      "P(4<X<6)"
+    ],
+    "explanation": "Each length-two interval occupies one fifth of the support.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12123,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For counts, when can endpoint choices matter?",
+    "payload": {
+      "options": [
+        "Moving an endpoint inside a gap without crossing a supported value",
+        "Including zero when zero calls are possible with positive probability",
+        "Changing ≤ to < at a positive-mass value"
+      ]
+    },
+    "answer": [
+      "Changing ≤ to < at a positive-mass value",
+      "Including zero when zero calls are possible with positive probability"
+    ],
+    "explanation": "Changing membership of an atom changes mass. Moving through an empty gap adds nothing.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12124,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which displays correctly encode probability?",
+    "payload": {
+      "options": [
+        "Bars showing PMF values",
+        "Areas under a continuous density",
+        "Any single continuous density height interpreted as a percentage"
+      ]
+    },
+    "answer": [
+      "Bars showing PMF values",
+      "Areas under a continuous density"
+    ],
+    "explanation": "Discrete bars carry exact masses. A density requires a width or an integral.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12125,
+    "skill": "1.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A variable is restricted to .2 and .9. What must be true?",
+    "payload": {
+      "options": [
+        "Its distribution is discrete",
+        "Its CDF has at most two jumps",
+        "It needs a continuous PDF because the values are fractional"
+      ]
+    },
+    "answer": [
+      "Its distribution is discrete",
+      "Its CDF has at most two jumps"
+    ],
+    "explanation": "A two-value support is finite and each positive mass creates one jump.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12126,
+    "skill": "1.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Recorded quantities.",
+    "payload": {
+      "options": [
+        "Two-point support",
+        "Nonnegative integer count",
+        "Continuous duration model"
+      ],
+      "items": [
+        "Open tickets",
+        "Exact arrival time",
+        "Binary verdict"
+      ]
+    },
+    "answer": [
+      "Nonnegative integer count",
+      "Continuous duration model",
+      "Two-point support"
+    ],
+    "explanation": "Counts and rounded readings take separated values. Exact measurements can range over intervals.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12127,
+    "skill": "1.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Point probabilities.",
+    "payload": {
+      "options": [
+        "Zero point probability",
+        "Unit mass",
+        "1/6 mass"
+      ],
+      "items": [
+        "Fair die face",
+        "Exact real uniform value",
+        "Certain constant"
+      ]
+    },
+    "answer": [
+      "1/6 mass",
+      "Zero point probability",
+      "Unit mass"
+    ],
+    "explanation": "A continuous law allocates mass to intervals within its support. A single exact value has zero area.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12128,
+    "skill": "1.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. CDF operations.",
+    "payload": {
+      "options": [
+        "Through five inclusive",
+        "Above five",
+        "Above two through five"
+      ],
+      "items": [
+        "F(5)",
+        "1−F(5)",
+        "F(5)−F(2)"
+      ]
+    },
+    "answer": [
+      "Through five inclusive",
+      "Above five",
+      "Above two through five"
+    ],
+    "explanation": "F(x) includes equality at the upper endpoint. Subtracting a lower CDF removes everything through that lower endpoint.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12129,
+    "skill": "1.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Interval boundaries.",
+    "payload": {
+      "options": [
+        "Inclusion adds probability",
+        "No change on inclusion",
+        "Zero area"
+      ],
+      "items": [
+        "Continuous endpoints",
+        "Integer endpoint with mass",
+        "Empty interval"
+      ]
+    },
+    "answer": [
+      "No change on inclusion",
+      "Inclusion adds probability",
+      "Zero area"
+    ],
+    "explanation": "A round bracket excludes an endpoint and a square bracket includes it. That distinction changes mass only at an atom.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12130,
+    "skill": "1.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Probability representations.",
+    "payload": {
+      "options": [
+        "Sum masses",
+        "Integrate heights",
+        "Read accumulated mass"
+      ],
+      "items": [
+        "PMF",
+        "PDF",
+        "CDF"
+      ]
+    },
+    "answer": [
+      "Sum masses",
+      "Integrate heights",
+      "Read accumulated mass"
+    ],
+    "explanation": "A cumulative probability never falls and stays between zero and one whether it accumulates in jumps or smoothly.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12131,
+    "skill": "1.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort possible measurements.",
+    "payload": {
+      "options": [
+        "Continuous model",
+        "Discrete"
+      ],
+      "items": [
+        "Unrounded elapsed time",
+        "Rounded whole seconds",
+        "Spelling error count",
+        "Exact distance"
+      ]
+    },
+    "answer": [
+      "Continuous model",
+      "Discrete",
+      "Discrete",
+      "Continuous model"
+    ],
+    "explanation": "Counts and rounded readings take separated values. Exact measurements can range over intervals.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12132,
+    "skill": "1.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort the support of a continuous uniform variable on [0,10] by probability.",
+    "payload": {
+      "options": [
+        "Zero probability",
+        "Positive probability"
+      ],
+      "items": [
+        "Above 9",
+        "Exactly 5",
+        "Above 12",
+        "Between 2 and 3"
+      ]
+    },
+    "answer": [
+      "Positive probability",
+      "Zero probability",
+      "Zero probability",
+      "Positive probability"
+    ],
+    "explanation": "A continuous law allocates mass to intervals within its support. A single exact value has zero area.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12133,
+    "skill": "1.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "For an integer count X, sort events relative to F(3).",
+    "payload": {
+      "options": [
+        "Excluded",
+        "Included"
+      ],
+      "items": [
+        "X equals 0",
+        "X exceeds 8",
+        "X equals 4",
+        "X equals 3"
+      ]
+    },
+    "answer": [
+      "Included",
+      "Excluded",
+      "Excluded",
+      "Included"
+    ],
+    "explanation": "F(x) includes equality at the upper endpoint. Subtracting a lower CDF removes everything through that lower endpoint.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12134,
+    "skill": "1.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort outcomes for the interval (2,5].",
+    "payload": {
+      "options": [
+        "Outside",
+        "Inside"
+      ],
+      "items": [
+        "5.1",
+        "5",
+        "2",
+        "2.1"
+      ]
+    },
+    "answer": [
+      "Outside",
+      "Inside",
+      "Outside",
+      "Inside"
+    ],
+    "explanation": "A round bracket excludes an endpoint and a square bracket includes it. That distinction changes mass only at an atom.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12135,
+    "skill": "1.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort probability-function requirements.",
+    "payload": {
+      "options": [
+        "Allowed but optional",
+        "Required for every CDF"
+      ],
+      "items": [
+        "Step shape",
+        "Nondecreasing",
+        "Bounded by zero and one",
+        "Smooth S shape"
+      ]
+    },
+    "answer": [
+      "Allowed but optional",
+      "Required for every CDF",
+      "Required for every CDF",
+      "Allowed but optional"
+    ],
+    "explanation": "A cumulative probability never falls and stays between zero and one whether it accumulates in jumps or smoothly.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12136,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A timer logs whole seconds. Classify the log and underlying duration separately.",
+    "payload": {},
+    "answer": [
+      "Stored readings are discrete. Elapsed time is naturally modeled as continuous before rounding."
+    ],
+    "explanation": "Stored readings are discrete. Elapsed time is naturally modeled as continuous before rounding.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Stored readings are discrete",
+        "Elapsed time is naturally modeled as continuous before rounding"
+      ],
+      "concepts": [
+        "Measurement scale",
+        "Elapsed time is naturally modeled as continuous before rounding"
+      ],
+      "misconceptions": [
+        "Equating measurement precision with physical scale"
+      ],
+      "example_feedback": "A complete response also explains why. Elapsed time is naturally modeled as continuous before rounding."
+    }
+  },
+  {
+    "id": 12137,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "An invoice contains both item count and package weight. Choose models by support.",
+    "payload": {},
+    "answer": [
+      "Count takes nonnegative integers. Weight can vary across a continuum of positive values."
+    ],
+    "explanation": "Count takes nonnegative integers. Weight can vary across a continuum of positive values.",
+    "concept": "Measurement scale",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Count takes nonnegative integers",
+        "Weight can vary across a continuum of positive values"
+      ],
+      "concepts": [
+        "Measurement scale",
+        "Weight can vary across a continuum of positive values"
+      ],
+      "misconceptions": [
+        "Treating every numeric column as continuous"
+      ],
+      "example_feedback": "A complete response also explains why. Weight can vary across a continuum of positive values."
+    }
+  },
+  {
+    "id": 12138,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why can zero purchases have positive probability in a count model?",
+    "payload": {},
+    "answer": [
+      "Zero is a possible discrete outcome. A PMF assigns mass to individual counts."
+    ],
+    "explanation": "Zero is a possible discrete outcome. A PMF assigns mass to individual counts.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Zero is a possible discrete outcome",
+        "A PMF assigns mass to individual counts"
+      ],
+      "concepts": [
+        "Point mass",
+        "A PMF assigns mass to individual counts"
+      ],
+      "misconceptions": [
+        "Assuming zero value means zero probability"
+      ],
+      "example_feedback": "A complete response also explains why. A PMF assigns mass to individual counts."
+    }
+  },
+  {
+    "id": 12139,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "In an ideal continuous-coordinate model, how can a draw produce a point when every exact point has probability zero?",
+    "payload": {},
+    "answer": [
+      "An interval contains uncountably many possible points. Zero point mass does not imply zero interval mass."
+    ],
+    "explanation": "An interval contains uncountably many possible points. Zero point mass does not imply zero interval mass.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "An interval contains uncountably many possible points",
+        "Zero point mass does not imply zero interval mass"
+      ],
+      "concepts": [
+        "Point mass",
+        "Zero point mass does not imply zero interval mass"
+      ],
+      "misconceptions": [
+        "Adding point probabilities as a finite sum"
+      ],
+      "example_feedback": "A complete response also explains why. Zero point mass does not imply zero interval mass."
+    }
+  },
+  {
+    "id": 12140,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A CDF jumps from .35 just before 4 to .6 at 4. Interpret the jump.",
+    "payload": {},
+    "answer": [
+      "The mass at four is .25. The jump adds outcomes equal to four."
+    ],
+    "explanation": "The mass at four is .25. The jump adds outcomes equal to four.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The mass at four is .25",
+        "The jump adds outcomes equal to four"
+      ],
+      "concepts": [
+        "Cumulative probability",
+        "The jump adds outcomes equal to four"
+      ],
+      "misconceptions": [
+        "Using the cumulative height as point mass"
+      ],
+      "example_feedback": "A complete response also explains why. The jump adds outcomes equal to four."
+    }
+  },
+  {
+    "id": 12141,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What does a horizontal CDF segment imply about arrivals in its interior?",
+    "payload": {},
+    "answer": [
+      "There is no probability inside the segment. Cumulative probability does not grow there."
+    ],
+    "explanation": "There is no probability inside the segment. Cumulative probability does not grow there.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "There is no probability inside the segment",
+        "Cumulative probability does not grow there"
+      ],
+      "concepts": [
+        "Cumulative probability",
+        "Cumulative probability does not grow there"
+      ],
+      "misconceptions": [
+        "Calling the density constant and positive"
+      ],
+      "example_feedback": "A complete response also explains why. Cumulative probability does not grow there."
+    }
+  },
+  {
+    "id": 12142,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "When does including the upper endpoint of a latency interval matter?",
+    "payload": {},
+    "answer": [
+      "It matters if the endpoint carries mass. Purely continuous latency assigns it zero probability."
+    ],
+    "explanation": "It matters if the endpoint carries mass. Purely continuous latency assigns it zero probability.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It matters if the endpoint carries mass",
+        "Purely continuous latency assigns it zero probability"
+      ],
+      "concepts": [
+        "Intervals",
+        "Purely continuous latency assigns it zero probability"
+      ],
+      "misconceptions": [
+        "Ignoring rounding-induced mass"
+      ],
+      "example_feedback": "A complete response also explains why. Purely continuous latency assigns it zero probability."
+    }
+  },
+  {
+    "id": 12143,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How would you find the chance that a queue has two through four entries from its CDF?",
+    "payload": {},
+    "answer": [
+      "Subtract F(1) from F(4). The lower subtraction must retain exactly two."
+    ],
+    "explanation": "Subtract F(1) from F(4). The lower subtraction must retain exactly two.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Subtract F(1) from F(4)",
+        "The lower subtraction must retain exactly two"
+      ],
+      "concepts": [
+        "Intervals",
+        "The lower subtraction must retain exactly two"
+      ],
+      "misconceptions": [
+        "Subtracting F(2)"
+      ],
+      "example_feedback": "A complete response also explains why. The lower subtraction must retain exactly two."
+    }
+  },
+  {
+    "id": 12144,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A proposed PMF totals .92 on all listed outcomes. Can it describe an exhaustive sample space?",
+    "payload": {},
+    "answer": [
+      "It is incomplete. An exhaustive distribution must allocate total mass one."
+    ],
+    "explanation": "It is incomplete. An exhaustive distribution must allocate total mass one.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It is incomplete",
+        "An exhaustive distribution must allocate total mass one"
+      ],
+      "concepts": [
+        "Normalization",
+        "An exhaustive distribution must allocate total mass one"
+      ],
+      "misconceptions": [
+        "Accepting any total below one"
+      ],
+      "example_feedback": "A complete response also explains why. An exhaustive distribution must allocate total mass one."
+    }
+  },
+  {
+    "id": 12145,
+    "skill": "1.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two density curves have equal area but different peak heights. Can both be valid?",
+    "payload": {},
+    "answer": [
+      "Yes if each is nonnegative with unit area. Probability depends on area rather than maximum height."
+    ],
+    "explanation": "Yes if each is nonnegative with unit area. Probability depends on area rather than maximum height.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Yes if each is nonnegative with unit area",
+        "Probability depends on area rather than maximum height"
+      ],
+      "concepts": [
+        "Normalization",
+        "Probability depends on area rather than maximum height"
+      ],
+      "misconceptions": [
+        "Capping every density at one"
+      ],
+      "example_feedback": "A complete response also explains why. Probability depends on area rather than maximum height."
+    }
+  },
+  {
+    "id": 12146,
+    "skill": "1.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A fair die has F(3) equal to ___ as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.5"
+    ],
+    "explanation": "Three out of six faces are at most three.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12147,
+    "skill": "1.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A PMF has just three masses .2, .35 and ___.",
+    "payload": {},
+    "answer": [
+      "0.45"
+    ],
+    "explanation": "Subtract the first two masses from one.",
+    "concept": "Normalization",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12148,
+    "skill": "1.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For a continuous random variable with a PDF, P(X=15) equals ___.",
+    "payload": {},
+    "answer": [
+      "0"
+    ],
+    "explanation": "Integrating over a single point gives zero.",
+    "concept": "Point mass",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12149,
+    "skill": "1.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Name the three-letter function for cumulative probabilities of either counts or times.",
+    "payload": {},
+    "answer": [
+      "CDF",
+      "cumulative distribution function"
+    ],
+    "explanation": "The cumulative distribution function is defined for both types.",
+    "concept": "Cumulative probability",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12150,
+    "skill": "1.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "F(8)=.9 and F(4)=.3. Enter P(4<X≤8).",
+    "payload": {},
+    "answer": [
+      "0.6"
+    ],
+    "explanation": "Subtract .3 from .9.",
+    "concept": "Intervals",
+    "reference": "learn/1.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

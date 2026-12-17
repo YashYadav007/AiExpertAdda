@@ -1,0 +1,1628 @@
+[
+  {
+    "id": 22301,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which mechanism explains the declining curve as independent observations accumulate?",
+    "payload": {
+      "options": [
+        "Individual SD must decline with sample size",
+        "Averaging reduces variance in proportion to 1/n"
+      ],
+      "plot": {
+        "x": "Sample size",
+        "y": "Spread of sample means",
+        "series": [
+          {
+            "points": [
+              [
+                4,
+                5.0
+              ],
+              [
+                8,
+                3.5355339059327373
+              ],
+              [
+                12,
+                2.886751345948129
+              ],
+              [
+                16,
+                2.5
+              ],
+              [
+                20,
+                2.23606797749979
+              ],
+              [
+                24,
+                2.041241452319315
+              ],
+              [
+                28,
+                1.889822365046136
+              ],
+              [
+                32,
+                1.7677669529663687
+              ],
+              [
+                36,
+                1.6666666666666667
+              ],
+              [
+                40,
+                1.5811388300841895
+              ],
+              [
+                44,
+                1.507556722888818
+              ],
+              [
+                48,
+                1.4433756729740645
+              ],
+              [
+                52,
+                1.386750490563073
+              ],
+              [
+                56,
+                1.3363062095621219
+              ],
+              [
+                60,
+                1.2909944487358056
+              ],
+              [
+                64,
+                1.25
+              ],
+              [
+                68,
+                1.212678125181665
+              ],
+              [
+                72,
+                1.1785113019775793
+              ],
+              [
+                76,
+                1.1470786693528088
+              ],
+              [
+                80,
+                1.118033988749895
+              ],
+              [
+                84,
+                1.091089451179962
+              ],
+              [
+                88,
+                1.0660035817780522
+              ],
+              [
+                92,
+                1.0425720702853738
+              ],
+              [
+                96,
+                1.0206207261596576
+              ],
+              [
+                100,
+                1.0
+              ],
+              [
+                104,
+                0.9805806756909202
+              ],
+              [
+                108,
+                0.9622504486493763
+              ],
+              [
+                112,
+                0.944911182523068
+              ],
+              [
+                116,
+                0.9284766908852594
+              ],
+              [
+                120,
+                0.9128709291752769
+              ],
+              [
+                124,
+                0.8980265101338746
+              ],
+              [
+                128,
+                0.8838834764831843
+              ],
+              [
+                132,
+                0.8703882797784892
+              ],
+              [
+                136,
+                0.8574929257125441
+              ],
+              [
+                140,
+                0.8451542547285166
+              ],
+              [
+                144,
+                0.8333333333333334
+              ],
+              [
+                148,
+                0.8219949365267865
+              ],
+              [
+                152,
+                0.8111071056538127
+              ],
+              [
+                156,
+                0.8006407690254357
+              ],
+              [
+                160,
+                0.7905694150420948
+              ],
+              [
+                164,
+                0.7808688094430304
+              ],
+              [
+                168,
+                0.7715167498104595
+              ],
+              [
+                172,
+                0.7624928516630234
+              ],
+              [
+                176,
+                0.753778361444409
+              ],
+              [
+                180,
+                0.7453559924999299
+              ],
+              [
+                184,
+                0.7372097807744856
+              ],
+              [
+                188,
+                0.7293249574894728
+              ],
+              [
+                192,
+                0.7216878364870323
+              ],
+              [
+                196,
+                0.7142857142857143
+              ],
+              [
+                200,
+                0.7071067811865475
+              ],
+              [
+                204,
+                0.7001400420140048
+              ],
+              [
+                208,
+                0.6933752452815365
+              ],
+              [
+                212,
+                0.6868028197434451
+              ],
+              [
+                216,
+                0.6804138174397717
+              ],
+              [
+                220,
+                0.674199862463242
+              ],
+              [
+                224,
+                0.6681531047810609
+              ],
+              [
+                228,
+                0.6622661785325219
+              ],
+              [
+                232,
+                0.6565321642986127
+              ],
+              [
+                236,
+                0.6509445549041194
+              ],
+              [
+                240,
+                0.6454972243679028
+              ],
+              [
+                244,
+                0.6401843996644799
+              ],
+              [
+                248,
+                0.6350006350009525
+              ],
+              [
+                252,
+                0.629940788348712
+              ],
+              [
+                256,
+                0.625
+              ],
+              [
+                260,
+                0.6201736729460423
+              ],
+              [
+                264,
+                0.6154574548966636
+              ],
+              [
+                268,
+                0.6108472217815261
+              ],
+              [
+                272,
+                0.6063390625908325
+              ],
+              [
+                276,
+                0.601929265428846
+              ],
+              [
+                280,
+                0.5976143046671968
+              ],
+              [
+                284,
+                0.5933908290969266
+              ],
+              [
+                288,
+                0.5892556509887896
+              ],
+              [
+                292,
+                0.5852057359806528
+              ],
+              [
+                296,
+                0.5812381937190965
+              ],
+              [
+                300,
+                0.5773502691896257
+              ],
+              [
+                304,
+                0.5735393346764044
+              ],
+              [
+                308,
+                0.5698028822981898
+              ],
+              [
+                312,
+                0.5661385170722978
+              ],
+              [
+                316,
+                0.562543950463012
+              ],
+              [
+                320,
+                0.5590169943749475
+              ],
+              [
+                324,
+                0.5555555555555556
+              ],
+              [
+                328,
+                0.5521576303742327
+              ],
+              [
+                332,
+                0.5488212999484517
+              ],
+              [
+                336,
+                0.545544725589981
+              ],
+              [
+                340,
+                0.5423261445466404
+              ],
+              [
+                344,
+                0.539163866017192
+              ],
+              [
+                348,
+                0.5360562674188973
+              ],
+              [
+                352,
+                0.5330017908890261
+              ],
+              [
+                356,
+                0.52999894000318
+              ],
+              [
+                360,
+                0.5270462766947299
+              ],
+              [
+                364,
+                0.5241424183609592
+              ],
+              [
+                368,
+                0.5212860351426869
+              ],
+              [
+                372,
+                0.5184758473652127
+              ],
+              [
+                376,
+                0.5157106231293966
+              ],
+              [
+                380,
+                0.5129891760425771
+              ],
+              [
+                384,
+                0.5103103630798288
+              ],
+              [
+                388,
+                0.5076730825668095
+              ],
+              [
+                392,
+                0.5050762722761054
+              ],
+              [
+                396,
+                0.502518907629606
+              ],
+              [
+                400,
+                0.5
+              ]
+            ],
+            "kind": "line"
+          }
+        ]
+      }
+    },
+    "answer": "Averaging reduces variance in proportion to 1/n",
+    "explanation": "Independent averaging reduces estimator spread according to the inverse square root rule.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22302,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team doubles its iid sample. Approximately what fraction of the original SE remains?",
+    "payload": {
+      "options": [
+        "71%",
+        "86%",
+        "50%",
+        "25%"
+      ]
+    },
+    "answer": "71%",
+    "explanation": "The multiplier is one divided by the square root of two.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22303,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "What change cuts standard error to a third for independent measurements?",
+    "payload": {
+      "options": [
+        "Six times the sample size",
+        "Nine times the sample size",
+        "Three times the sample size"
+      ]
+    },
+    "answer": "Nine times the sample size",
+    "explanation": "Squaring the required precision factor gives the sample size multiplier.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22304,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A 95% mean interval uses known σ. What happens to its width if n quadruples at fixed σ?",
+    "payload": {
+      "options": [
+        "It falls to a quarter",
+        "It stays fixed",
+        "It halves"
+      ]
+    },
+    "answer": "It halves",
+    "explanation": "The critical value stays fixed and the width scales with SE.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22305,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which statement describes 95% frequentist coverage?",
+    "payload": {
+      "options": [
+        "The procedure covers the fixed mean in about 95% of repetitions",
+        "95% of individual values lie inside each mean interval"
+      ]
+    },
+    "answer": "The procedure covers the fixed mean in about 95% of repetitions",
+    "explanation": "Coverage concerns repeated intervals for the population parameter.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22306,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team wants greater confidence using the same normal sample and known spread. How does a two-sided interval change?",
+    "payload": {
+      "options": [
+        "It widens",
+        "It narrows"
+      ]
+    },
+    "answer": "It widens",
+    "explanation": "Covering more of the reference distribution requires a larger critical multiplier.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22307,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Sensor SD doubles while n stays fixed. How does standard error change?",
+    "payload": {
+      "options": [
+        "It stays fixed",
+        "It doubles",
+        "It quadruples"
+      ]
+    },
+    "answer": "It doubles",
+    "explanation": "SE is proportional to the population SD for fixed sample size.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22308,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A new measurement process halves noise SD and quarters n. What happens to SE?",
+    "payload": {
+      "options": [
+        "It doubles",
+        "It stays equal",
+        "It halves"
+      ]
+    },
+    "answer": "It stays equal",
+    "explanation": "The smaller numerator exactly offsets the halved square-root denominator.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22309,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An analyst lacks population SD. What is the usual estimated SE for an iid mean?",
+    "payload": {
+      "options": [
+        "s divided by n",
+        "s divided by √n",
+        "s² divided by n"
+      ]
+    },
+    "answer": "s divided by √n",
+    "explanation": "Sample SD estimates individual spread and averaging scales it by the square root.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22310,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A benchmark repeats each document ten times. Why might the naive SE be too small?",
+    "payload": {
+      "options": [
+        "Within-document measurements are correlated",
+        "The population mean is positive"
+      ]
+    },
+    "answer": "Within-document measurements are correlated",
+    "explanation": "Similar copies add less independent information than the nominal count suggests.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22311,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A survey has a biased sampling frame. What can a much larger sample do?",
+    "payload": {
+      "options": [
+        "Narrow intervals around a biased estimate",
+        "Ensure the missing groups are represented"
+      ]
+    },
+    "answer": "Narrow intervals around a biased estimate",
+    "explanation": "Precision improves under repeated sampling while selection bias can persist.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22312,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A manager wants more independent evidence on scanners. Which expansion helps most if scans within devices are nearly identical?",
+    "payload": {
+      "options": [
+        "Duplicate the same scan files",
+        "Sample additional devices"
+      ]
+    },
+    "answer": "Sample additional devices",
+    "explanation": "Independent devices supply new variation while copies add almost none.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22313,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fixed nonzero observed difference is divided by a smaller SE. What happens to the absolute statistic?",
+    "payload": {
+      "options": [
+        "It shrinks",
+        "It grows"
+      ]
+    },
+    "answer": "It grows",
+    "explanation": "A smaller denominator increases the standardized distance from zero.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22314,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A tiny latency saving is significant in a massive sample. What should govern rollout?",
+    "payload": {
+      "options": [
+        "Effect size and practical costs",
+        "The p-value alone"
+      ]
+    },
+    "answer": "Effect size and practical costs",
+    "explanation": "High precision can make a negligible effect statistically detectable.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22315,
+    "skill": "2.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Under a fixed true effect and significance level, what is a usual benefit of increasing independent n?",
+    "payload": {
+      "options": [
+        "Higher nominal alpha",
+        "Higher power"
+      ]
+    },
+    "answer": "Higher power",
+    "explanation": "Reduced SE makes a real effect easier to detect at the chosen rejection threshold.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22316,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which sample-size changes reduce SE by at least half at constant σ?",
+    "payload": {
+      "options": [
+        "40 to 120",
+        "100 to 200",
+        "25 to 100",
+        "10 to 90"
+      ]
+    },
+    "answer": [
+      "25 to 100",
+      "10 to 90"
+    ],
+    "explanation": "At least quadrupling n is necessary for a twofold precision gain.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22317,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A population SD of 15 is fixed. Which iid mean SEs are correct?",
+    "payload": {
+      "options": [
+        "n=225 gives 1",
+        "n=9 gives 1.67",
+        "n=25 gives 3",
+        "n=100 gives 1.5"
+      ]
+    },
+    "answer": [
+      "n=25 gives 3",
+      "n=225 gives 1",
+      "n=100 gives 1.5"
+    ],
+    "explanation": "The denominator is √n, so nine observations have SE five.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22318,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A known-SD normal interval is 100 ± 4. What follows?",
+    "payload": {
+      "options": [
+        "The standard error must equal four",
+        "Upper endpoint is 104",
+        "Lower endpoint is 96",
+        "Total width is 8"
+      ]
+    },
+    "answer": [
+      "Lower endpoint is 96",
+      "Total width is 8",
+      "Upper endpoint is 104"
+    ],
+    "explanation": "Four is the margin incorporating the critical multiplier.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22319,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which changes narrow a two-sided normal confidence interval holding other inputs fixed?",
+    "payload": {
+      "options": [
+        "Reduce independent sample size",
+        "Increase measurement noise",
+        "Increase independent n",
+        "Lower the confidence level"
+      ]
+    },
+    "answer": [
+      "Increase independent n",
+      "Lower the confidence level"
+    ],
+    "explanation": "Width is twice the critical multiplier times σ/√n.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22320,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "At fixed sample size, what reduces estimated SE for a mean?",
+    "payload": {
+      "options": [
+        "Lower observed sample SD",
+        "Measuring in a smaller numerical scale such as converting ms to seconds",
+        "Adding the same offset to every observation"
+      ]
+    },
+    "answer": [
+      "Lower observed sample SD",
+      "Measuring in a smaller numerical scale such as converting ms to seconds"
+    ],
+    "explanation": "SE scales with dispersion and unit conversion. Offsets cancel in centered deviations.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22321,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A study doubles both σ and √n. Which remain fixed at a given confidence level?",
+    "payload": {
+      "options": [
+        "Population variance of single readings stays fixed",
+        "Individual observation variance",
+        "Mean SE",
+        "Known-SD margin of error"
+      ]
+    },
+    "answer": [
+      "Mean SE",
+      "Known-SD margin of error"
+    ],
+    "explanation": "Both terms in the SE ratio double while variance quadruples.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22322,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which data collections can exaggerate nominal sample size?",
+    "payload": {
+      "options": [
+        "Many crops from a single image",
+        "Repeated logs from one correlated session",
+        "Independent random users under the sampling assumptions"
+      ]
+    },
+    "answer": [
+      "Many crops from a single image",
+      "Repeated logs from one correlated session"
+    ],
+    "explanation": "Dependence reduces effective information per row.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22323,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Why might a narrow interval miss the target systematically?",
+    "payload": {
+      "options": [
+        "The measuring device has a fixed offset",
+        "The sample excludes a key group",
+        "A large independent sample automatically shifts the mean"
+      ]
+    },
+    "answer": [
+      "The sample excludes a key group",
+      "The measuring device has a fixed offset"
+    ],
+    "explanation": "Selection and measurement bias can persist as random uncertainty shrinks.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22324,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "At a fixed nonzero effect, what can larger n produce?",
+    "payload": {
+      "options": [
+        "A guaranteed smaller observed effect estimate",
+        "A larger true effect by itself",
+        "Greater power",
+        "A smaller SE"
+      ]
+    },
+    "answer": [
+      "Greater power",
+      "A smaller SE"
+    ],
+    "explanation": "More information improves detectability without changing the population difference.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22325,
+    "skill": "2.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which outputs help interpret a small p-value in a large trial?",
+    "payload": {
+      "options": [
+        "A meaningful minimum impact threshold",
+        "A guarantee of commercial benefit",
+        "An interval for the difference"
+      ]
+    },
+    "answer": [
+      "An interval for the difference",
+      "A meaningful minimum impact threshold"
+    ],
+    "explanation": "Effect size and practical constraints determine usefulness beyond statistical evidence.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22326,
+    "skill": "2.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Independent samples.",
+    "payload": {
+      "options": [
+        "SE times one third",
+        "SE times .707 approximately",
+        "SE times .5"
+      ],
+      "items": [
+        "Double n",
+        "Quadruple n",
+        "Nine times n"
+      ]
+    },
+    "answer": [
+      "SE times .707 approximately",
+      "SE times .5",
+      "SE times one third"
+    ],
+    "explanation": "SE varies inversely with square root of sample size. A fourfold increase is needed to halve it.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22327,
+    "skill": "2.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Confidence intervals.",
+    "payload": {
+      "options": [
+        "Long-run coverage target",
+        "Critical multiplier times SE",
+        "Point estimate"
+      ],
+      "items": [
+        "Center",
+        "Margin",
+        "Confidence level"
+      ]
+    },
+    "answer": [
+      "Point estimate",
+      "Critical multiplier times SE",
+      "Long-run coverage target"
+    ],
+    "explanation": "Interval width is twice the critical multiplier times standard error. Higher confidence raises the multiplier and more observations lower SE.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22328,
+    "skill": "2.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Measurement changes.",
+    "payload": {
+      "options": [
+        "Half SE",
+        "Double SE",
+        "Same SE"
+      ],
+      "items": [
+        "Twice SD at fixed n",
+        "Twice SD and four times n",
+        "Half SD at fixed n"
+      ]
+    },
+    "answer": [
+      "Double SE",
+      "Same SE",
+      "Half SE"
+    ],
+    "explanation": "Compare the change in SD with the square root of the sample-size factor. Equal factors cancel.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22329,
+    "skill": "2.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Information quality.",
+    "payload": {
+      "options": [
+        "More precision",
+        "Reduced effective information",
+        "Selection bias"
+      ],
+      "items": [
+        "Correlated repeats",
+        "Incomplete frame",
+        "Independent additional units"
+      ]
+    },
+    "answer": [
+      "Reduced effective information",
+      "Selection bias",
+      "More precision"
+    ],
+    "explanation": "Coverage gaps can shift the estimate systematically. Dependent observations can make the nominal row count exaggerate precision.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22330,
+    "skill": "2.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Power and precision.",
+    "payload": {
+      "options": [
+        "Potential benefit of large n",
+        "Practical significance",
+        "Larger absolute statistic"
+      ],
+      "items": [
+        "Smaller SE at fixed difference",
+        "Smaller detectable effect",
+        "Business threshold"
+      ]
+    },
+    "answer": [
+      "Larger absolute statistic",
+      "Potential benefit of large n",
+      "Practical significance"
+    ],
+    "explanation": "SE scales inversely with square root of n. A fixed deviation divided by a smaller SE yields a larger absolute statistic.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22331,
+    "skill": "2.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes at fixed SD starting from n=100.",
+    "payload": {
+      "options": [
+        "At least halves SE",
+        "Smaller improvement"
+      ],
+      "items": [
+        "n=400",
+        "n=900",
+        "n=200",
+        "n=300"
+      ]
+    },
+    "answer": [
+      "At least halves SE",
+      "At least halves SE",
+      "Smaller improvement",
+      "Smaller improvement"
+    ],
+    "explanation": "SE varies inversely with square root of sample size. A fourfold increase is needed to halve it.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22332,
+    "skill": "2.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes to a known-SD normal interval holding other inputs fixed.",
+    "payload": {
+      "options": [
+        "Wider",
+        "Narrower"
+      ],
+      "items": [
+        "Lower confidence",
+        "Higher confidence",
+        "Larger sample",
+        "Larger population SD"
+      ]
+    },
+    "answer": [
+      "Narrower",
+      "Wider",
+      "Narrower",
+      "Wider"
+    ],
+    "explanation": "Interval width is twice the critical multiplier times standard error. Higher confidence raises the multiplier and more observations lower SE.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22333,
+    "skill": "2.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes relative to base σ and n.",
+    "payload": {
+      "options": [
+        "Same SE",
+        "Different SE"
+      ],
+      "items": [
+        "Unchanged SD and triple n",
+        "Triple SD and ninefold n",
+        "Half SD and quarter n",
+        "Double SD and double n"
+      ]
+    },
+    "answer": [
+      "Different SE",
+      "Same SE",
+      "Same SE",
+      "Different SE"
+    ],
+    "explanation": "Compare the change in SD with the square root of the sample-size factor. Equal factors cancel.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22334,
+    "skill": "2.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort possible reasons why a narrow interval can mislead.",
+    "payload": {
+      "options": [
+        "Systematic selection issue",
+        "Dependence issue"
+      ],
+      "items": [
+        "Only clean images included",
+        "Copies from one scanner batch",
+        "Former customers missing",
+        "Repeated frames from a clip"
+      ]
+    },
+    "answer": [
+      "Systematic selection issue",
+      "Dependence issue",
+      "Systematic selection issue",
+      "Dependence issue"
+    ],
+    "explanation": "Coverage gaps can shift the estimate systematically. Dependent observations can make the nominal row count exaggerate precision.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22335,
+    "skill": "2.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort quantities under quadrupled n at fixed positive σ and fixed observed nonzero difference.",
+    "payload": {
+      "options": [
+        "Halves",
+        "Doubles"
+      ],
+      "items": [
+        "Known-SD interval width",
+        "SE",
+        "Square root of n",
+        "Absolute Z"
+      ]
+    },
+    "answer": [
+      "Halves",
+      "Halves",
+      "Doubles",
+      "Doubles"
+    ],
+    "explanation": "SE scales inversely with square root of n. A fixed deviation divided by a smaller SE yields a larger absolute statistic.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22336,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A manager wants to halve the standard error at unchanged population variance. Plan the sample size.",
+    "payload": {},
+    "answer": [
+      "Use four times as many independent observations. Standard error is proportional to inverse square root of size."
+    ],
+    "explanation": "Use four times as many independent observations. Standard error is proportional to inverse square root of size.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use four times as many independent observations",
+        "Standard error is proportional to inverse square root of size"
+      ],
+      "concepts": [
+        "Precision",
+        "Standard error is proportional to inverse square root of size"
+      ],
+      "misconceptions": [
+        "Doubling the sample"
+      ],
+      "example_feedback": "A complete response also explains why. Standard error is proportional to inverse square root of size."
+    }
+  },
+  {
+    "id": 22337,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain diminishing precision gains when collecting additional independent records.",
+    "payload": {},
+    "answer": [
+      "Standard error falls as inverse square root of sample size. The same absolute increment yields smaller reductions at larger sizes."
+    ],
+    "explanation": "Standard error falls as inverse square root of sample size. The same absolute increment yields smaller reductions at larger sizes.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Standard error falls as inverse square root of sample size",
+        "The same absolute increment yields smaller reductions at larger sizes"
+      ],
+      "concepts": [
+        "Precision",
+        "The same absolute increment yields smaller reductions at larger sizes"
+      ],
+      "misconceptions": [
+        "Expecting linear reductions"
+      ],
+      "example_feedback": "A complete response also explains why. The same absolute increment yields smaller reductions at larger sizes."
+    }
+  },
+  {
+    "id": 22338,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A confidence interval becomes wider after a team requests higher confidence. Explain.",
+    "payload": {},
+    "answer": [
+      "The critical multiplier increases. At unchanged standard error it expands the margin."
+    ],
+    "explanation": "The critical multiplier increases. At unchanged standard error it expands the margin.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The critical multiplier increases",
+        "At unchanged standard error it expands the margin"
+      ],
+      "concepts": [
+        "Intervals",
+        "At unchanged standard error it expands the margin"
+      ],
+      "misconceptions": [
+        "Assuming confidence and precision both rise"
+      ],
+      "example_feedback": "A complete response also explains why. At unchanged standard error it expands the margin."
+    }
+  },
+  {
+    "id": 22339,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How can you use a pilot SD to plan a mean estimate with a target margin and fixed Normal critical value?",
+    "payload": {},
+    "answer": [
+      "Square the ratio of critical value times SD to target margin. Round up and recognize the SD is estimated."
+    ],
+    "explanation": "Square the ratio of critical value times SD to target margin. Round up and recognize the SD is estimated.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Square the ratio of critical value times SD to target margin",
+        "Round up and recognize the SD is estimated"
+      ],
+      "concepts": [
+        "Intervals",
+        "Round up and recognize the SD is estimated"
+      ],
+      "misconceptions": [
+        "Forgetting to square the ratio"
+      ],
+      "example_feedback": "A complete response also explains why. Round up and recognize the SD is estimated."
+    }
+  },
+  {
+    "id": 22340,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might a noisier population need more observations for the same precision?",
+    "payload": {},
+    "answer": [
+      "Larger SD increases the standard error directly. Sample size must scale with variance for equal precision."
+    ],
+    "explanation": "Larger SD increases the standard error directly. Sample size must scale with variance for equal precision.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Larger SD increases the standard error directly",
+        "Sample size must scale with variance for equal precision"
+      ],
+      "concepts": [
+        "Noise",
+        "Sample size must scale with variance for equal precision"
+      ],
+      "misconceptions": [
+        "Scaling size with SD alone"
+      ],
+      "example_feedback": "A complete response also explains why. Sample size must scale with variance for equal precision."
+    }
+  },
+  {
+    "id": 22341,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A dataset is duplicated row for row. Does the resulting sample justify a smaller standard error?",
+    "payload": {},
+    "answer": [
+      "No new independent information was collected. Duplicate rows violate the independent-observation calculation."
+    ],
+    "explanation": "No new independent information was collected. Duplicate rows violate the independent-observation calculation.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No new independent information was collected",
+        "Duplicate rows violate the independent-observation calculation"
+      ],
+      "concepts": [
+        "Noise",
+        "Duplicate rows violate the independent-observation calculation"
+      ],
+      "misconceptions": [
+        "Using the physical row count"
+      ],
+      "example_feedback": "A complete response also explains why. Duplicate rows violate the independent-observation calculation."
+    }
+  },
+  {
+    "id": 22342,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What should a team prioritize if a huge customer survey covers only desktop users?",
+    "payload": {},
+    "answer": [
+      "Improve sampling coverage of other devices. Additional desktop responses cannot resolve coverage bias."
+    ],
+    "explanation": "Improve sampling coverage of other devices. Additional desktop responses cannot resolve coverage bias.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Improve sampling coverage of other devices",
+        "Additional desktop responses cannot resolve coverage bias"
+      ],
+      "concepts": [
+        "Study design",
+        "Additional desktop responses cannot resolve coverage bias"
+      ],
+      "misconceptions": [
+        "Treating a narrow interval as proof of representativeness"
+      ],
+      "example_feedback": "A complete response also explains why. Additional desktop responses cannot resolve coverage bias."
+    }
+  },
+  {
+    "id": 22343,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why record the number of distinct patients when studying repeated medical readings?",
+    "payload": {},
+    "answer": [
+      "Readings within each patient can be correlated. Precision depends on independent units and their dependence structure."
+    ],
+    "explanation": "Readings within each patient can be correlated. Precision depends on independent units and their dependence structure.",
+    "concept": "Study design",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Readings within each patient can be correlated",
+        "Precision depends on independent units and their dependence structure"
+      ],
+      "concepts": [
+        "Study design",
+        "Precision depends on independent units and their dependence structure"
+      ],
+      "misconceptions": [
+        "Treating every visit as a new person"
+      ],
+      "example_feedback": "A complete response also explains why. Precision depends on independent units and their dependence structure."
+    }
+  },
+  {
+    "id": 22344,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A tiny effect becomes significant in a huge experiment. What should management examine?",
+    "payload": {},
+    "answer": [
+      "Check effect size against a practical threshold. Small standard error can make tiny differences statistically detectable."
+    ],
+    "explanation": "Check effect size against a practical threshold. Small standard error can make tiny differences statistically detectable.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Check effect size against a practical threshold",
+        "Small standard error can make tiny differences statistically detectable"
+      ],
+      "concepts": [
+        "Testing effects",
+        "Small standard error can make tiny differences statistically detectable"
+      ],
+      "misconceptions": [
+        "Equating significance with value"
+      ],
+      "example_feedback": "A complete response also explains why. Small standard error can make tiny differences statistically detectable."
+    }
+  },
+  {
+    "id": 22345,
+    "skill": "2.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why could a small pilot miss a meaningful improvement?",
+    "payload": {},
+    "answer": [
+      "Large standard error can hide the shift. Low power makes non-rejection weak evidence against an effect."
+    ],
+    "explanation": "Large standard error can hide the shift. Low power makes non-rejection weak evidence against an effect.",
+    "concept": "Testing effects",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Large standard error can hide the shift",
+        "Low power makes non-rejection weak evidence against an effect"
+      ],
+      "concepts": [
+        "Testing effects",
+        "Low power makes non-rejection weak evidence against an effect"
+      ],
+      "misconceptions": [
+        "Concluding equivalence"
+      ],
+      "example_feedback": "A complete response also explains why. Low power makes non-rejection weak evidence against an effect."
+    }
+  },
+  {
+    "id": 22346,
+    "skill": "2.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Population SD is 20. Enter the SE of a mean from 25 independent records.",
+    "payload": {},
+    "answer": [
+      "4"
+    ],
+    "explanation": "Twenty divided by five is four.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22347,
+    "skill": "2.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Current n is 100. What n halves its SE with unchanged individual spread?",
+    "payload": {},
+    "answer": [
+      "400"
+    ],
+    "explanation": "Halving SE requires four times as much data.",
+    "concept": "Precision",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22348,
+    "skill": "2.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Use 1.96 as the critical value and SE 2. Enter the 95% margin of error.",
+    "payload": {},
+    "answer": [
+      "3.92"
+    ],
+    "explanation": "Multiply the critical value by the SE.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22349,
+    "skill": "2.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A confidence interval runs from 96 to 104. Enter its full width.",
+    "payload": {},
+    "answer": [
+      "8"
+    ],
+    "explanation": "Subtract the lower endpoint from the upper endpoint.",
+    "concept": "Intervals",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22350,
+    "skill": "2.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "An iid sample of 36 has sample SD 12. Enter estimated mean SE.",
+    "payload": {},
+    "answer": [
+      "2"
+    ],
+    "explanation": "Use 12 divided by the square root of 36.",
+    "concept": "Noise",
+    "reference": "learn/2.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

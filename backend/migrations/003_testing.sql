@@ -1,0 +1,11 @@
+ALTER TABLE questions ADD COLUMN version INTEGER NOT NULL DEFAULT 1;
+ALTER TABLE attempts ADD COLUMN mode TEXT NOT NULL DEFAULT 'standard' CHECK(mode IN ('standard','adaptive','revision'));
+ALTER TABLE attempts ADD COLUMN feedback TEXT NOT NULL DEFAULT 'exam' CHECK(feedback IN ('exam','practice'));
+ALTER TABLE attempts ADD COLUMN cursor INTEGER NOT NULL DEFAULT 1 CHECK(cursor BETWEEN 1 AND 10);
+ALTER TABLE attempts ADD COLUMN revision INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE attempts ADD COLUMN request_id TEXT;
+CREATE UNIQUE INDEX assessment_request ON attempts(user_id,request_id);
+CREATE INDEX student_history ON attempts(user_id,id);
+ALTER TABLE responses ADD COLUMN snapshot TEXT;
+ALTER TABLE responses ADD COLUMN flagged INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE responses ADD COLUMN checked INTEGER NOT NULL DEFAULT 0;

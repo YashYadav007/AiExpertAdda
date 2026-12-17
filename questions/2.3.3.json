@@ -1,0 +1,2073 @@
+[
+  {
+    "id": 23301,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The shaded right tail lies under H₀. Which error does rejecting there represent when H₀ holds?",
+    "payload": {
+      "options": [
+        "Type II",
+        "Type I"
+      ],
+      "plot": {
+        "x": "Z under H₀",
+        "y": "Density",
+        "series": [
+          {
+            "points": [
+              [
+                -4.0,
+                0.000134
+              ],
+              [
+                -3.95,
+                0.000163
+              ],
+              [
+                -3.9,
+                0.000199
+              ],
+              [
+                -3.85,
+                0.000241
+              ],
+              [
+                -3.8,
+                0.000292
+              ],
+              [
+                -3.75,
+                0.000353
+              ],
+              [
+                -3.7,
+                0.000425
+              ],
+              [
+                -3.65,
+                0.00051
+              ],
+              [
+                -3.6,
+                0.000612
+              ],
+              [
+                -3.55,
+                0.000732
+              ],
+              [
+                -3.5,
+                0.000873
+              ],
+              [
+                -3.45,
+                0.001038
+              ],
+              [
+                -3.4,
+                0.001232
+              ],
+              [
+                -3.35,
+                0.001459
+              ],
+              [
+                -3.3,
+                0.001723
+              ],
+              [
+                -3.25,
+                0.002029
+              ],
+              [
+                -3.2,
+                0.002384
+              ],
+              [
+                -3.15,
+                0.002794
+              ],
+              [
+                -3.1,
+                0.003267
+              ],
+              [
+                -3.05,
+                0.00381
+              ],
+              [
+                -3.0,
+                0.004432
+              ],
+              [
+                -2.95,
+                0.005143
+              ],
+              [
+                -2.9,
+                0.005953
+              ],
+              [
+                -2.85,
+                0.006873
+              ],
+              [
+                -2.8,
+                0.007915
+              ],
+              [
+                -2.75,
+                0.009094
+              ],
+              [
+                -2.7,
+                0.010421
+              ],
+              [
+                -2.65,
+                0.011912
+              ],
+              [
+                -2.6,
+                0.013583
+              ],
+              [
+                -2.55,
+                0.015449
+              ],
+              [
+                -2.5,
+                0.017528
+              ],
+              [
+                -2.45,
+                0.019837
+              ],
+              [
+                -2.4,
+                0.022395
+              ],
+              [
+                -2.35,
+                0.025218
+              ],
+              [
+                -2.3,
+                0.028327
+              ],
+              [
+                -2.25,
+                0.03174
+              ],
+              [
+                -2.2,
+                0.035475
+              ],
+              [
+                -2.15,
+                0.03955
+              ],
+              [
+                -2.1,
+                0.043984
+              ],
+              [
+                -2.05,
+                0.048792
+              ],
+              [
+                -2.0,
+                0.053991
+              ],
+              [
+                -1.95,
+                0.059595
+              ],
+              [
+                -1.9,
+                0.065616
+              ],
+              [
+                -1.85,
+                0.072065
+              ],
+              [
+                -1.8,
+                0.07895
+              ],
+              [
+                -1.75,
+                0.086277
+              ],
+              [
+                -1.7,
+                0.094049
+              ],
+              [
+                -1.65,
+                0.102265
+              ],
+              [
+                -1.6,
+                0.110921
+              ],
+              [
+                -1.55,
+                0.120009
+              ],
+              [
+                -1.5,
+                0.129518
+              ],
+              [
+                -1.45,
+                0.139431
+              ],
+              [
+                -1.4,
+                0.149727
+              ],
+              [
+                -1.35,
+                0.160383
+              ],
+              [
+                -1.3,
+                0.171369
+              ],
+              [
+                -1.25,
+                0.182649
+              ],
+              [
+                -1.2,
+                0.194186
+              ],
+              [
+                -1.15,
+                0.205936
+              ],
+              [
+                -1.1,
+                0.217852
+              ],
+              [
+                -1.05,
+                0.229882
+              ],
+              [
+                -1.0,
+                0.241971
+              ],
+              [
+                -0.95,
+                0.254059
+              ],
+              [
+                -0.9,
+                0.266085
+              ],
+              [
+                -0.85,
+                0.277985
+              ],
+              [
+                -0.8,
+                0.289692
+              ],
+              [
+                -0.75,
+                0.301137
+              ],
+              [
+                -0.7,
+                0.312254
+              ],
+              [
+                -0.65,
+                0.322972
+              ],
+              [
+                -0.6,
+                0.333225
+              ],
+              [
+                -0.55,
+                0.342944
+              ],
+              [
+                -0.5,
+                0.352065
+              ],
+              [
+                -0.45,
+                0.360527
+              ],
+              [
+                -0.4,
+                0.36827
+              ],
+              [
+                -0.35,
+                0.37524
+              ],
+              [
+                -0.3,
+                0.381388
+              ],
+              [
+                -0.25,
+                0.386668
+              ],
+              [
+                -0.2,
+                0.391043
+              ],
+              [
+                -0.15,
+                0.394479
+              ],
+              [
+                -0.1,
+                0.396953
+              ],
+              [
+                -0.05,
+                0.398444
+              ],
+              [
+                0.0,
+                0.398942
+              ],
+              [
+                0.05,
+                0.398444
+              ],
+              [
+                0.1,
+                0.396953
+              ],
+              [
+                0.15,
+                0.394479
+              ],
+              [
+                0.2,
+                0.391043
+              ],
+              [
+                0.25,
+                0.386668
+              ],
+              [
+                0.3,
+                0.381388
+              ],
+              [
+                0.35,
+                0.37524
+              ],
+              [
+                0.4,
+                0.36827
+              ],
+              [
+                0.45,
+                0.360527
+              ],
+              [
+                0.5,
+                0.352065
+              ],
+              [
+                0.55,
+                0.342944
+              ],
+              [
+                0.6,
+                0.333225
+              ],
+              [
+                0.65,
+                0.322972
+              ],
+              [
+                0.7,
+                0.312254
+              ],
+              [
+                0.75,
+                0.301137
+              ],
+              [
+                0.8,
+                0.289692
+              ],
+              [
+                0.85,
+                0.277985
+              ],
+              [
+                0.9,
+                0.266085
+              ],
+              [
+                0.95,
+                0.254059
+              ],
+              [
+                1.0,
+                0.241971
+              ],
+              [
+                1.05,
+                0.229882
+              ],
+              [
+                1.1,
+                0.217852
+              ],
+              [
+                1.15,
+                0.205936
+              ],
+              [
+                1.2,
+                0.194186
+              ],
+              [
+                1.25,
+                0.182649
+              ],
+              [
+                1.3,
+                0.171369
+              ],
+              [
+                1.35,
+                0.160383
+              ],
+              [
+                1.4,
+                0.149727
+              ],
+              [
+                1.45,
+                0.139431
+              ],
+              [
+                1.5,
+                0.129518
+              ],
+              [
+                1.55,
+                0.120009
+              ],
+              [
+                1.6,
+                0.110921
+              ],
+              [
+                1.65,
+                0.102265
+              ],
+              [
+                1.7,
+                0.094049
+              ],
+              [
+                1.75,
+                0.086277
+              ],
+              [
+                1.8,
+                0.07895
+              ],
+              [
+                1.85,
+                0.072065
+              ],
+              [
+                1.9,
+                0.065616
+              ],
+              [
+                1.95,
+                0.059595
+              ],
+              [
+                2.0,
+                0.053991
+              ],
+              [
+                2.05,
+                0.048792
+              ],
+              [
+                2.1,
+                0.043984
+              ],
+              [
+                2.15,
+                0.03955
+              ],
+              [
+                2.2,
+                0.035475
+              ],
+              [
+                2.25,
+                0.03174
+              ],
+              [
+                2.3,
+                0.028327
+              ],
+              [
+                2.35,
+                0.025218
+              ],
+              [
+                2.4,
+                0.022395
+              ],
+              [
+                2.45,
+                0.019837
+              ],
+              [
+                2.5,
+                0.017528
+              ],
+              [
+                2.55,
+                0.015449
+              ],
+              [
+                2.6,
+                0.013583
+              ],
+              [
+                2.65,
+                0.011912
+              ],
+              [
+                2.7,
+                0.010421
+              ],
+              [
+                2.75,
+                0.009094
+              ],
+              [
+                2.8,
+                0.007915
+              ],
+              [
+                2.85,
+                0.006873
+              ],
+              [
+                2.9,
+                0.005953
+              ],
+              [
+                2.95,
+                0.005143
+              ],
+              [
+                3.0,
+                0.004432
+              ],
+              [
+                3.05,
+                0.00381
+              ],
+              [
+                3.1,
+                0.003267
+              ],
+              [
+                3.15,
+                0.002794
+              ],
+              [
+                3.2,
+                0.002384
+              ],
+              [
+                3.25,
+                0.002029
+              ],
+              [
+                3.3,
+                0.001723
+              ],
+              [
+                3.35,
+                0.001459
+              ],
+              [
+                3.4,
+                0.001232
+              ],
+              [
+                3.45,
+                0.001038
+              ],
+              [
+                3.5,
+                0.000873
+              ],
+              [
+                3.55,
+                0.000732
+              ],
+              [
+                3.6,
+                0.000612
+              ],
+              [
+                3.65,
+                0.00051
+              ],
+              [
+                3.7,
+                0.000425
+              ],
+              [
+                3.75,
+                0.000353
+              ],
+              [
+                3.8,
+                0.000292
+              ],
+              [
+                3.85,
+                0.000241
+              ],
+              [
+                3.9,
+                0.000199
+              ],
+              [
+                3.95,
+                0.000163
+              ],
+              [
+                4.0,
+                0.000134
+              ]
+            ],
+            "kind": "line"
+          },
+          {
+            "kind": "area",
+            "points": [
+              [
+                1.645,
+                0.1031
+              ],
+              [
+                1.65,
+                0.102265
+              ],
+              [
+                1.7,
+                0.094049
+              ],
+              [
+                1.75,
+                0.086277
+              ],
+              [
+                1.8,
+                0.07895
+              ],
+              [
+                1.85,
+                0.072065
+              ],
+              [
+                1.9,
+                0.065616
+              ],
+              [
+                1.95,
+                0.059595
+              ],
+              [
+                2.0,
+                0.053991
+              ],
+              [
+                2.05,
+                0.048792
+              ],
+              [
+                2.1,
+                0.043984
+              ],
+              [
+                2.15,
+                0.03955
+              ],
+              [
+                2.2,
+                0.035475
+              ],
+              [
+                2.25,
+                0.03174
+              ],
+              [
+                2.3,
+                0.028327
+              ],
+              [
+                2.35,
+                0.025218
+              ],
+              [
+                2.4,
+                0.022395
+              ],
+              [
+                2.45,
+                0.019837
+              ],
+              [
+                2.5,
+                0.017528
+              ],
+              [
+                2.55,
+                0.015449
+              ],
+              [
+                2.6,
+                0.013583
+              ],
+              [
+                2.65,
+                0.011912
+              ],
+              [
+                2.7,
+                0.010421
+              ],
+              [
+                2.75,
+                0.009094
+              ],
+              [
+                2.8,
+                0.007915
+              ],
+              [
+                2.85,
+                0.006873
+              ],
+              [
+                2.9,
+                0.005953
+              ],
+              [
+                2.95,
+                0.005143
+              ],
+              [
+                3.0,
+                0.004432
+              ],
+              [
+                3.05,
+                0.00381
+              ],
+              [
+                3.1,
+                0.003267
+              ],
+              [
+                3.15,
+                0.002794
+              ],
+              [
+                3.2,
+                0.002384
+              ],
+              [
+                3.25,
+                0.002029
+              ],
+              [
+                3.3,
+                0.001723
+              ],
+              [
+                3.35,
+                0.001459
+              ],
+              [
+                3.4,
+                0.001232
+              ],
+              [
+                3.45,
+                0.001038
+              ],
+              [
+                3.5,
+                0.000873
+              ],
+              [
+                3.55,
+                0.000732
+              ],
+              [
+                3.6,
+                0.000612
+              ],
+              [
+                3.65,
+                0.00051
+              ],
+              [
+                3.7,
+                0.000425
+              ],
+              [
+                3.75,
+                0.000353
+              ],
+              [
+                3.8,
+                0.000292
+              ],
+              [
+                3.85,
+                0.000241
+              ],
+              [
+                3.9,
+                0.000199
+              ],
+              [
+                3.95,
+                0.000163
+              ],
+              [
+                4.0,
+                0.000134
+              ]
+            ],
+            "color": "#bd443b"
+          }
+        ]
+      }
+    },
+    "answer": "Type I",
+    "explanation": "A rejection under a true null is a false alarm. Its area gives the test size.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23302,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A monitor flags a slowdown when the system is unchanged. With H₀ no slowdown, what occurred?",
+    "payload": {
+      "options": [
+        "Missed effect",
+        "False rejection"
+      ]
+    },
+    "answer": "False rejection",
+    "explanation": "The null was true and the alert rejected it.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23303,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A level .05 test is repeated 1,000 times under an exact-size true null. Expected false alarms?",
+    "payload": {
+      "options": [
+        "50",
+        "5",
+        "950",
+        "20"
+      ]
+    },
+    "answer": "50",
+    "explanation": "Five percent of a thousand true-null trials are expected to reject.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23304,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A regression in code exists but the test fails to reject no regression. Which error is this?",
+    "payload": {
+      "options": [
+        "Type I",
+        "Type II"
+      ]
+    },
+    "answer": "Type II",
+    "explanation": "A real effect is missed when the false null survives the test.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23305,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Power is .85 at a particular improvement. What is the miss chance there?",
+    "payload": {
+      "options": [
+        ".15",
+        ".425",
+        ".05 regardless of power"
+      ]
+    },
+    "answer": ".15",
+    "explanation": "Power and beta partition outcomes under that specified improvement.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23306,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why specify the true alternative before quoting beta?",
+    "payload": {
+      "options": [
+        "Alpha changes for every observed mean",
+        "Different effects have different detectability"
+      ]
+    },
+    "answer": "Different effects have different detectability",
+    "explanation": "A larger separation usually moves more alternative mass beyond the same cutoff.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23307,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Independent sample size increases at fixed alpha and nonzero true effect. Which change is typical?",
+    "payload": {
+      "options": [
+        "Power falls",
+        "Power increases"
+      ]
+    },
+    "answer": "Power increases",
+    "explanation": "The mean becomes more precise, increasing standardized separation.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23308,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A sensor becomes noisier with unchanged n and effect. What usually happens?",
+    "payload": {
+      "options": [
+        "More misses",
+        "Fewer misses"
+      ]
+    },
+    "answer": "More misses",
+    "explanation": "A wider sampling distribution makes the same difference harder to detect.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23309,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Under a specific alternative, 840 of 1,000 simulated tests reject. What does .84 estimate?",
+    "payload": {
+      "options": [
+        "Power",
+        "False discovery rate",
+        "Alpha"
+      ]
+    },
+    "answer": "Power",
+    "explanation": "These repetitions come from the alternative. Correct rejections estimate detection probability.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23310,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A right-sided normal test reduces alpha with its design fixed. Where does the critical threshold move?",
+    "payload": {
+      "options": [
+        "Left",
+        "Right"
+      ]
+    },
+    "answer": "Right",
+    "explanation": "A smaller upper-tail area requires a higher cutoff.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23311,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Holding everything else fixed, what does a more stringent rejection rule generally do to beta?",
+    "payload": {
+      "options": [
+        "Raises it",
+        "Lowers it"
+      ]
+    },
+    "answer": "Raises it",
+    "explanation": "Less of the alternative distribution reaches the rejection region.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23312,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team wants both fewer false alarms and fewer misses. Which redesign can help?",
+    "payload": {
+      "options": [
+        "Lower alpha alone at fixed information",
+        "Increase information and tighten alpha appropriately"
+      ]
+    },
+    "answer": "Increase information and tighten alpha appropriately",
+    "explanation": "Greater precision can offset lost power while a stricter cutoff reduces false alarms.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23313,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Does alpha equal the chance that a reported discovery is false?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Alpha conditions on a true null. A false-discovery probability conditions on rejection instead.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23314,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A good batch passes a test whose null says the batch meets specifications. Which outcome occurred?",
+    "payload": {
+      "options": [
+        "Type II error",
+        "Correct rejection",
+        "Correct non-rejection"
+      ]
+    },
+    "answer": "Correct non-rejection",
+    "explanation": "The null holds and the decision retains it.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23315,
+    "skill": "2.3.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "If the null says a product is unsafe, which error is declaring it safe when it is actually unsafe?",
+    "payload": {
+      "options": [
+        "Type I",
+        "Type II"
+      ]
+    },
+    "answer": "Type I",
+    "explanation": "The meaning of an error follows the stated null. This decision rejects a true unsafe claim.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23316,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which scenarios are Type I errors when H₀ says no effect?",
+    "payload": {
+      "options": [
+        "Declare a change in a stable process",
+        "Miss an actual gain",
+        "Announce a gain when none exists",
+        "Reject no change after a real drop"
+      ]
+    },
+    "answer": [
+      "Announce a gain when none exists",
+      "Declare a change in a stable process"
+    ],
+    "explanation": "The first two decisions reject a true null. A missed gain is a Type II error.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23317,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What does a level .01 test control under its assumptions?",
+    "payload": {
+      "options": [
+        "Long-run false alarms at or below 1% when the null holds",
+        "False rejection probability under the null",
+        "Fraction of discoveries that are false in every sample"
+      ]
+    },
+    "answer": [
+      "False rejection probability under the null",
+      "Long-run false alarms at or below 1% when the null holds"
+    ],
+    "explanation": "The control is conditional on null truth and concerns the repeated procedure.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23318,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which scenarios represent missed effects?",
+    "payload": {
+      "options": [
+        "A genuinely superior model fails to clear a no-gain test",
+        "A real slowdown produces no alert",
+        "A stable model triggers a false alarm"
+      ]
+    },
+    "answer": [
+      "A real slowdown produces no alert",
+      "A genuinely superior model fails to clear a no-gain test"
+    ],
+    "explanation": "Both missed effects are false non-rejections for a no-change null.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23319,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For a test with β=.3 at a given effect, which statements hold?",
+    "payload": {
+      "options": [
+        "Power equals .7",
+        "Alpha must equal .7",
+        "About 30 misses are expected in 100 such repetitions",
+        "The expected detection count is 70 in 100 trials"
+      ]
+    },
+    "answer": [
+      "Power equals .7",
+      "About 30 misses are expected in 100 such repetitions",
+      "The expected detection count is 70 in 100 trials"
+    ],
+    "explanation": "Beta and power partition outcomes under that alternative. Alpha concerns the null.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23320,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which changes usually improve detection at fixed alpha?",
+    "payload": {
+      "options": [
+        "Smaller true effect magnitude toward the null",
+        "More independent observations",
+        "Lower measurement noise"
+      ]
+    },
+    "answer": [
+      "More independent observations",
+      "Lower measurement noise"
+    ],
+    "explanation": "Higher precision increases separation relative to the noise.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23321,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which quantities can change power for a fixed null and test family?",
+    "payload": {
+      "options": [
+        "The true effect size",
+        "The sample size",
+        "Converting observations and null value together from metres to centimetres with a scale-invariant Z test"
+      ]
+    },
+    "answer": [
+      "The true effect size",
+      "The sample size"
+    ],
+    "explanation": "Power follows the probability assigned by the alternative to the rejection region.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23322,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What happens if a right-sided Z test uses a larger critical value with everything else fixed?",
+    "payload": {
+      "options": [
+        "Power rises",
+        "Alpha falls",
+        "Beta rises",
+        "Power falls"
+      ]
+    },
+    "answer": [
+      "Alpha falls",
+      "Beta rises",
+      "Power falls"
+    ],
+    "explanation": "Both distributions assign less probability to the smaller rejection region.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23323,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which strategies can improve information without relaxing the false-alarm threshold?",
+    "payload": {
+      "options": [
+        "Count copies as independent observations",
+        "Use more precise measurement instruments",
+        "Collect independent measurements"
+      ]
+    },
+    "answer": [
+      "Collect independent measurements",
+      "Use more precise measurement instruments"
+    ],
+    "explanation": "New information and reduced noise can improve power. Duplication does not provide independent evidence.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23324,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Under a true null at exact size .05, what follows?",
+    "payload": {
+      "options": [
+        "False rejection probability .05",
+        "Correct non-rejection probability .95",
+        "Power equals .95 at every alternative",
+        "Beta must equal .05"
+      ]
+    },
+    "answer": [
+      "Correct non-rejection probability .95",
+      "False rejection probability .05"
+    ],
+    "explanation": "Only the two null-conditioned decisions are specified.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23325,
+    "skill": "2.3.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What must be known to classify a decision as Type I or Type II?",
+    "payload": {
+      "options": [
+        "The numerical p-value alone determines the error",
+        "Whether the null actually holds",
+        "Whether it was rejected"
+      ]
+    },
+    "answer": [
+      "Whether the null actually holds",
+      "Whether it was rejected"
+    ],
+    "explanation": "An error depends on both the truth state and the decision. A p-value alone does not reveal truth.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23326,
+    "skill": "2.3.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. False rejection.",
+    "payload": {
+      "options": [
+        "Correct non-rejection",
+        "False alarm",
+        "Detection"
+      ],
+      "items": [
+        "True null rejected",
+        "True null retained",
+        "False null rejected"
+      ]
+    },
+    "answer": [
+      "False alarm",
+      "Correct non-rejection",
+      "Detection"
+    ],
+    "explanation": "Rejection is a false alarm only under a true null. With a genuine departure it is successful detection.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23327,
+    "skill": "2.3.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Missed effects.",
+    "payload": {
+      "options": [
+        "Rejection rate at exact-size null",
+        "Correct rejection at that alternative",
+        "Failure to reject at specified alternative"
+      ],
+      "items": [
+        "Beta",
+        "Power",
+        "Alpha"
+      ]
+    },
+    "answer": [
+      "Failure to reject at specified alternative",
+      "Correct rejection at that alternative",
+      "Rejection rate at exact-size null"
+    ],
+    "explanation": "Non-rejection misses a real effect under the alternative. Under a true null the same action is correct.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23328,
+    "skill": "2.3.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Power drivers.",
+    "payload": {
+      "options": [
+        "More overlap",
+        "Smaller SE",
+        "More separation"
+      ],
+      "items": [
+        "More independent observations",
+        "Greater actual shift",
+        "Larger noise at fixed n"
+      ]
+    },
+    "answer": [
+      "Smaller SE",
+      "More separation",
+      "More overlap"
+    ],
+    "explanation": "Power grows when the shift is larger relative to standard error. A stricter cutoff makes detection harder at the same effect.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23329,
+    "skill": "2.3.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Threshold shifts.",
+    "payload": {
+      "options": [
+        "Potential to reduce both errors",
+        "Higher power",
+        "Stricter rejection rule"
+      ],
+      "items": [
+        "Smaller alpha",
+        "Lower beta",
+        "More data"
+      ]
+    },
+    "answer": [
+      "Stricter rejection rule",
+      "Higher power",
+      "Potential to reduce both errors"
+    ],
+    "explanation": "Moving the rejection cutoff right removes probability from both right tails. Null rejection and power decline while misses increase.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23330,
+    "skill": "2.3.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Null interpretation.",
+    "payload": {
+      "options": [
+        "Good product rejected is Type I",
+        "Unsafe product cleared is Type I",
+        "Gain missed is Type II"
+      ],
+      "items": [
+        "No defect as null",
+        "Unsafe as null",
+        "No gain as null"
+      ]
+    },
+    "answer": [
+      "Good product rejected is Type I",
+      "Unsafe product cleared is Type I",
+      "Gain missed is Type II"
+    ],
+    "explanation": "Alpha and correct non-rejection refer to null outcomes. Beta and its complement power refer to a specified alternative.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23331,
+    "skill": "2.3.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "With H₀ no performance change sort alerts by truth.",
+    "payload": {
+      "options": [
+        "Type I",
+        "Correct rejection"
+      ],
+      "items": [
+        "Alert on unchanged latency",
+        "Alert on unchanged accuracy",
+        "Alert on real accuracy loss",
+        "Alert on real slowdown"
+      ]
+    },
+    "answer": [
+      "Type I",
+      "Type I",
+      "Correct rejection",
+      "Correct rejection"
+    ],
+    "explanation": "Rejection is a false alarm only under a true null. With a genuine departure it is successful detection.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23332,
+    "skill": "2.3.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify non-rejections with H₀ no change.",
+    "payload": {
+      "options": [
+        "Type II",
+        "Correct non-rejection"
+      ],
+      "items": [
+        "Zero difference retained",
+        "Real gain missed",
+        "Stable mean retained",
+        "Real drop missed"
+      ]
+    },
+    "answer": [
+      "Correct non-rejection",
+      "Type II",
+      "Correct non-rejection",
+      "Type II"
+    ],
+    "explanation": "Non-rejection misses a real effect under the alternative. Under a true null the same action is correct.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23333,
+    "skill": "2.3.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes in a right-sided Z design with positive true effect.",
+    "payload": {
+      "options": [
+        "Lowers power",
+        "Raises power"
+      ],
+      "items": [
+        "Increase σ",
+        "Reduce alpha",
+        "Increase true effect",
+        "Increase n"
+      ]
+    },
+    "answer": [
+      "Lowers power",
+      "Lowers power",
+      "Raises power",
+      "Raises power"
+    ],
+    "explanation": "Power grows when the shift is larger relative to standard error. A stricter cutoff makes detection harder at the same effect.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23334,
+    "skill": "2.3.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes when the right-tail threshold moves farther right at fixed design.",
+    "payload": {
+      "options": [
+        "Decreases",
+        "Increases"
+      ],
+      "items": [
+        "Alpha",
+        "Power",
+        "Non-rejection region",
+        "Beta"
+      ]
+    },
+    "answer": [
+      "Decreases",
+      "Decreases",
+      "Increases",
+      "Increases"
+    ],
+    "explanation": "Moving the rejection cutoff right removes probability from both right tails. Null rejection and power decline while misses increase.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23335,
+    "skill": "2.3.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort testing quantities by the assumed truth.",
+    "payload": {
+      "options": [
+        "Null true",
+        "Specified alternative true"
+      ],
+      "items": [
+        "False alarm probability",
+        "Miss probability",
+        "Probability of correct non-rejection",
+        "Power"
+      ]
+    },
+    "answer": [
+      "Null true",
+      "Specified alternative true",
+      "Null true",
+      "Specified alternative true"
+    ],
+    "explanation": "Alpha and correct non-rejection refer to null outcomes. Beta and its complement power refer to a specified alternative.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23336,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A placebo is declared effective in a trial. Explain the error if the null says no effect and is true.",
+    "payload": {},
+    "answer": [
+      "The trial rejected a true null. This is a Type I error controlled by the test level."
+    ],
+    "explanation": "The trial rejected a true null. This is a Type I error controlled by the test level.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The trial rejected a true null",
+        "This is a Type I error controlled by the test level"
+      ],
+      "concepts": [
+        "False alarms",
+        "This is a Type I error controlled by the test level"
+      ],
+      "misconceptions": [
+        "Calling a false positive Type II"
+      ],
+      "example_feedback": "A complete response also explains why. This is a Type I error controlled by the test level."
+    }
+  },
+  {
+    "id": 23337,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Does a five percent test level ensure five percent of published discoveries are false?",
+    "payload": {},
+    "answer": [
+      "No, the level conditions on true nulls. The false share among discoveries also depends on prevalence and power."
+    ],
+    "explanation": "No, the level conditions on true nulls. The false share among discoveries also depends on prevalence and power.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, the level conditions on true nulls",
+        "The false share among discoveries also depends on prevalence and power"
+      ],
+      "concepts": [
+        "False alarms",
+        "The false share among discoveries also depends on prevalence and power"
+      ],
+      "misconceptions": [
+        "Reversing the denominator"
+      ],
+      "example_feedback": "A complete response also explains why. The false share among discoveries also depends on prevalence and power."
+    }
+  },
+  {
+    "id": 23338,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A real performance regression escapes detection. Frame this as a testing error.",
+    "payload": {},
+    "answer": [
+      "Take no regression as the null. Failing to reject it under a real regression is Type II."
+    ],
+    "explanation": "Take no regression as the null. Failing to reject it under a real regression is Type II.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Take no regression as the null",
+        "Failing to reject it under a real regression is Type II"
+      ],
+      "concepts": [
+        "Misses",
+        "Failing to reject it under a real regression is Type II"
+      ],
+      "misconceptions": [
+        "Calling the missed change a false alarm"
+      ],
+      "example_feedback": "A complete response also explains why. Failing to reject it under a real regression is Type II."
+    }
+  },
+  {
+    "id": 23339,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why specify an effect size when estimating the chance of missing an improvement?",
+    "payload": {},
+    "answer": [
+      "The alternative distribution depends on the true shift. Different shifts place different mass outside the rejection region."
+    ],
+    "explanation": "The alternative distribution depends on the true shift. Different shifts place different mass outside the rejection region.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The alternative distribution depends on the true shift",
+        "Different shifts place different mass outside the rejection region"
+      ],
+      "concepts": [
+        "Misses",
+        "Different shifts place different mass outside the rejection region"
+      ],
+      "misconceptions": [
+        "Treating beta as a universal constant"
+      ],
+      "example_feedback": "A complete response also explains why. Different shifts place different mass outside the rejection region."
+    }
+  },
+  {
+    "id": 23340,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What does planned power of .8 mean for repeated experiments at the design effect?",
+    "payload": {},
+    "answer": [
+      "About eighty percent reject under that effect. About twenty percent miss it under the same assumptions."
+    ],
+    "explanation": "About eighty percent reject under that effect. About twenty percent miss it under the same assumptions.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "About eighty percent reject under that effect",
+        "About twenty percent miss it under the same assumptions"
+      ],
+      "concepts": [
+        "Power",
+        "About twenty percent miss it under the same assumptions"
+      ],
+      "misconceptions": [
+        "Calling power the probability the hypothesis is true"
+      ],
+      "example_feedback": "A complete response also explains why. About twenty percent miss it under the same assumptions."
+    }
+  },
+  {
+    "id": 23341,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How could a team improve detection while retaining its false-alarm limit?",
+    "payload": {},
+    "answer": [
+      "Increase independent sample size. Reduced standard error separates a fixed effect from the null in standardized units."
+    ],
+    "explanation": "Increase independent sample size. Reduced standard error separates a fixed effect from the null in standardized units.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Increase independent sample size",
+        "Reduced standard error separates a fixed effect from the null in standardized units"
+      ],
+      "concepts": [
+        "Power",
+        "Reduced standard error separates a fixed effect from the null in standardized units"
+      ],
+      "misconceptions": [
+        "Raising alpha while claiming it is unchanged"
+      ],
+      "example_feedback": "A complete response also explains why. Reduced standard error separates a fixed effect from the null in standardized units."
+    }
+  },
+  {
+    "id": 23342,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain the consequence of moving a fixed right-tail cutoff further right.",
+    "payload": {},
+    "answer": [
+      "Less null mass is rejected. Less alternative mass is rejected so power cannot increase."
+    ],
+    "explanation": "Less null mass is rejected. Less alternative mass is rejected so power cannot increase.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Less null mass is rejected",
+        "Less alternative mass is rejected so power cannot increase"
+      ],
+      "concepts": [
+        "Trade-offs",
+        "Less alternative mass is rejected so power cannot increase"
+      ],
+      "misconceptions": [
+        "Assuming both kinds of error always shrink"
+      ],
+      "example_feedback": "A complete response also explains why. Less alternative mass is rejected so power cannot increase."
+    }
+  },
+  {
+    "id": 23343,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might a safety investigation tolerate more false alarms than a routine optimization test?",
+    "payload": {},
+    "answer": [
+      "Missing a genuine hazard can be especially costly. A more permissive rejection rule may improve detection while increasing false alarms."
+    ],
+    "explanation": "Missing a genuine hazard can be especially costly. A more permissive rejection rule may improve detection while increasing false alarms.",
+    "concept": "Trade-offs",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Missing a genuine hazard can be especially costly",
+        "A more permissive rejection rule may improve detection while increasing false alarms"
+      ],
+      "concepts": [
+        "Trade-offs",
+        "A more permissive rejection rule may improve detection while increasing false alarms"
+      ],
+      "misconceptions": [
+        "Ignoring consequences of misses"
+      ],
+      "example_feedback": "A complete response also explains why. A more permissive rejection rule may improve detection while increasing false alarms."
+    }
+  },
+  {
+    "id": 23344,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why cannot a single significant finding tell us if a Type I error occurred?",
+    "payload": {},
+    "answer": [
+      "Significance states the decision to reject. Error classification also requires knowing whether the null is true."
+    ],
+    "explanation": "Significance states the decision to reject. Error classification also requires knowing whether the null is true.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Significance states the decision to reject",
+        "Error classification also requires knowing whether the null is true"
+      ],
+      "concepts": [
+        "Conditioning",
+        "Error classification also requires knowing whether the null is true"
+      ],
+      "misconceptions": [
+        "Using p as an error label"
+      ],
+      "example_feedback": "A complete response also explains why. Error classification also requires knowing whether the null is true."
+    }
+  },
+  {
+    "id": 23345,
+    "skill": "2.3.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Sketch in words where beta lies for an upper-tail test under a specified positive shift.",
+    "payload": {},
+    "answer": [
+      "Use the alternative distribution. Take its area on the non-rejection side of the cutoff."
+    ],
+    "explanation": "Use the alternative distribution. Take its area on the non-rejection side of the cutoff.",
+    "concept": "Conditioning",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use the alternative distribution",
+        "Take its area on the non-rejection side of the cutoff"
+      ],
+      "concepts": [
+        "Conditioning",
+        "Take its area on the non-rejection side of the cutoff"
+      ],
+      "misconceptions": [
+        "Measuring the null right tail"
+      ],
+      "example_feedback": "A complete response also explains why. Take its area on the non-rejection side of the cutoff."
+    }
+  },
+  {
+    "id": 23346,
+    "skill": "2.3.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For beta .12, enter power as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.88"
+    ],
+    "explanation": "Subtract .12 from one.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23347,
+    "skill": "2.3.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "At exact size .01, how many false rejections are expected across 500 true-null tests?",
+    "payload": {},
+    "answer": [
+      "5"
+    ],
+    "explanation": "Multiply .01 by 500.",
+    "concept": "False alarms",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23348,
+    "skill": "2.3.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For 200 experiments at the same true alternative and power .75, how many misses are expected?",
+    "payload": {},
+    "answer": [
+      "50"
+    ],
+    "explanation": "One quarter of 200 experiments fail to reject.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23349,
+    "skill": "2.3.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Which Greek letter names the Type II error probability? Enter its English name.",
+    "payload": {},
+    "answer": [
+      "beta",
+      "β"
+    ],
+    "explanation": "Beta is the probability of missing a specified real effect.",
+    "concept": "Misses",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23350,
+    "skill": "2.3.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A test has 90% power at a fixed effect. Enter the miss rate in percent.",
+    "payload": {},
+    "answer": [
+      "10",
+      "10%",
+      "10 %"
+    ],
+    "explanation": "The two decisions under the alternative add to 100%.",
+    "concept": "Power",
+    "reference": "learn/2.3.3",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

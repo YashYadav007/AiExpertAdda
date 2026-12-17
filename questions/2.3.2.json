@@ -1,0 +1,1216 @@
+[
+  {
+    "id": 23201,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "One normal population has known SD 8 and n=16. Which reference statistic tests its mean?",
+    "payload": {
+      "options": [
+        "Z",
+        "Paired t",
+        "Chi-square"
+      ]
+    },
+    "answer": "Z",
+    "explanation": "Known population spread allows standardization by σ/√n.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23202,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A proportion test uses null p=.8 with n=400. What supplies the null standard error?",
+    "payload": {
+      "options": [
+        "The sample proportion alone",
+        "√(.8×.2/400)"
+      ]
+    },
+    "answer": "√(.8×.2/400)",
+    "explanation": "Null variability uses p₀ and its complement divided by the sample size under the radical.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23203,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An analyst compares two independent sample means with known population variances. How are the mean variances combined?",
+    "payload": {
+      "options": [
+        "Add before taking the square root",
+        "Subtract because the means are differenced"
+      ]
+    },
+    "answer": "Add before taking the square root",
+    "explanation": "Independence eliminates the covariance term, and the negative sign is squared.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23204,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Nine independent normal observations have unknown population SD. Which distribution tests the mean?",
+    "payload": {
+      "options": [
+        "Chi-square with eight degrees of freedom",
+        "Standard normal because the sample has an SD",
+        "Student t with 8 df"
+      ]
+    },
+    "answer": "Student t with 8 df",
+    "explanation": "Estimating the scale from nine observations leaves eight degrees of freedom.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23205,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why are small-df t critical values larger than normal critical values at a fixed two-sided alpha?",
+    "payload": {
+      "options": [
+        "Estimated scale introduces uncertainty",
+        "A t statistic is always positive"
+      ]
+    },
+    "answer": "Estimated scale introduces uncertainty",
+    "explanation": "Heavier tails account for sampling variability of the estimated SD.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23206,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A large sample has unknown population SD. Which claim is appropriate?",
+    "payload": {
+      "options": [
+        "A t test remains suitable for the mean under its assumptions",
+        "Large n makes σ known"
+      ]
+    },
+    "answer": "A t test remains suitable for the mean under its assumptions",
+    "explanation": "The t reference approaches normal as degrees of freedom grow, while σ is still estimated.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23207,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two OCR versions process the same files. How should their average time difference be tested?",
+    "payload": {
+      "options": [
+        "Chi-square independence on binned times",
+        "Paired t on per-file differences",
+        "Independent t on the two raw columns"
+      ]
+    },
+    "answer": "Paired t on per-file differences",
+    "explanation": "Pairing preserves the link between runs on the same document.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23208,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two independent groups have unequal unknown variances. Which mean test avoids equal-variance pooling?",
+    "payload": {
+      "options": [
+        "Paired t",
+        "Pooled two-sample t",
+        "Welch t"
+      ]
+    },
+    "answer": "Welch t",
+    "explanation": "Welch combines separate group variance estimates and adjusts degrees of freedom.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23209,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A paired trial has only eight pairs. Which distributional feature matters for exact classical inference?",
+    "payload": {
+      "options": [
+        "Equal variances of the raw columns alone",
+        "Approximate normality of the differences"
+      ]
+    },
+    "answer": "Approximate normality of the differences",
+    "explanation": "The paired statistic is a one-sample test of within-pair differences.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23210,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A reviewer compares six observed die-face counts to fair proportions. Which test fits?",
+    "payload": {
+      "options": [
+        "Chi-square independence between two variables",
+        "Paired t test on labels",
+        "Chi-square goodness of fit"
+      ]
+    },
+    "answer": "Chi-square goodness of fit",
+    "explanation": "One categorical variable is compared with specified expected proportions.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23211,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A table crosses device class with pass or fail for independent cases. What tests association?",
+    "payload": {
+      "options": [
+        "Chi-square independence",
+        "One-sample mean Z test",
+        "Paired t"
+      ]
+    },
+    "answer": "Chi-square independence",
+    "explanation": "The data are joint categorical counts. Expected frequencies follow from the margins.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23212,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Several expected cell counts are near zero. What is the main concern?",
+    "payload": {
+      "options": [
+        "Observed counts must equal expected counts",
+        "The chi-square approximation may be poor"
+      ]
+    },
+    "answer": "The chi-square approximation may be poor",
+    "explanation": "Sparse expected frequencies weaken the large-sample reference approximation.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23213,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "What is the independence-test df for a 3 by 4 table?",
+    "payload": {
+      "options": [
+        "6",
+        "12",
+        "5"
+      ]
+    },
+    "answer": "6",
+    "explanation": "Multiply the two adjusted dimensions, two times three.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23214,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A categorical goodness-of-fit test uses five fixed probabilities and estimates no parameters. What df applies?",
+    "payload": {
+      "options": [
+        "1",
+        "4",
+        "5",
+        "3"
+      ]
+    },
+    "answer": "4",
+    "explanation": "Fixing the total count leaves four independent deviations.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23215,
+    "skill": "2.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which part of a chi-square reference curve is evidence against fit?",
+    "payload": {
+      "options": [
+        "Negative values in the left tail",
+        "Large values in the right tail"
+      ]
+    },
+    "answer": "Large values in the right tail",
+    "explanation": "Squared differences divided by expected counts are nonnegative and grow with disagreement.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23216,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which designs can use a one-sample mean Z test under normality?",
+    "payload": {
+      "options": [
+        "Known σ with 12 independent observations",
+        "Unknown σ estimated from six observations with an exact Z reference",
+        "Known σ with 120 independent observations"
+      ]
+    },
+    "answer": [
+      "Known σ with 12 independent observations",
+      "Known σ with 120 independent observations"
+    ],
+    "explanation": "Known population SD provides the reference scale even for small normal samples.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23217,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which ingredients enter a large-sample null proportion Z test?",
+    "payload": {
+      "options": [
+        "Null proportion",
+        "A requirement that observed successes exactly equal expected successes",
+        "Sample size"
+      ]
+    },
+    "answer": [
+      "Null proportion",
+      "Sample size"
+    ],
+    "explanation": "The null proportion and n set the reference SE. Observed departures supply the evidence.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23218,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which statements hold for Student t distributions?",
+    "payload": {
+      "options": [
+        "The tails are lighter than Normal at small degrees of freedom",
+        "The density has support only above zero",
+        "Small df give heavier tails than normal",
+        "Large df bring the distribution closer to normal"
+      ]
+    },
+    "answer": [
+      "Small df give heavier tails than normal",
+      "Large df bring the distribution closer to normal"
+    ],
+    "explanation": "Student t is symmetric on the real line and approaches the standard normal as df increase.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23219,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A one-sample t analysis uses 16 observations and sample SD 8. What follows?",
+    "payload": {
+      "options": [
+        "Degrees of freedom are 15",
+        "Estimated SE is 2",
+        "Variance of the individual observations is estimated as 4",
+        "The population SD is now known to be 8"
+      ]
+    },
+    "answer": [
+      "Estimated SE is 2",
+      "Degrees of freedom are 15"
+    ],
+    "explanation": "The sample SD estimates scale and one fitted mean costs one degree of freedom.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23220,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which comparisons naturally supply paired differences?",
+    "payload": {
+      "options": [
+        "Two versions on the same images",
+        "Employee scores before and after training",
+        "Two unrelated random samples of equal size",
+        "Matched siblings tested under different conditions"
+      ]
+    },
+    "answer": [
+      "Two versions on the same images",
+      "Employee scores before and after training",
+      "Matched siblings tested under different conditions"
+    ],
+    "explanation": "Pairing requires a link between observations, beyond matching sample counts.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23221,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which features support Welch’s independent two-sample t test?",
+    "payload": {
+      "options": [
+        "Unknown and possibly unequal variances",
+        "Repeated measurements treated as independent groups",
+        "Independent groups"
+      ]
+    },
+    "answer": [
+      "Independent groups",
+      "Unknown and possibly unequal variances"
+    ],
+    "explanation": "Welch uses separate variance estimates and relies on independence across groups.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23222,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which problems use chi-square goodness of fit under adequate counts?",
+    "payload": {
+      "options": [
+        "Compare mean CPU times before and after",
+        "Compare die faces to equal probabilities",
+        "Compare observed issue categories to fixed proportions"
+      ]
+    },
+    "answer": [
+      "Compare die faces to equal probabilities",
+      "Compare observed issue categories to fixed proportions"
+    ],
+    "explanation": "Goodness of fit uses one categorical frequency vector and a specified distribution.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23223,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For a contingency-table independence test, what matters?",
+    "payload": {
+      "options": [
+        "Adequate expected cell counts",
+        "Identical row totals are mandatory",
+        "Independent cases"
+      ]
+    },
+    "answer": [
+      "Independent cases",
+      "Adequate expected cell counts"
+    ],
+    "explanation": "Expected counts use the actual margins and need sufficient size for the approximation.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23224,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which tables have two independence-test degrees of freedom?",
+    "payload": {
+      "options": [
+        "3 × 3",
+        "2 × 2",
+        "3 × 2",
+        "2 × 3"
+      ]
+    },
+    "answer": [
+      "2 × 3",
+      "3 × 2"
+    ],
+    "explanation": "Multiply rows minus one by columns minus one to get two, two and one respectively.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23225,
+    "skill": "2.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A goodness-of-fit statistic is zero. What follows under fixed positive expected counts?",
+    "payload": {
+      "options": [
+        "All observed counts equal their expectations",
+        "There is no discrepancy by this statistic",
+        "The generating probabilities are proven correct"
+      ]
+    },
+    "answer": [
+      "All observed counts equal their expectations",
+      "There is no discrepancy by this statistic"
+    ],
+    "explanation": "All nonnegative contributions must vanish. A matching sample cannot establish the population law with certainty.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23226,
+    "skill": "2.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Mean tests.",
+    "payload": {
+      "options": [
+        "One-sample Z",
+        "Proportion Z",
+        "One-sample t"
+      ],
+      "items": [
+        "One normal mean known σ",
+        "One normal mean unknown σ",
+        "One proportion large expected counts"
+      ]
+    },
+    "answer": [
+      "One-sample Z",
+      "One-sample t",
+      "Proportion Z"
+    ],
+    "explanation": "For independent Normal observations use Z with known population spread and t when estimating it from the sample.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23227,
+    "skill": "2.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Degrees of freedom.",
+    "payload": {
+      "options": [
+        "9 df",
+        "16 df",
+        "15 df"
+      ],
+      "items": [
+        "One sample n=10",
+        "Paired 16 differences",
+        "Pooled independent groups of 8 and 10"
+      ]
+    },
+    "answer": [
+      "9 df",
+      "15 df",
+      "16 df"
+    ],
+    "explanation": "Signed standardized mean differences can go either way. Chi-square sums squared discrepancies, while t degrees of freedom reflect fitted means.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23228,
+    "skill": "2.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Pairing.",
+    "payload": {
+      "options": [
+        "Within-person differences",
+        "Pooled t possible",
+        "Welch test"
+      ],
+      "items": [
+        "Same users twice",
+        "Separate groups unknown unequal spread",
+        "Independent groups justified equal spread"
+      ]
+    },
+    "answer": [
+      "Within-person differences",
+      "Welch test",
+      "Pooled t possible"
+    ],
+    "explanation": "Pairs produce one difference per matched unit. Unpaired groups require a separate comparison with appropriate variance assumptions.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23229,
+    "skill": "2.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Count tests.",
+    "payload": {
+      "options": [
+        "Goodness of fit",
+        "Independence test",
+        "Homogeneity test"
+      ],
+      "items": [
+        "Fair spinner proportions",
+        "One sample cross-tabulated",
+        "Category mix across separate populations"
+      ]
+    },
+    "answer": [
+      "Goodness of fit",
+      "Independence test",
+      "Homogeneity test"
+    ],
+    "explanation": "Chi-square procedures compare category frequencies to expectations. Quantitative mean differences use different sampling models.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23230,
+    "skill": "2.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Reference degrees.",
+    "payload": {
+      "options": [
+        "3 df",
+        "4 df",
+        "1 df"
+      ],
+      "items": [
+        "2 by 2 table",
+        "2 by 4 table",
+        "3 by 3 table"
+      ]
+    },
+    "answer": [
+      "1 df",
+      "3 df",
+      "4 df"
+    ],
+    "explanation": "Each chi-square term squares observed minus expected and divides by positive expectation. Fixed table margins leave (rows−1)(columns−1) degrees of freedom.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23231,
+    "skill": "2.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort one-mean studies by known population SD under normal sampling.",
+    "payload": {
+      "options": [
+        "Use Z",
+        "Use t"
+      ],
+      "items": [
+        "Only sample s and n=15",
+        "Known σ and n=200",
+        "Known σ and n=8",
+        "Only sample s and n=100"
+      ]
+    },
+    "answer": [
+      "Use t",
+      "Use Z",
+      "Use Z",
+      "Use t"
+    ],
+    "explanation": "For independent Normal observations use Z with known population spread and t when estimating it from the sample.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23232,
+    "skill": "2.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort reference curves by whether negative statistics are possible.",
+    "payload": {
+      "options": [
+        "Signed",
+        "Nonnegative only"
+      ],
+      "items": [
+        "Chi-square independence",
+        "Paired t",
+        "Chi-square fit",
+        "Mean Z"
+      ]
+    },
+    "answer": [
+      "Nonnegative only",
+      "Signed",
+      "Nonnegative only",
+      "Signed"
+    ],
+    "explanation": "Signed standardized mean differences can go either way. Chi-square sums squared discrepancies, while t degrees of freedom reflect fitted means.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23233,
+    "skill": "2.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort studies for paired or independent mean comparisons.",
+    "payload": {
+      "options": [
+        "Independent",
+        "Paired"
+      ],
+      "items": [
+        "Same scans before and after",
+        "Explicitly matched twins",
+        "Two separate random batches",
+        "Unrelated randomized user groups"
+      ]
+    },
+    "answer": [
+      "Paired",
+      "Paired",
+      "Independent",
+      "Independent"
+    ],
+    "explanation": "Pairs produce one difference per matched unit. Unpaired groups require a separate comparison with appropriate variance assumptions.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23234,
+    "skill": "2.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort questions by response type.",
+    "payload": {
+      "options": [
+        "Continuous means",
+        "Categorical counts"
+      ],
+      "items": [
+        "Average electricity usage",
+        "Observed face frequencies",
+        "Mean delivery duration",
+        "Device by pass status"
+      ]
+    },
+    "answer": [
+      "Continuous means",
+      "Categorical counts",
+      "Continuous means",
+      "Categorical counts"
+    ],
+    "explanation": "Chi-square procedures compare category frequencies to expectations. Quantitative mean differences use different sampling models.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23235,
+    "skill": "2.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort chi-square contributions by whether they vanish.",
+    "payload": {
+      "options": [
+        "Zero",
+        "Positive"
+      ],
+      "items": [
+        "O=15 E=10",
+        "O=32 E=32",
+        "O=3 E=7",
+        "O=10 E=10"
+      ]
+    },
+    "answer": [
+      "Positive",
+      "Zero",
+      "Positive",
+      "Zero"
+    ],
+    "explanation": "Each chi-square term squares observed minus expected and divides by positive expectation. Fixed table margins leave (rows−1)(columns−1) degrees of freedom.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23236,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A lab knows the process SD and samples independent Normal measurements. How should it test a target mean?",
+    "payload": {},
+    "answer": [
+      "Use a one-sample z statistic. Scale the mean deviation by known SD over square root of n."
+    ],
+    "explanation": "Use a one-sample z statistic. Scale the mean deviation by known SD over square root of n.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use a one-sample z statistic",
+        "Scale the mean deviation by known SD over square root of n"
+      ],
+      "concepts": [
+        "Known spread",
+        "Scale the mean deviation by known SD over square root of n"
+      ],
+      "misconceptions": [
+        "Using the SD of observations as the SE"
+      ],
+      "example_feedback": "A complete response also explains why. Scale the mean deviation by known SD over square root of n."
+    }
+  },
+  {
+    "id": 23237,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A vendor cites a tiny historical SD from a different process to justify a z-test. Critique this.",
+    "payload": {},
+    "answer": [
+      "The present population spread is not established. Estimate current variability and use appropriate t inference when assumptions hold."
+    ],
+    "explanation": "The present population spread is not established. Estimate current variability and use appropriate t inference when assumptions hold.",
+    "concept": "Known spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The present population spread is not established",
+        "Estimate current variability and use appropriate t inference when assumptions hold"
+      ],
+      "concepts": [
+        "Known spread",
+        "Estimate current variability and use appropriate t inference when assumptions hold"
+      ],
+      "misconceptions": [
+        "Treating any published SD as known"
+      ],
+      "example_feedback": "A complete response also explains why. Estimate current variability and use appropriate t inference when assumptions hold."
+    }
+  },
+  {
+    "id": 23238,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A small random Normal sample has unknown variance. Explain the reference distribution for testing its mean.",
+    "payload": {},
+    "answer": [
+      "Use Student’s t with n minus one degrees of freedom. Estimating spread introduces extra uncertainty."
+    ],
+    "explanation": "Use Student’s t with n minus one degrees of freedom. Estimating spread introduces extra uncertainty.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use Student’s t with n minus one degrees of freedom",
+        "Estimating spread introduces extra uncertainty"
+      ],
+      "concepts": [
+        "Unknown spread",
+        "Estimating spread introduces extra uncertainty"
+      ],
+      "misconceptions": [
+        "Using Normal critical values automatically"
+      ],
+      "example_feedback": "A complete response also explains why. Estimating spread introduces extra uncertainty."
+    }
+  },
+  {
+    "id": 23239,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why are t and z critical values often similar for large samples at the same confidence?",
+    "payload": {},
+    "answer": [
+      "The t distribution approaches the standard Normal as degrees of freedom grow. The effect of estimating spread diminishes."
+    ],
+    "explanation": "The t distribution approaches the standard Normal as degrees of freedom grow. The effect of estimating spread diminishes.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The t distribution approaches the standard Normal as degrees of freedom grow",
+        "The effect of estimating spread diminishes"
+      ],
+      "concepts": [
+        "Unknown spread",
+        "The effect of estimating spread diminishes"
+      ],
+      "misconceptions": [
+        "Claiming they coincide exactly for n above thirty"
+      ],
+      "example_feedback": "A complete response also explains why. The effect of estimating spread diminishes."
+    }
+  },
+  {
+    "id": 23240,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A new OCR engine is tested on the same pages as its predecessor. How should continuous error scores be compared?",
+    "payload": {},
+    "answer": [
+      "Compute paired differences per page. Test their mean using a paired t procedure if difference assumptions hold."
+    ],
+    "explanation": "Compute paired differences per page. Test their mean using a paired t procedure if difference assumptions hold.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Compute paired differences per page",
+        "Test their mean using a paired t procedure if difference assumptions hold"
+      ],
+      "concepts": [
+        "Paired designs",
+        "Test their mean using a paired t procedure if difference assumptions hold"
+      ],
+      "misconceptions": [
+        "Treating page scores as unrelated groups"
+      ],
+      "example_feedback": "A complete response also explains why. Test their mean using a paired t procedure if difference assumptions hold."
+    }
+  },
+  {
+    "id": 23241,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two independent groups have different variances and sample sizes. Suggest a mean comparison and explain.",
+    "payload": {},
+    "answer": [
+      "Welch’s two-sample t-test allows unequal variances. Each sample contributes its own variance estimate to the standard error."
+    ],
+    "explanation": "Welch’s two-sample t-test allows unequal variances. Each sample contributes its own variance estimate to the standard error.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Welch’s two-sample t-test allows unequal variances",
+        "Each sample contributes its own variance estimate to the standard error"
+      ],
+      "concepts": [
+        "Paired designs",
+        "Each sample contributes its own variance estimate to the standard error"
+      ],
+      "misconceptions": [
+        "Assuming row order creates pairs"
+      ],
+      "example_feedback": "A complete response also explains why. Each sample contributes its own variance estimate to the standard error."
+    }
+  },
+  {
+    "id": 23242,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Which test assesses whether support channel and resolution category are associated and what data are needed?",
+    "payload": {},
+    "answer": [
+      "Use a chi-square independence test for independent cases with adequate expected counts. Tabulate observed frequencies for category pairs."
+    ],
+    "explanation": "Use a chi-square independence test for independent cases with adequate expected counts. Tabulate observed frequencies for category pairs.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use a chi-square independence test for independent cases with adequate expected counts",
+        "Tabulate observed frequencies for category pairs"
+      ],
+      "concepts": [
+        "Categorical counts",
+        "Tabulate observed frequencies for category pairs"
+      ],
+      "misconceptions": [
+        "Using category numbers as continuous measurements"
+      ],
+      "example_feedback": "A complete response also explains why. Tabulate observed frequencies for category pairs."
+    }
+  },
+  {
+    "id": 23243,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A contingency table contains many tiny expected frequencies. Why pause before trusting the chi-square result?",
+    "payload": {},
+    "answer": [
+      "Its asymptotic approximation may be inaccurate. Review sample adequacy or an appropriate alternative before interpreting significance."
+    ],
+    "explanation": "Its asymptotic approximation may be inaccurate. Review sample adequacy or an appropriate alternative before interpreting significance.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Its asymptotic approximation may be inaccurate",
+        "Review sample adequacy or an appropriate alternative before interpreting significance"
+      ],
+      "concepts": [
+        "Categorical counts",
+        "Review sample adequacy or an appropriate alternative before interpreting significance"
+      ],
+      "misconceptions": [
+        "Checking only grand total"
+      ],
+      "example_feedback": "A complete response also explains why. Review sample adequacy or an appropriate alternative before interpreting significance."
+    }
+  },
+  {
+    "id": 23244,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How many freely varying counts remain in a two-by-three table once margins are fixed? Explain.",
+    "payload": {},
+    "answer": [
+      "Two counts can vary freely. Two entries in the first row determine the rest through the margins."
+    ],
+    "explanation": "Two counts can vary freely. Two entries in the first row determine the rest through the margins.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Two counts can vary freely",
+        "Two entries in the first row determine the rest through the margins"
+      ],
+      "concepts": [
+        "Degrees of freedom",
+        "Two entries in the first row determine the rest through the margins"
+      ],
+      "misconceptions": [
+        "Counting six independent cells"
+      ],
+      "example_feedback": "A complete response also explains why. Two entries in the first row determine the rest through the margins."
+    }
+  },
+  {
+    "id": 23245,
+    "skill": "2.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why does a paired study with twelve complete pairs use eleven degrees of freedom for a paired t-test?",
+    "payload": {},
+    "answer": [
+      "There are twelve difference values. Estimating one mean leaves eleven free deviations."
+    ],
+    "explanation": "There are twelve difference values. Estimating one mean leaves eleven free deviations.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "There are twelve difference values",
+        "Estimating one mean leaves eleven free deviations"
+      ],
+      "concepts": [
+        "Degrees of freedom",
+        "Estimating one mean leaves eleven free deviations"
+      ],
+      "misconceptions": [
+        "Counting twenty-four independent observations"
+      ],
+      "example_feedback": "A complete response also explains why. Estimating one mean leaves eleven free deviations."
+    }
+  },
+  {
+    "id": 23246,
+    "skill": "2.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A one-sample t test on 15 observations has how many degrees of freedom?",
+    "payload": {},
+    "answer": [
+      "14"
+    ],
+    "explanation": "One estimated mean uses one degree of freedom.",
+    "concept": "Degrees of freedom",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23247,
+    "skill": "2.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "In a table of 200 records, row total 50 and column total 80. Enter the expected count under independence.",
+    "payload": {},
+    "answer": [
+      "20"
+    ],
+    "explanation": "Multiply 50 by 80 and divide by 200.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23248,
+    "skill": "2.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "One cell has observed count 14 and expected count 10. Enter its contribution to χ².",
+    "payload": {},
+    "answer": [
+      "1.6"
+    ],
+    "explanation": "Square the difference four and divide by ten.",
+    "concept": "Categorical counts",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23249,
+    "skill": "2.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For n=9, sample mean 53, null mean 50 and s=6, enter t.",
+    "payload": {},
+    "answer": [
+      "1.5"
+    ],
+    "explanation": "The SE is two so the statistic is three over two.",
+    "concept": "Unknown spread",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23250,
+    "skill": "2.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A paired analysis includes 20 complete pairs. Enter its df.",
+    "payload": {},
+    "answer": [
+      "19"
+    ],
+    "explanation": "Analyze 20 differences with one estimated mean.",
+    "concept": "Paired designs",
+    "reference": "learn/2.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

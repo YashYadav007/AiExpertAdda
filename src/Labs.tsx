@@ -31,7 +31,7 @@ type Series = {
   kind?: "line" | "dots" | "bars" | "area" | "step";
   name?: string;
 };
-function Plot({
+export function Plot({
   series,
   xLabel,
   yLabel,

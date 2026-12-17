@@ -1,0 +1,1219 @@
+[
+  {
+    "id": 32201,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A correct OCR word is sent for error review. Error is the positive class. Which outcome occurred?",
+    "payload": {
+      "options": [
+        "False negative",
+        "True positive",
+        "False positive"
+      ]
+    },
+    "answer": "False positive",
+    "explanation": "The predicted error is absent, so the review is a false alarm.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32202,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fraudulent order clears a fraud screen. Fraud is positive. Which error is this?",
+    "payload": {
+      "options": [
+        "True negative",
+        "False negative",
+        "False positive"
+      ]
+    },
+    "answer": "False negative",
+    "explanation": "The actual positive case passed without detection.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32203,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An alert flags a healthy device. If healthy becomes the positive class and predictions are relabeled consistently, which error replaces the original false alarm?",
+    "payload": {
+      "options": [
+        "True positive",
+        "False negative"
+      ]
+    },
+    "answer": "False negative",
+    "explanation": "The actual class becomes positive while the prediction becomes negative. The disagreement persists.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32204,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fixed score cutoff is lowered. Which count cannot increase when high scores predict positive?",
+    "payload": {
+      "options": [
+        "False positives",
+        "False negatives",
+        "True positives"
+      ]
+    },
+    "answer": "False negatives",
+    "explanation": "More records become positive and existing detections remain positive.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32205,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team raises its alert threshold. Which rate cannot increase on the same labeled cases?",
+    "payload": {
+      "options": [
+        "Precision",
+        "Specificity",
+        "Recall"
+      ]
+    },
+    "answer": "Recall",
+    "explanation": "The new positive set is a subset of the old one so the true-positive count cannot grow.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32206,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The threshold falls and precision rises. Is that possible?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "Yes",
+    "explanation": "The newly included cases may have a higher positive fraction than those already selected.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32207,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which error blocks a legitimate email when spam is positive?",
+    "payload": {
+      "options": [
+        "False negative",
+        "False positive"
+      ]
+    },
+    "answer": "False positive",
+    "explanation": "A legitimate message is actually negative and receives a positive spam label.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32208,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A missed defect costs ten times a false alarm. Which cost function fits in alarm units?",
+    "payload": {
+      "options": [
+        "FN + 10 FP",
+        "10 FN + FP",
+        "10 (FP + FN)"
+      ]
+    },
+    "answer": "10 FN + FP",
+    "explanation": "Multiply each error count by its individual loss.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32209,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team can review only a small queue. Which measurement indicates how many reviews find real faults per alert?",
+    "payload": {
+      "options": [
+        "Precision",
+        "Recall"
+      ]
+    },
+    "answer": "Precision",
+    "explanation": "The review budget is spent on predicted positives, so use them as the denominator.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32210,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "What denominator belongs in the false positive rate?",
+    "payload": {
+      "options": [
+        "All predicted negatives",
+        "All actual negatives",
+        "All predicted positives"
+      ]
+    },
+    "answer": "All actual negatives",
+    "explanation": "FPR asks how often a true negative-class case gets flagged.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32211,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A dashboard calls one minus precision the FPR. What does it actually measure?",
+    "payload": {
+      "options": [
+        "Missed share of actual positives",
+        "False share of alerts",
+        "True negative rate"
+      ]
+    },
+    "answer": "False share of alerts",
+    "explanation": "One minus precision divides false alerts by all predicted alerts.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32212,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A classifier has recall .8. Which missed fraction follows?",
+    "payload": {
+      "options": [
+        ".2 among actual negatives",
+        ".2 among actual positives",
+        ".8 among predicted negatives"
+      ]
+    },
+    "answer": ".2 among actual positives",
+    "explanation": "Detected and missed cases partition all actual positives.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32213,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team tunes a cutoff repeatedly on its final test data. What should change?",
+    "payload": {
+      "options": [
+        "Choose on validation data and evaluate independently",
+        "Report the best test cutoff as unbiased"
+      ]
+    },
+    "answer": "Choose on validation data and evaluate independently",
+    "explanation": "Repeated selection exploits noise in the evaluation set and can overstate performance.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32214,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "How can both error counts fall on a fixed evaluation sample?",
+    "payload": {
+      "options": [
+        "Improve separation with more informative features",
+        "Move only one threshold on unchanged scores"
+      ]
+    },
+    "answer": "Improve separation with more informative features",
+    "explanation": "Changing ranking can correct both kinds of error. A single monotone threshold move only expands or contracts the positive set.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32215,
+    "skill": "3.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A rare-class model uses training oversampling. Which evaluation set best estimates deployment precision?",
+    "payload": {
+      "options": [
+        "An equally oversampled test set",
+        "A fresh sample with the natural class mix"
+      ]
+    },
+    "answer": "A fresh sample with the natural class mix",
+    "explanation": "Precision depends on prevalence, so evaluation should preserve the target mix.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32216,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Positive means unsafe. Which are errors?",
+    "payload": {
+      "options": [
+        "Blocking an unsafe item",
+        "Releasing an unsafe item",
+        "Releasing a safe item",
+        "Blocking a safe item"
+      ]
+    },
+    "answer": [
+      "Blocking a safe item",
+      "Releasing an unsafe item"
+    ],
+    "explanation": "A false block is FP and an unsafe release is FN under this label convention.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32217,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Both actual and predicted binary labels are inverted. Which swaps occur?",
+    "payload": {
+      "options": [
+        "FP with FN",
+        "FP with TP",
+        "TP with TN",
+        "FP with TN"
+      ]
+    },
+    "answer": [
+      "TP with TN",
+      "FP with FN"
+    ],
+    "explanation": "Correctness remains fixed while positive and negative roles exchange.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32218,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A cutoff rises with scores held fixed. Which counts cannot increase?",
+    "payload": {
+      "options": [
+        "TN",
+        "TP",
+        "FN",
+        "FP"
+      ]
+    },
+    "answer": [
+      "TP",
+      "FP"
+    ],
+    "explanation": "Positive calls form a shrinking set, removing some hits or false alarms.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32219,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A lower cutoff adds only actual negatives. What follows if positives exist?",
+    "payload": {
+      "options": [
+        "Recall stays fixed",
+        "False alarms increase",
+        "Misses increase"
+      ]
+    },
+    "answer": [
+      "Recall stays fixed",
+      "False alarms increase"
+    ],
+    "explanation": "New false positives do not affect actual positive rows.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32220,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which information is relevant to choosing a fraud threshold by expected loss?",
+    "payload": {
+      "options": [
+        "Review cost per false alert",
+        "Chargeback cost per missed fraud",
+        "Only total number of errors matters"
+      ]
+    },
+    "answer": [
+      "Chargeback cost per missed fraud",
+      "Review cost per false alert"
+    ],
+    "explanation": "Different penalties require weighting the two error counts separately.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32221,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which consequences belong to false positives in an intrusion alert system?",
+    "payload": {
+      "options": [
+        "Unnecessary account locks for legitimate users",
+        "Undetected malicious access",
+        "Analyst time on benign traffic"
+      ]
+    },
+    "answer": [
+      "Analyst time on benign traffic",
+      "Unnecessary account locks for legitimate users"
+    ],
+    "explanation": "Benign cases marked threatening consume resources. Missed intrusions are false negatives.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32222,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which pairs sum to one with nonempty denominators?",
+    "payload": {
+      "options": [
+        "FPR and specificity",
+        "Precision and the false discovery proportion",
+        "FPR and FNR in every dataset",
+        "FNR and sensitivity"
+      ]
+    },
+    "answer": [
+      "FPR and specificity",
+      "FNR and sensitivity",
+      "Precision and the false discovery proportion"
+    ],
+    "explanation": "Complementary outcomes must use the same actual-class denominator.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32223,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which rates can change when only true negatives are added to an existing mixed sample with some false positives?",
+    "payload": {
+      "options": [
+        "Positive predictive value",
+        "Accuracy",
+        "False-negative rate",
+        "False-positive rate"
+      ]
+    },
+    "answer": [
+      "False-positive rate",
+      "Accuracy"
+    ],
+    "explanation": "The negative denominator and total grow. The actual positive group is unchanged.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32224,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What helps isolate the effect of changing an operating threshold?",
+    "payload": {
+      "options": [
+        "Retrain on each threshold’s test errors",
+        "Use fresh cases at each cutoff",
+        "Reuse the same labeled validation cases",
+        "Hold model scores fixed"
+      ]
+    },
+    "answer": [
+      "Reuse the same labeled validation cases",
+      "Hold model scores fixed"
+    ],
+    "explanation": "Keeping scores and cases fixed isolates the decision rule.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32225,
+    "skill": "3.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Deployment misses rise after a language rollout. Which checks are useful?",
+    "payload": {
+      "options": [
+        "Assume more alerts guarantee fewer misses across cohorts",
+        "Compare recall by language",
+        "Check ground-truth consistency"
+      ]
+    },
+    "answer": [
+      "Compare recall by language",
+      "Check ground-truth consistency"
+    ],
+    "explanation": "Population changes and labeling shifts can alter observed failures independently of alert volume.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32226,
+    "skill": "3.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Predicted labels.",
+    "payload": {
+      "options": [
+        "FN",
+        "FP",
+        "TP"
+      ],
+      "items": [
+        "Fraud caught",
+        "Legitimate transaction blocked",
+        "Fraud missed"
+      ]
+    },
+    "answer": [
+      "TP",
+      "FP",
+      "FN"
+    ],
+    "explanation": "Actual negatives marked positive are false alarms. Actual positives marked negative are misses.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32227,
+    "skill": "3.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Cutoff changes.",
+    "payload": {
+      "options": [
+        "Shrink positive set or leave it fixed",
+        "Same predicted labels",
+        "Expand positive set or leave it fixed"
+      ],
+      "items": [
+        "Lower threshold",
+        "Higher threshold",
+        "Fixed threshold and scores"
+      ]
+    },
+    "answer": [
+      "Expand positive set or leave it fixed",
+      "Shrink positive set or leave it fixed",
+      "Same predicted labels"
+    ],
+    "explanation": "An inclusive cutoff marks equality positive. Lowering it can only expand the set of positive calls at fixed scores.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32228,
+    "skill": "3.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Error burden.",
+    "payload": {
+      "options": [
+        "Total error cost",
+        "Miss burden",
+        "False-alarm burden"
+      ],
+      "items": [
+        "Reviewing a good item",
+        "Letting a bad item pass",
+        "Weighted sum of mistakes"
+      ]
+    },
+    "answer": [
+      "False-alarm burden",
+      "Miss burden",
+      "Total error cost"
+    ],
+    "explanation": "False alarm cost attaches to unnecessary action on good cases. Miss cost comes from harmful cases passing through.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32229,
+    "skill": "3.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Rate bases.",
+    "payload": {
+      "options": [
+        "Actual negatives",
+        "Actual positives",
+        "Predicted positives"
+      ],
+      "items": [
+        "FPR denominator",
+        "FNR denominator",
+        "False discovery share denominator"
+      ]
+    },
+    "answer": [
+      "Actual negatives",
+      "Actual positives",
+      "Predicted positives"
+    ],
+    "explanation": "FPR uses FP plus TN and FNR uses FN plus TP. Each denominator fixes actual class before evaluating predictions.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32230,
+    "skill": "3.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Model deployment.",
+    "payload": {
+      "options": [
+        "Fit model parameters",
+        "Tune decision cutoff",
+        "Estimate final performance"
+      ],
+      "items": [
+        "Train split",
+        "Validation split",
+        "Fresh test split"
+      ]
+    },
+    "answer": [
+      "Fit model parameters",
+      "Tune decision cutoff",
+      "Estimate final performance"
+    ],
+    "explanation": "Use validation data for threshold selection and fresh data for final reporting. On fixed scores a lower threshold only moves calls from negative to positive.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32231,
+    "skill": "3.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort cases with defective as positive.",
+    "payload": {
+      "options": [
+        "False negative",
+        "False positive"
+      ],
+      "items": [
+        "Good casing flagged",
+        "Cracked item cleared",
+        "Good screw rejected",
+        "Defective chip passed"
+      ]
+    },
+    "answer": [
+      "False positive",
+      "False negative",
+      "False positive",
+      "False negative"
+    ],
+    "explanation": "Actual negatives marked positive are false alarms. Actual positives marked negative are misses.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32232,
+    "skill": "3.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort scores at a cutoff of .6 using score ≥ cutoff.",
+    "payload": {
+      "options": [
+        "Predict negative",
+        "Predict positive"
+      ],
+      "items": [
+        ".1",
+        ".59",
+        ".95",
+        ".6"
+      ]
+    },
+    "answer": [
+      "Predict negative",
+      "Predict negative",
+      "Predict positive",
+      "Predict positive"
+    ],
+    "explanation": "An inclusive cutoff marks equality positive. Lowering it can only expand the set of positive calls at fixed scores.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32233,
+    "skill": "3.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort review scenarios by which mistake incurs the described loss.",
+    "payload": {
+      "options": [
+        "FP cost",
+        "FN cost"
+      ],
+      "items": [
+        "Undetected OCR corruption",
+        "Reviewing clean scans",
+        "Fraudulent charge approved",
+        "Blocking valid payments"
+      ]
+    },
+    "answer": [
+      "FN cost",
+      "FP cost",
+      "FN cost",
+      "FP cost"
+    ],
+    "explanation": "False alarm cost attaches to unnecessary action on good cases. Miss cost comes from harmful cases passing through.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32234,
+    "skill": "3.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort counts contributing to each denominator.",
+    "payload": {
+      "options": [
+        "Actual positive total",
+        "Actual negative total"
+      ],
+      "items": [
+        "TN",
+        "FN",
+        "TP",
+        "FP"
+      ]
+    },
+    "answer": [
+      "Actual negative total",
+      "Actual positive total",
+      "Actual positive total",
+      "Actual negative total"
+    ],
+    "explanation": "FPR uses FP plus TN and FNR uses FN plus TP. Each denominator fixes actual class before evaluating predictions.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32235,
+    "skill": "3.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes under a lower positive threshold on fixed scores.",
+    "payload": {
+      "options": [
+        "Cannot decrease",
+        "Cannot increase"
+      ],
+      "items": [
+        "True negative count",
+        "True positive count",
+        "False negative count",
+        "False positive count"
+      ]
+    },
+    "answer": [
+      "Cannot increase",
+      "Cannot decrease",
+      "Cannot increase",
+      "Cannot decrease"
+    ],
+    "explanation": "Use validation data for threshold selection and fresh data for final reporting. On fixed scores a lower threshold only moves calls from negative to positive.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32236,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A correct document is sent for repair. Name the error if damaged is positive and explain.",
+    "payload": {},
+    "answer": [
+      "The document is actually negative. A positive repair flag is therefore a false positive."
+    ],
+    "explanation": "The document is actually negative. A positive repair flag is therefore a false positive.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The document is actually negative",
+        "A positive repair flag is therefore a false positive"
+      ],
+      "concepts": [
+        "Positive class",
+        "A positive repair flag is therefore a false positive"
+      ],
+      "misconceptions": [
+        "Calling all unwanted outcomes false negatives"
+      ],
+      "example_feedback": "A complete response also explains why. A positive repair flag is therefore a false positive."
+    }
+  },
+  {
+    "id": 32237,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A spam filter lets a malicious message through. How does the error label depend on the chosen positive class?",
+    "payload": {},
+    "answer": [
+      "It is a miss when spam is positive. It is a false positive when legitimate is positive."
+    ],
+    "explanation": "It is a miss when spam is positive. It is a false positive when legitimate is positive.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It is a miss when spam is positive",
+        "It is a false positive when legitimate is positive"
+      ],
+      "concepts": [
+        "Positive class",
+        "It is a false positive when legitimate is positive"
+      ],
+      "misconceptions": [
+        "Assuming error names are label invariant"
+      ],
+      "example_feedback": "A complete response also explains why. It is a false positive when legitimate is positive."
+    }
+  },
+  {
+    "id": 32238,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A threshold falls from .8 to .6 for a system using score at least cutoff. Which cases switch?",
+    "payload": {},
+    "answer": [
+      "Scores from .6 inclusive to .8 exclusive switch to positive. Actual positives there become hits and actual negatives become false alarms."
+    ],
+    "explanation": "Scores from .6 inclusive to .8 exclusive switch to positive. Actual positives there become hits and actual negatives become false alarms.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Scores from .6 inclusive to .8 exclusive switch to positive",
+        "Actual positives there become hits and actual negatives become false alarms"
+      ],
+      "concepts": [
+        "Threshold movement",
+        "Actual positives there become hits and actual negatives become false alarms"
+      ],
+      "misconceptions": [
+        "Including scores already positive at .8"
+      ],
+      "example_feedback": "A complete response also explains why. Actual positives there become hits and actual negatives become false alarms."
+    }
+  },
+  {
+    "id": 32239,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Can a stricter threshold lower false positives while keeping recall unchanged?",
+    "payload": {},
+    "answer": [
+      "Yes if only negatives lie in the removed score band. The positive cases detected then remain unchanged."
+    ],
+    "explanation": "Yes if only negatives lie in the removed score band. The positive cases detected then remain unchanged.",
+    "concept": "Threshold movement",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Yes if only negatives lie in the removed score band",
+        "The positive cases detected then remain unchanged"
+      ],
+      "concepts": [
+        "Threshold movement",
+        "The positive cases detected then remain unchanged"
+      ],
+      "misconceptions": [
+        "Assuming every threshold move changes both rates"
+      ],
+      "example_feedback": "A complete response also explains why. The positive cases detected then remain unchanged."
+    }
+  },
+  {
+    "id": 32240,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A missed tumor costs far more than an unnecessary follow-up. What should guide threshold selection?",
+    "payload": {},
+    "answer": [
+      "Place greater weight on false negatives. Compare expected consequences across candidate thresholds on representative data."
+    ],
+    "explanation": "Place greater weight on false negatives. Compare expected consequences across candidate thresholds on representative data.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Place greater weight on false negatives",
+        "Compare expected consequences across candidate thresholds on representative data"
+      ],
+      "concepts": [
+        "Costs",
+        "Compare expected consequences across candidate thresholds on representative data"
+      ],
+      "misconceptions": [
+        "Maximizing accuracy by default"
+      ],
+      "example_feedback": "A complete response also explains why. Compare expected consequences across candidate thresholds on representative data."
+    }
+  },
+  {
+    "id": 32241,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might a spam system favor fewer false positives even at the expense of more spam in the inbox?",
+    "payload": {},
+    "answer": [
+      "False positives can hide important legitimate mail. The harm may outweigh manually deleting extra spam."
+    ],
+    "explanation": "False positives can hide important legitimate mail. The harm may outweigh manually deleting extra spam.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "False positives can hide important legitimate mail",
+        "The harm may outweigh manually deleting extra spam"
+      ],
+      "concepts": [
+        "Costs",
+        "The harm may outweigh manually deleting extra spam"
+      ],
+      "misconceptions": [
+        "Treating every error as equally costly"
+      ],
+      "example_feedback": "A complete response also explains why. The harm may outweigh manually deleting extra spam."
+    }
+  },
+  {
+    "id": 32242,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "False alarm counts doubled while negative traffic tripled. Interpret the false-positive rate change.",
+    "payload": {},
+    "answer": [
+      "The new rate is two thirds of the original. False alarms must be divided by all actual negatives."
+    ],
+    "explanation": "The new rate is two thirds of the original. False alarms must be divided by all actual negatives.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The new rate is two thirds of the original",
+        "False alarms must be divided by all actual negatives"
+      ],
+      "concepts": [
+        "Rate differences",
+        "False alarms must be divided by all actual negatives"
+      ],
+      "misconceptions": [
+        "Inferring a rate increase from counts"
+      ],
+      "example_feedback": "A complete response also explains why. False alarms must be divided by all actual negatives."
+    }
+  },
+  {
+    "id": 32243,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might two hospitals have identical miss rates but very different numbers of missed patients?",
+    "payload": {},
+    "answer": [
+      "The number of actual patients can differ. Miss count equals the miss rate times the actual positive count."
+    ],
+    "explanation": "The number of actual patients can differ. Miss count equals the miss rate times the actual positive count.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The number of actual patients can differ",
+        "Miss count equals the miss rate times the actual positive count"
+      ],
+      "concepts": [
+        "Rate differences",
+        "Miss count equals the miss rate times the actual positive count"
+      ],
+      "misconceptions": [
+        "Using all visits as the denominator"
+      ],
+      "example_feedback": "A complete response also explains why. Miss count equals the miss rate times the actual positive count."
+    }
+  },
+  {
+    "id": 32244,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How would you check whether a new threshold improved outcomes without tuning on the final test set?",
+    "payload": {},
+    "answer": [
+      "Select the threshold on validation data. Compare frozen rules on untouched labeled cases using prespecified costs."
+    ],
+    "explanation": "Select the threshold on validation data. Compare frozen rules on untouched labeled cases using prespecified costs.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Select the threshold on validation data",
+        "Compare frozen rules on untouched labeled cases using prespecified costs"
+      ],
+      "concepts": [
+        "Validation",
+        "Compare frozen rules on untouched labeled cases using prespecified costs"
+      ],
+      "misconceptions": [
+        "Optimizing on the reported test outcomes"
+      ],
+      "example_feedback": "A complete response also explains why. Compare frozen rules on untouched labeled cases using prespecified costs."
+    }
+  },
+  {
+    "id": 32245,
+    "skill": "3.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A review queue labels only flagged cases. Why is estimating misses difficult and what would help?",
+    "payload": {},
+    "answer": [
+      "False negatives occur among unflagged cases. Audit a representative sample of those cases and account for sampling shares."
+    ],
+    "explanation": "False negatives occur among unflagged cases. Audit a representative sample of those cases and account for sampling shares.",
+    "concept": "Validation",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "False negatives occur among unflagged cases",
+        "Audit a representative sample of those cases and account for sampling shares"
+      ],
+      "concepts": [
+        "Validation",
+        "Audit a representative sample of those cases and account for sampling shares"
+      ],
+      "misconceptions": [
+        "Assuming unseen cases are true negatives"
+      ],
+      "example_feedback": "A complete response also explains why. Audit a representative sample of those cases and account for sampling shares."
+    }
+  },
+  {
+    "id": 32246,
+    "skill": "3.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A model flags 100 items with 90 correct positive decisions. Enter the false positive count.",
+    "payload": {},
+    "answer": [
+      "10"
+    ],
+    "explanation": "Ten of the 100 predicted positives are incorrect.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32247,
+    "skill": "3.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "There are 150 actual positives and 90 detected. Enter the false negative count.",
+    "payload": {},
+    "answer": [
+      "60"
+    ],
+    "explanation": "Subtract the detected positives from all positives.",
+    "concept": "Positive class",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32248,
+    "skill": "3.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "At cost 10 per miss and 1 per false alert, enter total cost for 20 misses and 40 false alerts.",
+    "payload": {},
+    "answer": [
+      "240"
+    ],
+    "explanation": "Twenty misses contribute 200 and alerts contribute 40.",
+    "concept": "Costs",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32249,
+    "skill": "3.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "FP=12, TN=48. Enter FPR as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.2"
+    ],
+    "explanation": "Twelve false alarms among sixty actual negatives give one fifth.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 32250,
+    "skill": "3.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Which three-letter rate equals one minus recall?",
+    "payload": {},
+    "answer": [
+      "FNR",
+      "false negative rate",
+      "false-negative rate"
+    ],
+    "explanation": "The false negative rate counts missed cases among all actual positives.",
+    "concept": "Rate differences",
+    "reference": "learn/3.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

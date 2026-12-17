@@ -1,0 +1,1224 @@
+[
+  {
+    "id": 11101,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Of 80 scans, 20 are blurred and six of those fail. What is the observed failure rate given blur?",
+    "payload": {
+      "options": [
+        "30%",
+        "25%",
+        "7.5%",
+        "10%"
+      ]
+    },
+    "answer": "30%",
+    "explanation": "The six failures belong to the 20 blurred scans. Dividing by 80 gives the joint rate.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11102,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A support lead asks what fraction of escalations came from new accounts. Which total belongs below the line?",
+    "payload": {
+      "options": [
+        "All tickets",
+        "All escalations",
+        "All escalations from new accounts",
+        "All new accounts"
+      ]
+    },
+    "answer": "All escalations",
+    "explanation": "Escalation defines eligibility. Count new accounts within that group.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11103,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fair die shows more than three. What is the chance of an even face?",
+    "payload": {
+      "options": [
+        "2/3",
+        "3/4",
+        "1/2",
+        "1/3"
+      ]
+    },
+    "answer": "2/3",
+    "explanation": "The remaining faces are 4, 5 and 6. Two are even.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11104,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A detector catches 90% of fraud. Can a reviewer infer that 90% of alerts are fraud?",
+    "payload": {
+      "options": [
+        "The same percentage applies",
+        "Alert quality needs more data"
+      ]
+    },
+    "answer": "Alert quality needs more data",
+    "explanation": "Detection conditions on fraud. Alert quality needs the number of alerts including false alarms.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11105,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two events share a positive overlap. When are the two reverse conditionals equal?",
+    "payload": {
+      "options": [
+        "Whenever the events are independent",
+        "Equal marginal probabilities",
+        "Whenever the union is certain"
+      ]
+    },
+    "answer": "Equal marginal probabilities",
+    "explanation": "Both ratios have the same positive numerator, so equality requires equal denominators.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11106,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "60% of subscribers renew and 30% of everyone both subscribe and renew. What fraction subscribe?",
+    "payload": {
+      "options": [
+        "70%",
+        "50%",
+        "30%",
+        "18%"
+      ]
+    },
+    "answer": "50%",
+    "explanation": "Divide the joint fraction by the conditional renewal rate to recover the group share.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11107,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A box holds two red and three blue pens. A blue pen is removed. Chance the next random pen is red?",
+    "payload": {
+      "options": [
+        "2/5",
+        "3/5",
+        "1/4",
+        "1/2"
+      ]
+    },
+    "answer": "1/2",
+    "explanation": "Both red pens remain among four. The denominator falls by one.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11108,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A card is replaced and the deck reshuffled after drawing a king. Chance of another king?",
+    "payload": {
+      "options": [
+        "4/51",
+        "4/52",
+        "3/52",
+        "3/51"
+      ]
+    },
+    "answer": "4/52",
+    "explanation": "Replacement restores all ranks and the original denominator.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11109,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An audit filters to paid accounts and then to mobile users. Which group measures churn given both facts?",
+    "payload": {
+      "options": [
+        "Everyone paid or on mobile",
+        "All paid accounts",
+        "Paid mobile users"
+      ]
+    },
+    "answer": "Paid mobile users",
+    "explanation": "Both facts must hold for an account to enter the conditional sample.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11110,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "No sampled customer uses the new plan. What is the empirical cancellation rate on it?",
+    "payload": {
+      "options": [
+        "The observed rate across all plans",
+        "Undefined",
+        "0%"
+      ]
+    },
+    "answer": "Undefined",
+    "explanation": "The sample has no eligible customers. A zero numerator alone cannot resolve zero divided by zero.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11111,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Every rejected upload is logged. A rejection occurred. Chance of logging?",
+    "payload": {
+      "options": [
+        "1",
+        "The overall logging rate"
+      ]
+    },
+    "answer": "1",
+    "explanation": "The rejection set lies entirely inside the logged set.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11112,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A payment has one final state, settled or reversed. Given settlement, what is the chance of reversal in that same state?",
+    "payload": {
+      "options": [
+        "0",
+        "The historical reversal rate"
+      ]
+    },
+    "answer": "0",
+    "explanation": "The two states cannot overlap and settlement has occurred.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11113,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Failures rise from 3% overall to 9% on night runs. What can operations conclude?",
+    "payload": {
+      "options": [
+        "Night runs identify higher observed risk",
+        "Changing the clock will triple risk"
+      ]
+    },
+    "answer": "Night runs identify higher observed risk",
+    "explanation": "Different workloads may explain the association. A conditional comparison alone cannot isolate cause.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11114,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A table contains only failed jobs. Which quantity is directly estimable?",
+    "payload": {
+      "options": [
+        "Failure rate of GPU jobs",
+        "Fraction of failures on GPU",
+        "Share of GPU jobs among all jobs"
+      ]
+    },
+    "answer": "Fraction of failures on GPU",
+    "explanation": "The sample excludes successful jobs, so only a failure-conditioned rate is available.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11115,
+    "skill": "1.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A delivery is late with probability .2 given rain. What is the chance it is on time given rain, with two outcomes?",
+    "payload": {
+      "options": [
+        ".8",
+        "One minus the marginal delay rate"
+      ]
+    },
+    "answer": ".8",
+    "explanation": "Complements add to one within the same rainy-day population.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11116,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which records enter the denominator for P(refund given premium)?",
+    "payload": {
+      "options": [
+        "Refunded basic orders",
+        "Premium orders refunded",
+        "Premium renewals with no refund",
+        "Unrefunded basic orders"
+      ]
+    },
+    "answer": [
+      "Premium renewals with no refund",
+      "Premium orders refunded"
+    ],
+    "explanation": "Every premium order qualifies regardless of refund status.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11117,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A sample of 40 red tags contains 8 faulty tags. What can be inferred?",
+    "payload": {
+      "options": [
+        "The conditional fault rate is .2",
+        "Eight in forty of all faulty tags are red",
+        "32 red tags are sound",
+        "20% of faults have red tags"
+      ]
+    },
+    "answer": [
+      "The conditional fault rate is .2",
+      "32 red tags are sound"
+    ],
+    "explanation": "The data describe red tags alone. Reversing the condition needs the total fault count.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11118,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which quantities share a numerator when calculated as ratios of counts?",
+    "payload": {
+      "options": [
+        "P(delay given no rain)",
+        "P(rain given delay)",
+        "P(delay given rain)"
+      ]
+    },
+    "answer": [
+      "P(delay given rain)",
+      "P(rain given delay)"
+    ],
+    "explanation": "The first two divide the same rainy delays by different group totals.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11119,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "P(A given B)=.5 and P(B)=.6. What follows?",
+    "payload": {
+      "options": [
+        "P(A) is at least .3",
+        "Joint probability .3",
+        "P(B given A)=.5 necessarily",
+        "P(B without A)=.3"
+      ]
+    },
+    "answer": [
+      "Joint probability .3",
+      "P(A) is at least .3",
+      "P(B without A)=.3"
+    ],
+    "explanation": "The intersection has mass .3 and is contained in A. Its fraction of A is unknown.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11120,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which changes are required before the next draw in an ordinary raffle without replacement?",
+    "payload": {
+      "options": [
+        "Reduce the pool size by one",
+        "Remove all tickets of the same color",
+        "Exclude the winning ticket"
+      ]
+    },
+    "answer": [
+      "Exclude the winning ticket",
+      "Reduce the pool size by one"
+    ],
+    "explanation": "Only one individual ticket leaves the pool.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11121,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A red card is known to be a heart or diamond in a fair deck. Which are true given red?",
+    "payload": {
+      "options": [
+        "Two red aces remain possible",
+        "Four aces remain possible",
+        "Half the cards are hearts",
+        "The chance of a spade is one quarter"
+      ]
+    },
+    "answer": [
+      "Half the cards are hearts",
+      "Two red aces remain possible"
+    ],
+    "explanation": "The 26 eligible cards are all red, with 13 hearts and two aces.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11122,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When can P(A given B) equal one for positive B?",
+    "payload": {
+      "options": [
+        "A and B are identical",
+        "Every B outcome is in A",
+        "A and B are mutually exclusive"
+      ]
+    },
+    "answer": [
+      "A and B are identical",
+      "Every B outcome is in A"
+    ],
+    "explanation": "All mass of B must also belong to A.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11123,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A subgroup has zero observations. Which reporting choices are defensible?",
+    "payload": {
+      "options": [
+        "Request more observations",
+        "Report insufficient subgroup data",
+        "Report a measured zero risk",
+        "Substitute the overall risk and label it observed subgroup risk"
+      ]
+    },
+    "answer": [
+      "Report insufficient subgroup data",
+      "Request more observations"
+    ],
+    "explanation": "There are no observations to support an empirical within-group denominator.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11124,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A team filters to weekends before estimating delay. What belongs in the calculation?",
+    "payload": {
+      "options": [
+        "All delays as the denominator",
+        "All weekend requests in the denominator",
+        "Weekend delays in the numerator",
+        "Exclude weekday successes from the denominator"
+      ]
+    },
+    "answer": [
+      "Weekend delays in the numerator",
+      "All weekend requests in the denominator",
+      "Exclude weekday successes from the denominator"
+    ],
+    "explanation": "Both counts must honor the weekend filter.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11125,
+    "skill": "1.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A support risk is higher for one region. What should a responsible report include?",
+    "payload": {
+      "options": [
+        "A claim that location necessarily causes the risk",
+        "Within-region sample size",
+        "Potential differences in case mix"
+      ]
+    },
+    "answer": [
+      "Within-region sample size",
+      "Potential differences in case mix"
+    ],
+    "explanation": "Estimation precision and alternative explanations matter in observational comparisons.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11126,
+    "skill": "1.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Help-desk denominators.",
+    "payload": {
+      "options": [
+        "Escalated tickets",
+        "Entire queue",
+        "Urgent tickets"
+      ],
+      "items": [
+        "Escalated given urgent",
+        "Urgent given escalation",
+        "Both among all"
+      ]
+    },
+    "answer": [
+      "Urgent tickets",
+      "Escalated tickets",
+      "Entire queue"
+    ],
+    "explanation": "The condition defines the reference population. Include successes and failures from that group before calculating the error share.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11127,
+    "skill": "1.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Reversing filters.",
+    "payload": {
+      "options": [
+        "Assess a linked email",
+        "Profile known spam",
+        "Count joint exposure"
+      ],
+      "items": [
+        "P(spam given link)",
+        "P(link given spam)",
+        "P(link and spam)"
+      ]
+    },
+    "answer": [
+      "Assess a linked email",
+      "Profile known spam",
+      "Count joint exposure"
+    ],
+    "explanation": "Sensitivity conditions on actual positives whereas precision starts from predicted positives. Reversing the filter changes the denominator.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11128,
+    "skill": "1.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Successive draws.",
+    "payload": {
+      "options": [
+        "One fewer red available",
+        "Original bag restored",
+        "Same red count in a smaller bag"
+      ],
+      "items": [
+        "First red replaced",
+        "First red retained outside",
+        "First blue retained outside"
+      ]
+    },
+    "answer": [
+      "Original bag restored",
+      "One fewer red available",
+      "Same red count in a smaller bag"
+    ],
+    "explanation": "With replacement the original proportions return. Without it only the drawn item leaves the sample space.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11129,
+    "skill": "1.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Conditional boundaries.",
+    "payload": {
+      "options": [
+        "Conditional zero",
+        "Ratio undefined",
+        "Conditional one"
+      ],
+      "items": [
+        "Empty conditioning group",
+        "Disjoint with positive condition",
+        "Condition contained in target"
+      ]
+    },
+    "answer": [
+      "Ratio undefined",
+      "Conditional zero",
+      "Conditional one"
+    ],
+    "explanation": "Restrict to the known event first. Empty overlap gives zero, full coverage gives one and an empty denominator is undefined.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11130,
+    "skill": "1.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Payments table.",
+    "payload": {
+      "options": [
+        "Marginal success",
+        "Success given card",
+        "Card given success"
+      ],
+      "items": [
+        "All successful orders / all orders",
+        "Card successes / card orders",
+        "Card successes / successes"
+      ]
+    },
+    "answer": [
+      "Marginal success",
+      "Success given card",
+      "Card given success"
+    ],
+    "explanation": "Read the denominator as an eligibility rule. Every restriction must hold simultaneously for a record to count.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11131,
+    "skill": "1.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort records for estimating errors given mobile use.",
+    "payload": {
+      "options": [
+        "Exclude",
+        "Include"
+      ],
+      "items": [
+        "Desktop failure",
+        "Mobile failure",
+        "Mobile success",
+        "Desktop success"
+      ]
+    },
+    "answer": [
+      "Exclude",
+      "Include",
+      "Include",
+      "Exclude"
+    ],
+    "explanation": "The condition defines the reference population. Include successes and failures from that group before calculating the error share.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11132,
+    "skill": "1.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify the conditioning group.",
+    "payload": {
+      "options": [
+        "Positive alarm",
+        "Known defect"
+      ],
+      "items": [
+        "Miss rate among defects",
+        "Sensitivity",
+        "Precision",
+        "False share of alerts"
+      ]
+    },
+    "answer": [
+      "Known defect",
+      "Known defect",
+      "Positive alarm",
+      "Positive alarm"
+    ],
+    "explanation": "Sensitivity conditions on actual positives whereas precision starts from predicted positives. Reversing the filter changes the denominator.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11133,
+    "skill": "1.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort facts after drawing a heart from a full deck without replacement.",
+    "payload": {
+      "options": [
+        "Removed",
+        "Still available"
+      ],
+      "items": [
+        "Three other suits in full",
+        "The drawn card",
+        "Twelve hearts"
+      ]
+    },
+    "answer": [
+      "Still available",
+      "Removed",
+      "Still available"
+    ],
+    "explanation": "With replacement the original proportions return. Without it only the drawn item leaves the sample space.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11134,
+    "skill": "1.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify events given a fair die showed an even number.",
+    "payload": {
+      "options": [
+        "Impossible",
+        "Possible"
+      ],
+      "items": [
+        "An odd face",
+        "A two",
+        "A five",
+        "A multiple of three"
+      ]
+    },
+    "answer": [
+      "Impossible",
+      "Possible",
+      "Impossible",
+      "Possible"
+    ],
+    "explanation": "Restrict to the known event first. Empty overlap gives zero, full coverage gives one and an empty denominator is undefined.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11135,
+    "skill": "1.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort requests for a study restricted to night-time API calls.",
+    "payload": {
+      "options": [
+        "Eligible",
+        "Outside scope"
+      ],
+      "items": [
+        "API at 2 am",
+        "Web form at midnight",
+        "API at midnight",
+        "API at noon"
+      ]
+    },
+    "answer": [
+      "Eligible",
+      "Outside scope",
+      "Eligible",
+      "Outside scope"
+    ],
+    "explanation": "Read the denominator as an eligibility rule. Every restriction must hold simultaneously for a record to count.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11136,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A dashboard labels 12 night failures divided by 80 night scans as the share of failures occurring at night. How should the team correct the label or the calculation?",
+    "payload": {},
+    "answer": [
+      "The current ratio measures failure given night. For the share of failures occurring at night, divide the 12 night failures by all failures across shifts."
+    ],
+    "explanation": "The current ratio measures failure given night. For the share of failures occurring at night, divide the 12 night failures by all failures across shifts.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Identify the current ratio as the night-shift failure rate",
+        "Use the failure count across all shifts as the denominator for the requested share"
+      ],
+      "concepts": [
+        "Conditioning direction",
+        "Eligible population"
+      ],
+      "misconceptions": [
+        "Using all scans across shifts instead of all failures"
+      ],
+      "example_feedback": "You identified the night failure rate correctly. To fix the dashboard, specify that only failures across all shifts belong in the new denominator."
+    }
+  },
+  {
+    "id": 11137,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Which records would you query to estimate renewals among trial users who attended a demo?",
+    "payload": {},
+    "answer": [
+      "Filter to trial users attending the demo. Divide renewals there by that filtered count."
+    ],
+    "explanation": "Filter to trial users attending the demo. Divide renewals there by that filtered count.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Filter to trial users attending the demo",
+        "Divide renewals there by that filtered count"
+      ],
+      "concepts": [
+        "Restricted groups",
+        "Divide renewals there by that filtered count"
+      ],
+      "misconceptions": [
+        "Including all renewals in the numerator"
+      ],
+      "example_feedback": "A complete response also explains why. Divide renewals there by that filtered count."
+    }
+  },
+  {
+    "id": 11138,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Most blocked requests are bots. Does that establish strong bot detection?",
+    "payload": {},
+    "answer": [
+      "No, this describes bots among blocks. Detection needs blocks among all bots."
+    ],
+    "explanation": "No, this describes bots among blocks. Detection needs blocks among all bots.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, this describes bots among blocks",
+        "Detection needs blocks among all bots"
+      ],
+      "concepts": [
+        "Direction",
+        "Detection needs blocks among all bots"
+      ],
+      "misconceptions": [
+        "Reversing the condition"
+      ],
+      "example_feedback": "A complete response also explains why. Detection needs blocks among all bots."
+    }
+  },
+  {
+    "id": 11139,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain why all square tiles being rectangular need not make a random rectangle square.",
+    "payload": {},
+    "answer": [
+      "The square set lies inside rectangles. Nonsquare rectangles increase the reverse denominator."
+    ],
+    "explanation": "The square set lies inside rectangles. Nonsquare rectangles increase the reverse denominator.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The square set lies inside rectangles",
+        "Nonsquare rectangles increase the reverse denominator"
+      ],
+      "concepts": [
+        "Direction",
+        "Nonsquare rectangles increase the reverse denominator"
+      ],
+      "misconceptions": [
+        "Assuming symmetric probabilities"
+      ],
+      "example_feedback": "A complete response also explains why. Nonsquare rectangles increase the reverse denominator."
+    }
+  },
+  {
+    "id": 11140,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A red ball is returned before a second random draw. Why can the first result be ignored for the second if composition is known?",
+    "payload": {},
+    "answer": [
+      "The original mix is restored. Fresh randomization gives the same conditional chance."
+    ],
+    "explanation": "The original mix is restored. Fresh randomization gives the same conditional chance.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The original mix is restored",
+        "Fresh randomization gives the same conditional chance"
+      ],
+      "concepts": [
+        "Sequential evidence",
+        "Fresh randomization gives the same conditional chance"
+      ],
+      "misconceptions": [
+        "Treating replacement as depletion"
+      ],
+      "example_feedback": "A complete response also explains why. Fresh randomization gives the same conditional chance."
+    }
+  },
+  {
+    "id": 11141,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A login requires both password and OTP success. How should separate logs be combined if OTP is attempted only after password success?",
+    "payload": {},
+    "answer": [
+      "Start with the password pass fraction. Multiply by OTP success among password passes."
+    ],
+    "explanation": "Start with the password pass fraction. Multiply by OTP success among password passes.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Start with the password pass fraction",
+        "Multiply by OTP success among password passes"
+      ],
+      "concepts": [
+        "Sequential evidence",
+        "Multiply by OTP success among password passes"
+      ],
+      "misconceptions": [
+        "Multiplying two unconditioned rates"
+      ],
+      "example_feedback": "A complete response also explains why. Multiply by OTP success among password passes."
+    }
+  },
+  {
+    "id": 11142,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "No legacy browsers appeared in a survey. Interpret its legacy-user conversion rate.",
+    "payload": {},
+    "answer": [
+      "The empirical conditional rate is undefined. There are no eligible trials in its denominator."
+    ],
+    "explanation": "The empirical conditional rate is undefined. There are no eligible trials in its denominator.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The empirical conditional rate is undefined",
+        "There are no eligible trials in its denominator"
+      ],
+      "concepts": [
+        "Boundary cases",
+        "There are no eligible trials in its denominator"
+      ],
+      "misconceptions": [
+        "Reporting zero conversion"
+      ],
+      "example_feedback": "A complete response also explains why. There are no eligible trials in its denominator."
+    }
+  },
+  {
+    "id": 11143,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Every accepted submission passed lint. Explain the pass rate given acceptance if some were accepted.",
+    "payload": {},
+    "answer": [
+      "The conditional rate is one. The overlap is the entire accepted set."
+    ],
+    "explanation": "The conditional rate is one. The overlap is the entire accepted set.",
+    "concept": "Boundary cases",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The conditional rate is one",
+        "The overlap is the entire accepted set"
+      ],
+      "concepts": [
+        "Boundary cases",
+        "The overlap is the entire accepted set"
+      ],
+      "misconceptions": [
+        "Dividing by all lint passes"
+      ],
+      "example_feedback": "A complete response also explains why. The overlap is the entire accepted set."
+    }
+  },
+  {
+    "id": 11144,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A filtered OCR accuracy looks better after excluding blurry pages. What changed?",
+    "payload": {},
+    "answer": [
+      "The reported accuracy now conditions on retained pages. Excluded pages may have different error rates."
+    ],
+    "explanation": "The reported accuracy now conditions on retained pages. Excluded pages may have different error rates.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The reported accuracy now conditions on retained pages",
+        "Excluded pages may have different error rates"
+      ],
+      "concepts": [
+        "Using evidence",
+        "Excluded pages may have different error rates"
+      ],
+      "misconceptions": [
+        "Claiming the model improved"
+      ],
+      "example_feedback": "A complete response also explains why. Excluded pages may have different error rates."
+    }
+  },
+  {
+    "id": 11145,
+    "skill": "1.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "An offer is shown only to regular customers. Can their purchase rate establish the offer’s effect?",
+    "payload": {},
+    "answer": [
+      "It measures association in a selected group. A comparable untreated group is needed for an effect."
+    ],
+    "explanation": "It measures association in a selected group. A comparable untreated group is needed for an effect.",
+    "concept": "Using evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It measures association in a selected group",
+        "A comparable untreated group is needed for an effect"
+      ],
+      "concepts": [
+        "Using evidence",
+        "A comparable untreated group is needed for an effect"
+      ],
+      "misconceptions": [
+        "Reading conditioning as intervention"
+      ],
+      "example_feedback": "A complete response also explains why. A comparable untreated group is needed for an effect."
+    }
+  },
+  {
+    "id": 11146,
+    "skill": "1.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Of 50 failed uploads, 15 use Wi-Fi. How many observations form the denominator when estimating Wi-Fi use given failure?",
+    "payload": {},
+    "answer": [
+      "50"
+    ],
+    "explanation": "Failure is the condition. All 50 failed attempts qualify, including the 35 that did not use Wi-Fi.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11147,
+    "skill": "1.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Given a face card in a standard deck, how many cards form the restricted sample space?",
+    "payload": {},
+    "answer": [
+      "12"
+    ],
+    "explanation": "Three ranks across four suits give 12 eligible cards.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11148,
+    "skill": "1.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "The joint share is .12 and the conditioning share is .4. Enter the conditional probability as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.3"
+    ],
+    "explanation": "The ratio is .12 divided by .4.",
+    "concept": "Restricted groups",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11149,
+    "skill": "1.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A probability computed over all jobs without a filter is called a ___ probability (contrast with conditional).",
+    "payload": {},
+    "answer": [
+      "marginal"
+    ],
+    "explanation": "Marginalizing sums over every subgroup of the other variable.",
+    "concept": "Direction",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11150,
+    "skill": "1.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "After one of five green tokens is removed from eight tokens, how many green tokens remain eligible?",
+    "payload": {},
+    "answer": [
+      "4"
+    ],
+    "explanation": "One green is gone, leaving four green and three other tokens.",
+    "concept": "Sequential evidence",
+    "reference": "learn/1.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

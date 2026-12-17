@@ -11,5 +11,5 @@ if errorlevel 1 exit /b 1
 call npm run build
 if errorlevel 1 exit /b 1
 if not exist .env copy .env.example .env
-python -m backend.manage migrate
+python -m backend.bank --import
 exit /b %ERRORLEVEL%

@@ -1,0 +1,1291 @@
+[
+  {
+    "id": 31201,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model flags 40 invoices and 30 are truly fraudulent. Which metric is 75%?",
+    "payload": {
+      "options": [
+        "Recall",
+        "Specificity",
+        "Precision"
+      ]
+    },
+    "answer": "Precision",
+    "explanation": "The denominator contains predicted positives, so it measures alert quality.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31202,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Of 80 defective items, 60 are caught. What does the resulting .75 measure?",
+    "payload": {
+      "options": [
+        "Precision",
+        "Specificity",
+        "Recall"
+      ]
+    },
+    "answer": "Recall",
+    "explanation": "The denominator includes all actual positives, including missed items.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31203,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model correctly clears 95 of 100 legitimate payments. Which metric is .95 when fraud is positive?",
+    "payload": {
+      "options": [
+        "Specificity",
+        "Recall",
+        "Precision"
+      ]
+    },
+    "answer": "Specificity",
+    "explanation": "Correct negative decisions are divided by all actual negatives.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31204,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A classifier predicts legitimate for all 990 legitimate and ten spam messages. What exposes its failure?",
+    "payload": {
+      "options": [
+        "Zero spam recall",
+        "99% accuracy alone"
+      ]
+    },
+    "answer": "Zero spam recall",
+    "explanation": "The model detects none of the ten positives despite its high overall hit rate.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31205,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model makes no positive predictions on a dataset with positives. What is mathematically undefined?",
+    "payload": {
+      "options": [
+        "Recall",
+        "Precision"
+      ]
+    },
+    "answer": "Precision",
+    "explanation": "The predicted-positive denominator vanishes while actual positives still define recall.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31206,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A deployment has rarer positives with unchanged sensitivity and nonzero FPR. What tends to fall?",
+    "payload": {
+      "options": [
+        "Specificity",
+        "Precision"
+      ]
+    },
+    "answer": "Precision",
+    "explanation": "False alerts take a larger share of all alerts when true cases become rarer.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31207,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Precision is .9 and recall is .3. What is F1?",
+    "payload": {
+      "options": [
+        ".3",
+        ".6",
+        ".45",
+        ".27"
+      ]
+    },
+    "answer": ".45",
+    "explanation": "The harmonic mean is 2 × .9 × .3 divided by 1.2. The lower metric strongly affects the result.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31208,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Misses carry more weight than false alarms. Which F score emphasizes recall?",
+    "payload": {
+      "options": [
+        "F2",
+        "F0.5",
+        "F1"
+      ]
+    },
+    "answer": "F2",
+    "explanation": "A beta larger than one weights recall more heavily in the harmonic combination.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31209,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Precision and recall are both .7. What is their F1?",
+    "payload": {
+      "options": [
+        ".7",
+        ".49",
+        ".35"
+      ]
+    },
+    "answer": ".7",
+    "explanation": "The harmonic mean of equal positive values is the shared value.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31210,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fraud team varies the flagging cutoff. Which display is shown here?",
+    "payload": {
+      "options": [
+        "ROC",
+        "Precision–recall"
+      ],
+      "plot": {
+        "x": "False positive rate",
+        "y": "Recall",
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0.5
+              ],
+              [
+                0.2,
+                0.5
+              ],
+              [
+                0.2,
+                0.75
+              ],
+              [
+                0.6,
+                0.75
+              ],
+              [
+                0.6,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "kind": "line"
+          }
+        ]
+      }
+    },
+    "answer": "ROC",
+    "explanation": "Each threshold contributes a false-positive rate and a true-positive rate.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31211,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An AUC of .8 is reported for scores without ties. What does it estimate?",
+    "payload": {
+      "options": [
+        "Accuracy at threshold .8",
+        "Chance a random positive outranks a random negative",
+        "Sensitivity at specificity .8"
+      ]
+    },
+    "answer": "Chance a random positive outranks a random negative",
+    "explanation": "ROC area summarizes ordering over pairs across thresholds.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31212,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "At recall 0.8, what fraction of flagged records are genuinely positive on this curve?",
+    "payload": {
+      "options": [
+        "60%",
+        "80%",
+        "40%",
+        "20%"
+      ],
+      "plot": {
+        "x": "Recall",
+        "y": "Precision",
+        "series": [
+          {
+            "kind": "dots",
+            "points": [
+              [
+                0.2,
+                1
+              ],
+              [
+                0.4,
+                0.75
+              ],
+              [
+                0.6,
+                0.6666666666666666
+              ],
+              [
+                0.8,
+                0.6
+              ],
+              [
+                1,
+                0.5
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "answer": "60%",
+    "explanation": "At recall 0.8 the point has vertical coordinate 0.6. Precision conditions on flagged records. The 80% figure instead describes coverage of actual positives.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31213,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Three uneven classes should contribute equally to an overall recall summary. Which averaging method fits?",
+    "payload": {
+      "options": [
+        "Micro",
+        "Support-weighted",
+        "Macro"
+      ]
+    },
+    "answer": "Macro",
+    "explanation": "Macro averaging assigns each class the same weight regardless of count.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31214,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A metric pools true positives and false positives before forming the ratio. Which aggregation is this?",
+    "payload": {
+      "options": [
+        "Micro precision",
+        "Support-weighted mean of class ratios",
+        "Mean of per-class precisions"
+      ]
+    },
+    "answer": "Micro precision",
+    "explanation": "Micro aggregation combines counts before division.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31215,
+    "skill": "3.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why can average precision and trapezoidal PR area differ?",
+    "payload": {
+      "options": [
+        "One necessarily uses false-positive rate on the horizontal axis",
+        "They use different interpolation rules"
+      ]
+    },
+    "answer": "They use different interpolation rules",
+    "explanation": "The summaries may weight intervals differently on the same precision–recall points.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31216,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which counts enter positive predictive value?",
+    "payload": {
+      "options": [
+        "False positives",
+        "True positives",
+        "False negatives",
+        "True negatives"
+      ]
+    },
+    "answer": [
+      "True positives",
+      "False positives"
+    ],
+    "explanation": "Precision uses only positive calls, including false alarms.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31217,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A reviewer inspects only actual positives. Which rates can be recovered from their predictions?",
+    "payload": {
+      "options": [
+        "Specificity",
+        "False alarm rate",
+        "Recall",
+        "Miss rate"
+      ]
+    },
+    "answer": [
+      "Recall",
+      "Miss rate"
+    ],
+    "explanation": "Hits and misses partition actual positives. Specificity requires actual negatives.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31218,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A rare fraud detector flags nothing in a mixed sample. What happens?",
+    "payload": {
+      "options": [
+        "Accuracy equals the legitimate share",
+        "Recall is zero",
+        "Precision is one"
+      ]
+    },
+    "answer": [
+      "Recall is zero",
+      "Accuracy equals the legitimate share"
+    ],
+    "explanation": "There are no hits or positive predictions. Only legitimate cases are correct.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31219,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "At fixed sensitivity and specificity, both strictly between zero and one, fraud becomes rarer. What changes?",
+    "payload": {
+      "options": [
+        "Precision falls",
+        "False alarms form more of the alerts",
+        "Miss rate increases",
+        "Recall necessarily drops"
+      ]
+    },
+    "answer": [
+      "Precision falls",
+      "False alarms form more of the alerts"
+    ],
+    "explanation": "A smaller fraction of actual positives reduces their share among positive calls.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31220,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For positive precision and recall, what holds for F1?",
+    "payload": {
+      "options": [
+        "It lies between them",
+        "It equals their arithmetic mean whenever unequal",
+        "It equals both when they agree"
+      ]
+    },
+    "answer": [
+      "It lies between them",
+      "It equals both when they agree"
+    ],
+    "explanation": "The harmonic mean lies between its inputs and penalizes imbalance.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31221,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which changes leave ordinary positive-class F1 unchanged for a nonzero denominator?",
+    "payload": {
+      "options": [
+        "Adding true negatives",
+        "Swapping FP and FN counts",
+        "Doubling only TP always leaves it unchanged"
+      ]
+    },
+    "answer": [
+      "Adding true negatives",
+      "Swapping FP and FN counts"
+    ],
+    "explanation": "F1 uses 2TP divided by 2TP plus the sum of the two error counts.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31222,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which quantities can be read at a labeled ROC point?",
+    "payload": {
+      "options": [
+        "Precision for a new population",
+        "One minus specificity",
+        "Sensitivity",
+        "Positive predictive value without prevalence"
+      ]
+    },
+    "answer": [
+      "Sensitivity",
+      "One minus specificity"
+    ],
+    "explanation": "ROC axes condition on actual class. Precision also depends on class mix.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31223,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A strictly increasing transformation is applied to continuous scores. Which summaries remain unchanged on the same records?",
+    "payload": {
+      "options": [
+        "ROC AUC",
+        "Ranking of examples",
+        "Recall at a fixed numeric cutoff always"
+      ]
+    },
+    "answer": [
+      "ROC AUC",
+      "Ranking of examples"
+    ],
+    "explanation": "The transformation preserves order but may move values across a fixed threshold.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31224,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which summaries give each class equal weight irrespective of support?",
+    "payload": {
+      "options": [
+        "Macro precision",
+        "Support-weighted recall",
+        "Micro precision",
+        "Macro recall"
+      ]
+    },
+    "answer": [
+      "Macro precision",
+      "Macro recall"
+    ],
+    "explanation": "Macro averaging assigns equal class weights while weighted recall follows prevalence.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31225,
+    "skill": "3.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "In exhaustive single-label multiclass prediction, which micro averages equal accuracy?",
+    "payload": {
+      "options": [
+        "Macro F1 must also equal accuracy",
+        "Micro precision",
+        "Micro recall"
+      ]
+    },
+    "answer": [
+      "Micro precision",
+      "Micro recall"
+    ],
+    "explanation": "Each error contributes one pooled false positive and one pooled false negative. Macro scores use different weights.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31226,
+    "skill": "3.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Positive forecasts.",
+    "payload": {
+      "options": [
+        "Precision",
+        "Recall",
+        "Specificity"
+      ],
+      "items": [
+        "True positives over predicted positives",
+        "True positives over actual positives",
+        "True negatives over actual negatives"
+      ]
+    },
+    "answer": [
+      "Precision",
+      "Recall",
+      "Specificity"
+    ],
+    "explanation": "Among predicted positives actual positives are hits and actual negatives are false alarms. Recall instead starts from all actual positives.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31227,
+    "skill": "3.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Rare classes.",
+    "payload": {
+      "options": [
+        "Recall one",
+        "Positive prevalence in expectation",
+        "Zero recall"
+      ],
+      "items": [
+        "All-negative on mixed data",
+        "All-positive on mixed data",
+        "Random ranking baseline PR precision"
+      ]
+    },
+    "answer": [
+      "Zero recall",
+      "Recall one",
+      "Positive prevalence in expectation"
+    ],
+    "explanation": "A classifier issuing no alerts has no predicted-positive denominator. Mixed true labels still allow accuracy and recall.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31228,
+    "skill": "3.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Balancing errors.",
+    "payload": {
+      "options": [
+        "Greater recall emphasis",
+        "Equal precision and recall emphasis",
+        "Greater precision emphasis"
+      ],
+      "items": [
+        "F1",
+        "F2",
+        "F0.5"
+      ]
+    },
+    "answer": [
+      "Equal precision and recall emphasis",
+      "Greater recall emphasis",
+      "Greater precision emphasis"
+    ],
+    "explanation": "F1 equals twice the precision-recall product divided by their sum. The harmonic mean is sensitive to the smaller component.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31229,
+    "skill": "3.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Threshold displays.",
+    "payload": {
+      "options": [
+        "False positive rate",
+        "Recall",
+        "Precision"
+      ],
+      "items": [
+        "ROC horizontal",
+        "PR horizontal",
+        "PR vertical"
+      ]
+    },
+    "answer": [
+      "False positive rate",
+      "Recall",
+      "Precision"
+    ],
+    "explanation": "A chosen cutoff gives one confusion matrix. Varying it traces ranking curves summarized by area or average precision.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31230,
+    "skill": "3.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Across classes.",
+    "payload": {
+      "options": [
+        "Micro",
+        "Weighted average",
+        "Macro"
+      ],
+      "items": [
+        "Equal class weights",
+        "Weights by class support",
+        "Pool class counts"
+      ]
+    },
+    "answer": [
+      "Macro",
+      "Weighted average",
+      "Micro"
+    ],
+    "explanation": "Macro and weighted summaries start from class-level scores. Micro scores pool counts before division.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31231,
+    "skill": "3.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort positive predictions with spam as positive class.",
+    "payload": {
+      "options": [
+        "FP",
+        "TP"
+      ],
+      "items": [
+        "Legitimate mail flagged",
+        "Spam flagged by rule B",
+        "Spam flagged by rule A",
+        "Valid receipt blocked"
+      ]
+    },
+    "answer": [
+      "FP",
+      "TP",
+      "TP",
+      "FP"
+    ],
+    "explanation": "Among predicted positives actual positives are hits and actual negatives are false alarms. Recall instead starts from all actual positives.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31232,
+    "skill": "3.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort metrics when all predictions are negative and both classes exist.",
+    "payload": {
+      "options": [
+        "Zero denominator",
+        "Defined"
+      ],
+      "items": [
+        "Accuracy",
+        "Recall",
+        "Precision",
+        "False share of alerts"
+      ]
+    },
+    "answer": [
+      "Defined",
+      "Defined",
+      "Zero denominator",
+      "Zero denominator"
+    ],
+    "explanation": "A classifier issuing no alerts has no predicted-positive denominator. Mixed true labels still allow accuracy and recall.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31233,
+    "skill": "3.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort pairs by F1 relative to .6.",
+    "payload": {
+      "options": [
+        "Above .6",
+        "Below .6"
+      ],
+      "items": [
+        "P=.8 R=.8",
+        "P=.9 R=.2",
+        "P=.5 R=.5",
+        "P=1 R=.5"
+      ]
+    },
+    "answer": [
+      "Above .6",
+      "Below .6",
+      "Below .6",
+      "Above .6"
+    ],
+    "explanation": "F1 equals twice the precision-recall product divided by their sum. The harmonic mean is sensitive to the smaller component.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31234,
+    "skill": "3.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort summaries for a scored dataset.",
+    "payload": {
+      "options": [
+        "Depends on selected threshold",
+        "Summarizes ranking across thresholds"
+      ],
+      "items": [
+        "ROC-AUC",
+        "Average precision",
+        "Confusion matrix",
+        "Recall at deployment"
+      ]
+    },
+    "answer": [
+      "Summarizes ranking across thresholds",
+      "Summarizes ranking across thresholds",
+      "Depends on selected threshold",
+      "Depends on selected threshold"
+    ],
+    "explanation": "A chosen cutoff gives one confusion matrix. Varying it traces ranking curves summarized by area or average precision.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31235,
+    "skill": "3.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort operations in per-class versus pooled scoring.",
+    "payload": {
+      "options": [
+        "Per-class computation",
+        "Pooled computation"
+      ],
+      "items": [
+        "Average the three class recalls",
+        "Compute F1 for each label",
+        "Sum all TP before division",
+        "Form precision from aggregate counts"
+      ]
+    },
+    "answer": [
+      "Per-class computation",
+      "Per-class computation",
+      "Pooled computation",
+      "Pooled computation"
+    ],
+    "explanation": "Macro and weighted summaries start from class-level scores. Micro scores pool counts before division.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31236,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A content moderation team asks what fraction of removed posts were abusive. Which metric and why?",
+    "payload": {},
+    "answer": [
+      "Use precision with abusive as positive. Removed posts include true and false positive decisions."
+    ],
+    "explanation": "Use precision with abusive as positive. Removed posts include true and false positive decisions.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use precision with abusive as positive",
+        "Removed posts include true and false positive decisions"
+      ],
+      "concepts": [
+        "Denominators",
+        "Removed posts include true and false positive decisions"
+      ],
+      "misconceptions": [
+        "Using all abusive posts as denominator"
+      ],
+      "example_feedback": "A complete response also explains why. Removed posts include true and false positive decisions."
+    }
+  },
+  {
+    "id": 31237,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How would you measure the fraction of legitimate transfers allowed through a fraud filter?",
+    "payload": {},
+    "answer": [
+      "Use specificity with fraud positive. Divide true negatives by all legitimate transfers."
+    ],
+    "explanation": "Use specificity with fraud positive. Divide true negatives by all legitimate transfers.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use specificity with fraud positive",
+        "Divide true negatives by all legitimate transfers"
+      ],
+      "concepts": [
+        "Denominators",
+        "Divide true negatives by all legitimate transfers"
+      ],
+      "misconceptions": [
+        "Dividing by all transfers allowed"
+      ],
+      "example_feedback": "A complete response also explains why. Divide true negatives by all legitimate transfers."
+    }
+  },
+  {
+    "id": 31238,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A classifier reports 99% accuracy where only one in a hundred cases is positive. What baseline matters?",
+    "payload": {},
+    "answer": [
+      "Always predicting negative also gives 99%. Check positive recall and precision before trusting detection."
+    ],
+    "explanation": "Always predicting negative also gives 99%. Check positive recall and precision before trusting detection.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Always predicting negative also gives 99%",
+        "Check positive recall and precision before trusting detection"
+      ],
+      "concepts": [
+        "Class imbalance",
+        "Check positive recall and precision before trusting detection"
+      ],
+      "misconceptions": [
+        "Assuming near-perfect accuracy assures useful alerts"
+      ],
+      "example_feedback": "A complete response also explains why. Check positive recall and precision before trusting detection."
+    }
+  },
+  {
+    "id": 31239,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might a precision–recall chart reveal problems obscured by a small false-positive rate?",
+    "payload": {},
+    "answer": [
+      "A large negative population can produce many false alerts. Precision reflects their share among positive calls."
+    ],
+    "explanation": "A large negative population can produce many false alerts. Precision reflects their share among positive calls.",
+    "concept": "Class imbalance",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "A large negative population can produce many false alerts",
+        "Precision reflects their share among positive calls"
+      ],
+      "concepts": [
+        "Class imbalance",
+        "Precision reflects their share among positive calls"
+      ],
+      "misconceptions": [
+        "Treating FPR as false discovery share"
+      ],
+      "example_feedback": "A complete response also explains why. Precision reflects their share among positive calls."
+    }
+  },
+  {
+    "id": 31240,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A team wants one score rewarding both clean alerts and broad detection. Describe F1 and a limitation.",
+    "payload": {},
+    "answer": [
+      "It is the harmonic mean of precision and recall. It ignores true negatives and does not encode specific error costs."
+    ],
+    "explanation": "It is the harmonic mean of precision and recall. It ignores true negatives and does not encode specific error costs.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It is the harmonic mean of precision and recall",
+        "It ignores true negatives and does not encode specific error costs"
+      ],
+      "concepts": [
+        "Combining metrics",
+        "It ignores true negatives and does not encode specific error costs"
+      ],
+      "misconceptions": [
+        "Calling F1 a cost calculation"
+      ],
+      "example_feedback": "A complete response also explains why. It ignores true negatives and does not encode specific error costs."
+    }
+  },
+  {
+    "id": 31241,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two systems share F1 but serve different purposes. Explain how this can occur.",
+    "payload": {},
+    "answer": [
+      "Trading precision for recall can preserve the harmonic mean. A screening team may favor recall while a review team favors precision."
+    ],
+    "explanation": "Trading precision for recall can preserve the harmonic mean. A screening team may favor recall while a review team favors precision.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Trading precision for recall can preserve the harmonic mean",
+        "A screening team may favor recall while a review team favors precision"
+      ],
+      "concepts": [
+        "Combining metrics",
+        "A screening team may favor recall while a review team favors precision"
+      ],
+      "misconceptions": [
+        "Assuming equal F1 means identical behavior"
+      ],
+      "example_feedback": "A complete response also explains why. A screening team may favor recall while a review team favors precision."
+    }
+  },
+  {
+    "id": 31242,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A ranking model has strong ROC AUC. What still needs deciding before issuing alerts?",
+    "payload": {},
+    "answer": [
+      "Choose an operating threshold. Use cost or capacity constraints since AUC summarizes many thresholds."
+    ],
+    "explanation": "Choose an operating threshold. Use cost or capacity constraints since AUC summarizes many thresholds.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Choose an operating threshold",
+        "Use cost or capacity constraints since AUC summarizes many thresholds"
+      ],
+      "concepts": [
+        "Ranking curves",
+        "Use cost or capacity constraints since AUC summarizes many thresholds"
+      ],
+      "misconceptions": [
+        "Treating AUC as a cutoff"
+      ],
+      "example_feedback": "A complete response also explains why. Use cost or capacity constraints since AUC summarizes many thresholds."
+    }
+  },
+  {
+    "id": 31243,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Interpret a precision–recall point with recall .9 and precision .3 for a screening tool.",
+    "payload": {},
+    "answer": [
+      "It finds nine tenths of actual cases. Only three tenths of flagged cases are true positives."
+    ],
+    "explanation": "It finds nine tenths of actual cases. Only three tenths of flagged cases are true positives.",
+    "concept": "Ranking curves",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It finds nine tenths of actual cases",
+        "Only three tenths of flagged cases are true positives"
+      ],
+      "concepts": [
+        "Ranking curves",
+        "Only three tenths of flagged cases are true positives"
+      ],
+      "misconceptions": [
+        "Reading precision as specificity"
+      ],
+      "example_feedback": "A complete response also explains why. Only three tenths of flagged cases are true positives."
+    }
+  },
+  {
+    "id": 31244,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A multilingual classifier works poorly on rare labels. Which average could reveal this and why?",
+    "payload": {},
+    "answer": [
+      "Use macro-averaged per-label metrics. Rare labels receive equal weight with common labels."
+    ],
+    "explanation": "Use macro-averaged per-label metrics. Rare labels receive equal weight with common labels.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use macro-averaged per-label metrics",
+        "Rare labels receive equal weight with common labels"
+      ],
+      "concepts": [
+        "Aggregation",
+        "Rare labels receive equal weight with common labels"
+      ],
+      "misconceptions": [
+        "Expecting a support-weighted mean to highlight small groups"
+      ],
+      "example_feedback": "A complete response also explains why. Rare labels receive equal weight with common labels."
+    }
+  },
+  {
+    "id": 31245,
+    "skill": "3.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain how to compute micro precision from separate per-label confusion counts.",
+    "payload": {},
+    "answer": [
+      "Sum true positives across labels. Divide by all pooled predicted positives rather than averaging ratios."
+    ],
+    "explanation": "Sum true positives across labels. Divide by all pooled predicted positives rather than averaging ratios.",
+    "concept": "Aggregation",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Sum true positives across labels",
+        "Divide by all pooled predicted positives rather than averaging ratios"
+      ],
+      "concepts": [
+        "Aggregation",
+        "Divide by all pooled predicted positives rather than averaging ratios"
+      ],
+      "misconceptions": [
+        "Averaging class precision without weights"
+      ],
+      "example_feedback": "A complete response also explains why. Divide by all pooled predicted positives rather than averaging ratios."
+    }
+  },
+  {
+    "id": 31246,
+    "skill": "3.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "TP=16, TN=76, FP=4 and FN=4. Enter accuracy in percent.",
+    "payload": {},
+    "answer": [
+      "92",
+      "92%",
+      "92 %"
+    ],
+    "explanation": "The 92 correct classifications are out of 100.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31247,
+    "skill": "3.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "With TP=30 and FP=10, enter precision as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.75"
+    ],
+    "explanation": "Divide 30 by the 40 positive predictions.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31248,
+    "skill": "3.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "With TP=30 and FN=20, enter recall as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.6"
+    ],
+    "explanation": "Fifty actual positives contain thirty detections.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31249,
+    "skill": "3.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "At specificity .92, enter FPR as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.08"
+    ],
+    "explanation": "False positives and true negatives partition actual negatives.",
+    "concept": "Denominators",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 31250,
+    "skill": "3.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "At precision .5 and recall .5, enter F1.",
+    "payload": {},
+    "answer": [
+      "0.5"
+    ],
+    "explanation": "Equal metrics have the same harmonic mean.",
+    "concept": "Combining metrics",
+    "reference": "learn/3.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

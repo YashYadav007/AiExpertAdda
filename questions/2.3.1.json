@@ -1,0 +1,1216 @@
+[
+  {
+    "id": 23101,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A release could either improve or worsen average latency. Which alternative detects any change from 100?",
+    "payload": {
+      "options": [
+        "μ ≠ 100",
+        "μ < 100",
+        "μ = 100"
+      ]
+    },
+    "answer": "μ ≠ 100",
+    "explanation": "Both larger and smaller departures matter for an any-change question.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23102,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team claims a new parser lowers average latency. Which alternative fits?",
+    "payload": {
+      "options": [
+        "μ < baseline",
+        "μ > baseline"
+      ]
+    },
+    "answer": "μ < baseline",
+    "explanation": "A reduction lies on the left of the baseline.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23103,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A researcher chooses the more favorable tail after seeing results. Why is the reported significance suspect?",
+    "payload": {
+      "options": [
+        "One-sided tests always have two rejection regions",
+        "Direction was selected from the data"
+      ]
+    },
+    "answer": "Direction was selected from the data",
+    "explanation": "Choosing the direction after observing a shift changes the false-alarm behavior.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23104,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A new OCR method is tested for an increase in accuracy beyond .9. What is the composite null?",
+    "payload": {
+      "options": [
+        "p = 0",
+        "p ≤ .9",
+        "p ≥ .9"
+      ]
+    },
+    "answer": "p ≤ .9",
+    "explanation": "The null includes the boundary and all values lacking an increase.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23105,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which value usually calibrates a one-sided test of H₀ μ≥100 against lower means?",
+    "payload": {
+      "options": [
+        "The observed sample mean",
+        "100"
+      ]
+    },
+    "answer": "100",
+    "explanation": "The boundary determines the reference distribution at the edge of the null.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23106,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team tests any difference in two response means. Which baseline expresses equality?",
+    "payload": {
+      "options": [
+        "Each mean individually zero",
+        "Mean difference zero"
+      ]
+    },
+    "answer": "Mean difference zero",
+    "explanation": "Equal means can share any common value. Their difference is zero.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23107,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which region contributes to a right-sided p-value for a statistic of 2?",
+    "payload": {
+      "options": [
+        "Null values at least 2",
+        "Both tails beyond absolute Z of 2",
+        "Null values between 0 and 2"
+      ]
+    },
+    "answer": "Null values at least 2",
+    "explanation": "A p-value counts outcomes as extreme or more extreme in the specified direction.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23108,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A report states p=.03. Does this assign 3% probability to the null hypothesis?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "The probability is calculated conditional on the null and assumptions rather than over hypotheses.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23109,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A symmetric Z test gives a left-tail probability .02 for a negative statistic. What is the two-sided p-value?",
+    "payload": {
+      "options": [
+        ".01",
+        ".98",
+        ".04"
+      ]
+    },
+    "answer": ".04",
+    "explanation": "Symmetry gives an equally extreme right tail of the same size.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23110,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "At α=.05 a test returns p=.08. What is the verdict?",
+    "payload": {
+      "options": [
+        "Establish equality",
+        "Fail to reject"
+      ]
+    },
+    "answer": "Fail to reject",
+    "explanation": "The evidence misses the cutoff. Limited power could hide a real effect.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23111,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A prespecified rule rejects at p≤α. What happens if both are .01?",
+    "payload": {
+      "options": [
+        "Reject",
+        "Fail to reject"
+      ]
+    },
+    "answer": "Reject",
+    "explanation": "The decision rule explicitly includes equality at the cutoff.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23112,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The same p=.03 is compared to .05 and .01. Which gives rejection?",
+    "payload": {
+      "options": [
+        "Only .01",
+        "Only .05",
+        "Neither cutoff"
+      ]
+    },
+    "answer": "Only .05",
+    "explanation": "The observed probability is below .05 and above .01.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23113,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A large study rejects zero difference for a tiny cost change. What else matters?",
+    "payload": {
+      "options": [
+        "Size of the change",
+        "Whether the p-value is below one"
+      ]
+    },
+    "answer": "Size of the change",
+    "explanation": "A statistically detectable difference can have little operational value.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23114,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A right-sided test observes a large negative Z. What happens to its p-value?",
+    "payload": {
+      "options": [
+        "It is close to zero",
+        "It is close to one",
+        "It approaches one half"
+      ]
+    },
+    "answer": "It is close to one",
+    "explanation": "Almost the full null distribution lies to the right of a large negative observation.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23115,
+    "skill": "2.3.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An analyst fails to reject after a noisy pilot. Which explanation remains possible?",
+    "payload": {
+      "options": [
+        "The pilot lacked power",
+        "The effect must be exactly zero"
+      ]
+    },
+    "answer": "The pilot lacked power",
+    "explanation": "High variability can hide a nonzero effect and yield weak evidence.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23116,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A latency target is below 40 ms. Which specifications form a coherent lower-tail test?",
+    "payload": {
+      "options": [
+        "H₀ μ<40",
+        "H₀ μ≥40",
+        "H₁ μ<40"
+      ]
+    },
+    "answer": [
+      "H₁ μ<40",
+      "H₀ μ≥40"
+    ],
+    "explanation": "The claimed improvement is the alternative and the boundary belongs to the null.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23117,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which research plans call for two-sided tests?",
+    "payload": {
+      "options": [
+        "Detect any change in mean cost",
+        "Detect either faster or slower processing",
+        "Look only for a prespecified increase",
+        "Test exclusively for a loss in yield"
+      ]
+    },
+    "answer": [
+      "Detect any change in mean cost",
+      "Detect either faster or slower processing"
+    ],
+    "explanation": "A two-sided test treats departures in either direction as evidence.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23118,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What belongs in a baseline claim of equal treatment means?",
+    "payload": {
+      "options": [
+        "The difference equals zero",
+        "The two means may both be 50",
+        "Each group must have zero variance"
+      ]
+    },
+    "answer": [
+      "The difference equals zero",
+      "The two means may both be 50"
+    ],
+    "explanation": "Equality constrains locations while populations may still vary.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23119,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which choices should precede looking at the outcome?",
+    "payload": {
+      "options": [
+        "Observed p-value",
+        "Direction of the alternative",
+        "Significance cutoff"
+      ]
+    },
+    "answer": [
+      "Significance cutoff",
+      "Direction of the alternative"
+    ],
+    "explanation": "Fixing the decision rule in advance preserves its intended calibration.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23120,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A valid right-sided test returns p=.01. What does this support?",
+    "payload": {
+      "options": [
+        "A large effect measured in original units",
+        "A 99% posterior probability of H₁",
+        "Rejection at a prespecified .05 level",
+        "The observed statistic is unusual under H₀"
+      ]
+    },
+    "answer": [
+      "The observed statistic is unusual under H₀",
+      "Rejection at a prespecified .05 level"
+    ],
+    "explanation": "The probability is a tail calculation under H₀. It supports rejection without assigning posterior odds.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23121,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "With an observed Z=−2, which p-values are below .05?",
+    "payload": {
+      "options": [
+        "Right-sided",
+        "Two-sided",
+        "Left-sided"
+      ]
+    },
+    "answer": [
+      "Left-sided",
+      "Two-sided"
+    ],
+    "explanation": "The left tail is about .023 and the two-sided probability about .046. The right tail is large.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23122,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which p-values lead to rejection at α=.025 with a ≤ rule?",
+    "payload": {
+      "options": [
+        ".03",
+        ".025",
+        ".02",
+        ".25"
+      ]
+    },
+    "answer": [
+      ".02",
+      ".025"
+    ],
+    "explanation": "The rule includes all p-values up to the cutoff.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23123,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What might explain a failure to reject a false null?",
+    "payload": {
+      "options": [
+        "Small sample",
+        "High measurement noise",
+        "Guaranteed perfect detection"
+      ]
+    },
+    "answer": [
+      "Small sample",
+      "High measurement noise"
+    ],
+    "explanation": "A noisy estimate can obscure the signal, especially with little data.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23124,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A tiny improvement has p=.001. What remains to assess?",
+    "payload": {
+      "options": [
+        "Practical size of the benefit",
+        "Whether p is the size of the improvement",
+        "Implementation cost"
+      ]
+    },
+    "answer": [
+      "Implementation cost",
+      "Practical size of the benefit"
+    ],
+    "explanation": "The test measures incompatibility with the null while magnitude and costs determine impact.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23125,
+    "skill": "2.3.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which claims overstate a nonsignificant result?",
+    "payload": {
+      "options": [
+        "Evidence was insufficient at the chosen cutoff",
+        "The alternative has been disproven",
+        "The groups are proven identical",
+        "The null now has probability one"
+      ]
+    },
+    "answer": [
+      "The groups are proven identical",
+      "The null now has probability one",
+      "The alternative has been disproven"
+    ],
+    "explanation": "Failure to reject leaves uncertainty about both the null and plausible alternatives.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23126,
+    "skill": "2.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Directional claims.",
+    "payload": {
+      "options": [
+        "Lower-tail latency test",
+        "Upper-tail latency test",
+        "Two-sided latency test"
+      ],
+      "items": [
+        "Detect faster processing",
+        "Detect slower processing",
+        "Detect either change"
+      ]
+    },
+    "answer": [
+      "Lower-tail latency test",
+      "Upper-tail latency test",
+      "Two-sided latency test"
+    ],
+    "explanation": "The stated alternative determines the tail. A strict increase places equality and smaller values in the null.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23127,
+    "skill": "2.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Equality claims.",
+    "payload": {
+      "options": [
+        "Coefficient zero",
+        "Difference zero",
+        "Boundary at target"
+      ],
+      "items": [
+        "Equal group means",
+        "Accuracy reaches a reference",
+        "No linear slope"
+      ]
+    },
+    "answer": [
+      "Difference zero",
+      "Boundary at target",
+      "Coefficient zero"
+    ],
+    "explanation": "The null includes its boundary under these directional claims. The alternative takes values on the excluded side.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23128,
+    "skill": "2.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Null probabilities.",
+    "payload": {
+      "options": [
+        "Alpha",
+        "Test statistic",
+        "p-value"
+      ],
+      "items": [
+        "Prechosen false-alarm limit",
+        "Observed extremeness under null",
+        "Standardized discrepancy"
+      ]
+    },
+    "answer": [
+      "Alpha",
+      "p-value",
+      "Test statistic"
+    ],
+    "explanation": "A p-value measures extremeness under a specified null model. The level is chosen before the test and neither quantity measures effect size.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23129,
+    "skill": "2.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Cutoff rules.",
+    "payload": {
+      "options": [
+        "Reject at both .01 and .05",
+        "Reject at neither cutoff",
+        "Reject only at .05"
+      ],
+      "items": [
+        "p=.001",
+        "p=.03",
+        "p=.2"
+      ]
+    },
+    "answer": [
+      "Reject at both .01 and .05",
+      "Reject only at .05",
+      "Reject at neither cutoff"
+    ],
+    "explanation": "Compare the observed p-value with the chosen level. Under the stated inclusive convention equality triggers rejection.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23130,
+    "skill": "2.3.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Decision limits.",
+    "payload": {
+      "options": [
+        "Evidence against null under assumptions",
+        "Size and direction of change",
+        "Insufficient evidence at chosen level"
+      ],
+      "items": [
+        "Very small p",
+        "No rejection",
+        "Effect estimate"
+      ]
+    },
+    "answer": [
+      "Evidence against null under assumptions",
+      "Insufficient evidence at chosen level",
+      "Size and direction of change"
+    ],
+    "explanation": "An upper-tail test rejects only above its positive critical value, about 1.645 at five percent. Non-rejection leaves uncertainty.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23131,
+    "skill": "2.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort claims for a prespecified increase over 80.",
+    "payload": {
+      "options": [
+        "Null values",
+        "Alternative values"
+      ],
+      "items": [
+        "μ=75",
+        "μ=100",
+        "μ=82",
+        "μ=80"
+      ]
+    },
+    "answer": [
+      "Null values",
+      "Alternative values",
+      "Alternative values",
+      "Null values"
+    ],
+    "explanation": "The stated alternative determines the tail. A strict increase places equality and smaller values in the null.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23132,
+    "skill": "2.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "For H₀ μ≥25 sort proposed means.",
+    "payload": {
+      "options": [
+        "Inside H₁",
+        "Inside H₀"
+      ],
+      "items": [
+        "25",
+        "24",
+        "40",
+        "10"
+      ]
+    },
+    "answer": [
+      "Inside H₀",
+      "Inside H₁",
+      "Inside H₀",
+      "Inside H₁"
+    ],
+    "explanation": "The null includes its boundary under these directional claims. The alternative takes values on the excluded side.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23133,
+    "skill": "2.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort claims about a p-value.",
+    "payload": {
+      "options": [
+        "Separate quantity",
+        "Part of its definition"
+      ],
+      "items": [
+        "Probability null is true",
+        "Assume null and test conditions",
+        "Include more extreme results",
+        "Magnitude of practical gain"
+      ]
+    },
+    "answer": [
+      "Separate quantity",
+      "Part of its definition",
+      "Part of its definition",
+      "Separate quantity"
+    ],
+    "explanation": "A p-value measures extremeness under a specified null model. The level is chosen before the test and neither quantity measures effect size.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23134,
+    "skill": "2.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "At α=.05 use rejection for p≤α.",
+    "payload": {
+      "options": [
+        "Fail to reject",
+        "Reject"
+      ],
+      "items": [
+        "p=.5",
+        "p=.049",
+        "p=.051",
+        "p=.05"
+      ]
+    },
+    "answer": [
+      "Fail to reject",
+      "Reject",
+      "Fail to reject",
+      "Reject"
+    ],
+    "explanation": "Compare the observed p-value with the chosen level. Under the stated inclusive convention equality triggers rejection.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23135,
+    "skill": "2.3.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort evidence for a prespecified right-sided Z test at 5%.",
+    "payload": {
+      "options": [
+        "Fail to reject",
+        "Reject"
+      ],
+      "items": [
+        "Z=3.1",
+        "Z=−3",
+        "Z=2.0",
+        "Z=1"
+      ]
+    },
+    "answer": [
+      "Reject",
+      "Fail to reject",
+      "Reject",
+      "Fail to reject"
+    ],
+    "explanation": "An upper-tail test rejects only above its positive critical value, about 1.645 at five percent. Non-rejection leaves uncertainty.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23136,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A release could increase or decrease latency and both matter. Choose the alternative before collecting data.",
+    "payload": {},
+    "answer": [
+      "Use a two-sided difference from baseline. Either direction would change the decision."
+    ],
+    "explanation": "Use a two-sided difference from baseline. Either direction would change the decision.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use a two-sided difference from baseline",
+        "Either direction would change the decision"
+      ],
+      "concepts": [
+        "Test direction",
+        "Either direction would change the decision"
+      ],
+      "misconceptions": [
+        "Picking the observed direction afterward"
+      ],
+      "example_feedback": "A complete response also explains why. Either direction would change the decision."
+    }
+  },
+  {
+    "id": 23137,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A team only seeks evidence that throughput exceeds a target. State the hypotheses.",
+    "payload": {},
+    "answer": [
+      "The null covers throughput at or below the target. The alternative is strictly greater than the target."
+    ],
+    "explanation": "The null covers throughput at or below the target. The alternative is strictly greater than the target.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The null covers throughput at or below the target",
+        "The alternative is strictly greater than the target"
+      ],
+      "concepts": [
+        "Test direction",
+        "The alternative is strictly greater than the target"
+      ],
+      "misconceptions": [
+        "Including equality in the improvement claim"
+      ],
+      "example_feedback": "A complete response also explains why. The alternative is strictly greater than the target."
+    }
+  },
+  {
+    "id": 23138,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why formulate a hypothesis about the population mean instead of the observed average?",
+    "payload": {},
+    "answer": [
+      "The population quantity is unknown. The sample average is evidence already observed."
+    ],
+    "explanation": "The population quantity is unknown. The sample average is evidence already observed.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The population quantity is unknown",
+        "The sample average is evidence already observed"
+      ],
+      "concepts": [
+        "Null claims",
+        "The sample average is evidence already observed"
+      ],
+      "misconceptions": [
+        "Testing whether a number equals itself"
+      ],
+      "example_feedback": "A complete response also explains why. The sample average is evidence already observed."
+    }
+  },
+  {
+    "id": 23139,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Frame a null hypothesis for testing whether error category depends on browser type.",
+    "payload": {},
+    "answer": [
+      "Category and browser are independent in the population. Category proportions are the same across browser groups."
+    ],
+    "explanation": "Category and browser are independent in the population. Category proportions are the same across browser groups.",
+    "concept": "Null claims",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Category and browser are independent in the population",
+        "Category proportions are the same across browser groups"
+      ],
+      "concepts": [
+        "Null claims",
+        "Category proportions are the same across browser groups"
+      ],
+      "misconceptions": [
+        "Requiring equal counts across unequal browser totals"
+      ],
+      "example_feedback": "A complete response also explains why. Category proportions are the same across browser groups."
+    }
+  },
+  {
+    "id": 23140,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A teammate says p=.03 means a 3% chance of no effect. Correct the statement.",
+    "payload": {},
+    "answer": [
+      "Assume the null and test model. The probability of a statistic at least as extreme in the tested direction or directions is .03."
+    ],
+    "explanation": "Assume the null and test model. The probability of a statistic at least as extreme in the tested direction or directions is .03.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Assume the null and test model",
+        "The probability of a statistic at least as extreme in the tested direction or directions is .03"
+      ],
+      "concepts": [
+        "P-values",
+        "The probability of a statistic at least as extreme in the tested direction or directions is .03"
+      ],
+      "misconceptions": [
+        "Reversing conditional probability"
+      ],
+      "example_feedback": "A complete response also explains why. The probability of a statistic at least as extreme in the tested direction or directions is .03."
+    }
+  },
+  {
+    "id": 23141,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why can experiments with the same observed difference produce different p-values?",
+    "payload": {},
+    "answer": [
+      "Sample sizes or variability may differ. The difference is assessed relative to its uncertainty."
+    ],
+    "explanation": "Sample sizes or variability may differ. The difference is assessed relative to its uncertainty.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Sample sizes or variability may differ",
+        "The difference is assessed relative to its uncertainty"
+      ],
+      "concepts": [
+        "P-values",
+        "The difference is assessed relative to its uncertainty"
+      ],
+      "misconceptions": [
+        "Using raw effect alone"
+      ],
+      "example_feedback": "A complete response also explains why. The difference is assessed relative to its uncertainty."
+    }
+  },
+  {
+    "id": 23142,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two teams prespecified alpha .01 and .05. Explain their decisions for p=.02.",
+    "payload": {},
+    "answer": [
+      "The stricter team fails to reject. The other rejects because .02 is below .05."
+    ],
+    "explanation": "The stricter team fails to reject. The other rejects because .02 is below .05.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The stricter team fails to reject",
+        "The other rejects because .02 is below .05"
+      ],
+      "concepts": [
+        "Decisions",
+        "The other rejects because .02 is below .05"
+      ],
+      "misconceptions": [
+        "Changing either threshold after observing p"
+      ],
+      "example_feedback": "A complete response also explains why. The other rejects because .02 is below .05."
+    }
+  },
+  {
+    "id": 23143,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A team repeatedly tests until obtaining a significant result. What happens to false alarm control?",
+    "payload": {},
+    "answer": [
+      "There are multiple opportunities for a false alarm. A fixed single-test level need not control the overall risk."
+    ],
+    "explanation": "There are multiple opportunities for a false alarm. A fixed single-test level need not control the overall risk.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "There are multiple opportunities for a false alarm",
+        "A fixed single-test level need not control the overall risk"
+      ],
+      "concepts": [
+        "Decisions",
+        "A fixed single-test level need not control the overall risk"
+      ],
+      "misconceptions": [
+        "Ignoring optional stopping"
+      ],
+      "example_feedback": "A complete response also explains why. A fixed single-test level need not control the overall risk."
+    }
+  },
+  {
+    "id": 23144,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What would you tell a manager who reads non-significance as proof two systems are identical?",
+    "payload": {},
+    "answer": [
+      "The data lack sufficient evidence of a difference. A meaningful difference may remain compatible with the uncertainty."
+    ],
+    "explanation": "The data lack sufficient evidence of a difference. A meaningful difference may remain compatible with the uncertainty.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The data lack sufficient evidence of a difference",
+        "A meaningful difference may remain compatible with the uncertainty"
+      ],
+      "concepts": [
+        "Interpretation",
+        "A meaningful difference may remain compatible with the uncertainty"
+      ],
+      "misconceptions": [
+        "Accepting exact equality"
+      ],
+      "example_feedback": "A complete response also explains why. A meaningful difference may remain compatible with the uncertainty."
+    }
+  },
+  {
+    "id": 23145,
+    "skill": "2.3.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A survey finds a significant association between tooling and productivity. Why be careful with rollout claims?",
+    "payload": {},
+    "answer": [
+      "Association need not imply a causal effect. Team experience could affect both variables."
+    ],
+    "explanation": "Association need not imply a causal effect. Team experience could affect both variables.",
+    "concept": "Interpretation",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Association need not imply a causal effect",
+        "Team experience could affect both variables"
+      ],
+      "concepts": [
+        "Interpretation",
+        "Team experience could affect both variables"
+      ],
+      "misconceptions": [
+        "Treating a small p-value as random assignment"
+      ],
+      "example_feedback": "A complete response also explains why. Team experience could affect both variables."
+    }
+  },
+  {
+    "id": 23146,
+    "skill": "2.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "The null value is 60 and the sample estimate 66 with SE 3. Enter the standardized statistic.",
+    "payload": {},
+    "answer": [
+      "2"
+    ],
+    "explanation": "Divide the difference six by three.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23147,
+    "skill": "2.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "At α=.1 and p=.04, enter reject or retain using the p≤α rule.",
+    "payload": {},
+    "answer": [
+      "reject"
+    ],
+    "explanation": "The p-value is below the chosen cutoff.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23148,
+    "skill": "2.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A two-sided symmetric test has .025 probability beyond each observed extreme. Enter the p-value.",
+    "payload": {},
+    "answer": [
+      "0.05"
+    ],
+    "explanation": "The two tails add.",
+    "concept": "P-values",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23149,
+    "skill": "2.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Which Greek letter denotes the prespecified significance level? Enter its English name.",
+    "payload": {},
+    "answer": [
+      "alpha",
+      "α"
+    ],
+    "explanation": "Alpha controls the allowed Type I error rate.",
+    "concept": "Decisions",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 23150,
+    "skill": "2.3.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For H₁ μ<20, name the relevant tail using left or right.",
+    "payload": {},
+    "answer": [
+      "left",
+      "left-tailed",
+      "left tail"
+    ],
+    "explanation": "Smaller means are evidence in the left tail.",
+    "concept": "Test direction",
+    "reference": "learn/2.3.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

@@ -1,0 +1,1314 @@
+[
+  {
+    "id": 21201,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The scatter plot follows an upward straight line without noise. Which Pearson value fits?",
+    "payload": {
+      "options": [
+        "Between 0 and .5",
+        "−1",
+        "0",
+        "+1"
+      ],
+      "plot": {
+        "x": "x",
+        "y": "y",
+        "series": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                7,
+                14
+              ],
+              [
+                8,
+                16
+              ],
+              [
+                9,
+                18
+              ]
+            ],
+            "kind": "dots"
+          }
+        ]
+      }
+    },
+    "answer": "+1",
+    "explanation": "Every increase in x produces a proportional increase in y with no scatter.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21202,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An observation is above average in X and below average in Y. What sign is its covariance contribution?",
+    "payload": {
+      "options": [
+        "Positive",
+        "Negative"
+      ]
+    },
+    "answer": "Negative",
+    "explanation": "The centered values have opposite signs, so their product is negative.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21203,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which association is stronger in linear magnitude, r=−.8 or r=.5?",
+    "payload": {
+      "options": [
+        "−.8",
+        ".5"
+      ]
+    },
+    "answer": "−.8",
+    "explanation": "Compare absolute values .8 and .5. The sign encodes direction.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21204,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Revenue is converted from dollars to cents. What happens to its covariance with orders?",
+    "payload": {
+      "options": [
+        "Unchanged",
+        "Scales by 10,000",
+        "Multiplies by 100"
+      ]
+    },
+    "answer": "Multiplies by 100",
+    "explanation": "Only one centered factor scales by 100 in each product.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21205,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A temperature predictor is translated by a constant. Which Pearson change follows?",
+    "payload": {
+      "options": [
+        "The correlation increases by the offset",
+        "None"
+      ]
+    },
+    "answer": "None",
+    "explanation": "Centering subtracts the new mean and cancels the offset.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21206,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A dashboard replaces delay by its negative. What happens to its nonzero correlation with cost?",
+    "payload": {
+      "options": [
+        "Sign stays fixed",
+        "Sign reverses"
+      ]
+    },
+    "answer": "Sign reverses",
+    "explanation": "The covariance switches sign while both standard deviations remain positive.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21207,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The plotted response is a symmetric U-shaped function of X. Is zero correlation compatible with this relationship?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "plot": {
+        "x": "x",
+        "y": "y",
+        "series": [
+          {
+            "points": [
+              [
+                -4,
+                16
+              ],
+              [
+                -3,
+                9
+              ],
+              [
+                -2,
+                4
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                4,
+                16
+              ]
+            ],
+            "kind": "dots"
+          }
+        ]
+      }
+    },
+    "answer": "Yes",
+    "explanation": "Positive and negative centered products cancel even when the response is determined by X.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21208,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Independent measurements have finite variance. What is their theoretical covariance?",
+    "payload": {
+      "options": [
+        "Zero",
+        "Necessarily positive"
+      ]
+    },
+    "answer": "Zero",
+    "explanation": "Independence factors the product expectation, which cancels the product of the means.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21209,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team sees r near zero between load and latency. What should it inspect next?",
+    "payload": {
+      "options": [
+        "A scatter plot for curvature",
+        "Only the marginal means to establish independence"
+      ]
+    },
+    "answer": "A scatter plot for curvature",
+    "explanation": "Pearson correlation can miss nonlinear structure visible in paired data.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21210,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "All sensors in a batch show exactly the same X. What happens to Pearson r with Y?",
+    "payload": {
+      "options": [
+        "Exactly one",
+        "Zero by definition",
+        "Undefined"
+      ]
+    },
+    "answer": "Undefined",
+    "explanation": "The denominator includes the zero SD of X.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21211,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Sample covariance equals 6 with SDs 2 and 4. Which correlation follows?",
+    "payload": {
+      "options": [
+        ".375",
+        ".75",
+        "1.5"
+      ]
+    },
+    "answer": ".75",
+    "explanation": "Divide covariance by the product of the two SDs.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21212,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An analyst reports covariance 18 and correlation 1.2. Which value signals an error by its size alone?",
+    "payload": {
+      "options": [
+        "Covariance",
+        "Correlation"
+      ]
+    },
+    "answer": "Correlation",
+    "explanation": "Pearson r is bounded by one in magnitude while covariance depends on scale.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21213,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Ice cream sales and cooling costs rise together. What alternative explanation should be checked?",
+    "payload": {
+      "options": [
+        "A larger covariance guarantees causation",
+        "A common temperature driver"
+      ]
+    },
+    "answer": "A common temperature driver",
+    "explanation": "A shared seasonal driver can move both quantities without a direct causal link.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21214,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two teams swap X and Y before computing Pearson r. What happens?",
+    "payload": {
+      "options": [
+        "It is unchanged",
+        "Its reciprocal is obtained",
+        "Its sign flips"
+      ]
+    },
+    "answer": "It is unchanged",
+    "explanation": "Both the sum of cross-products and the product of scales are symmetric.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21215,
+    "skill": "2.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A single unusual pair dramatically changes r. How should the reviewer proceed?",
+    "payload": {
+      "options": [
+        "Assume correlation is robust to extremes",
+        "Inspect the observation and compare sensitivity"
+      ]
+    },
+    "answer": "Inspect the observation and compare sensitivity",
+    "explanation": "An extreme centered product can dominate the estimate. Its origin warrants review.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21216,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which centered observation pairs increase the covariance numerator?",
+    "payload": {
+      "options": [
+        "(3,8)",
+        "(0,6)",
+        "(−3,−1)",
+        "(−1,4)"
+      ]
+    },
+    "answer": [
+      "(3,8)",
+      "(−3,−1)"
+    ],
+    "explanation": "A positive product requires matching signs.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21217,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which Pearson values indicate stronger linear association than r=.6?",
+    "payload": {
+      "options": [
+        "−.7",
+        "−.6",
+        ".9",
+        "−.5"
+      ]
+    },
+    "answer": [
+      "−.7",
+      ".9"
+    ],
+    "explanation": "Absolute magnitude determines linear strength.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21218,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which transformations leave Pearson correlation unchanged for nonconstant variables?",
+    "payload": {
+      "options": [
+        "Multiply one variable by five",
+        "Add a constant to both variables",
+        "Reverse both signs",
+        "Negate only X when r is nonzero"
+      ]
+    },
+    "answer": [
+      "Add a constant to both variables",
+      "Multiply one variable by five",
+      "Reverse both signs"
+    ],
+    "explanation": "Centering and positive standardization remove offsets and positive scale changes.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21219,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A report changes units of both variables by factors two and three. Which effects follow?",
+    "payload": {
+      "options": [
+        "Covariance scales by five",
+        "Covariance scales by six",
+        "Correlation stays fixed"
+      ]
+    },
+    "answer": [
+      "Covariance scales by six",
+      "Correlation stays fixed"
+    ],
+    "explanation": "The covariance scales by the product and both SDs cancel the same factor in r.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21220,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For symmetric equally weighted X in {−1,0,1} and Y=X², which hold?",
+    "payload": {
+      "options": [
+        "Y depends on X",
+        "Covariance is zero",
+        "Pearson r must be one",
+        "The conditional expectation of Y varies with X"
+      ]
+    },
+    "answer": [
+      "Y depends on X",
+      "Covariance is zero",
+      "The conditional expectation of Y varies with X"
+    ],
+    "explanation": "The opposite X values have equal responses, cancelling linear cross-products despite deterministic dependence.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21221,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which conclusions are compatible with a near-zero sample correlation?",
+    "payload": {
+      "options": [
+        "A weak measured linear trend",
+        "A proof of independence",
+        "A nonlinear relationship"
+      ]
+    },
+    "answer": [
+      "A nonlinear relationship",
+      "A weak measured linear trend"
+    ],
+    "explanation": "A weak Pearson signal only constrains linear association in the observed data.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21222,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A nonconstant pair has r=1. Which follow?",
+    "payload": {
+      "options": [
+        "Points lie on an increasing line",
+        "Slope must equal one",
+        "Positive covariance",
+        "Equal marginal standard deviations are required"
+      ]
+    },
+    "answer": [
+      "Positive covariance",
+      "Points lie on an increasing line"
+    ],
+    "explanation": "Perfect standardized agreement permits arbitrary positive slope after rescaling.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21223,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When is ordinary Pearson correlation undefined?",
+    "payload": {
+      "options": [
+        "All Y values equal",
+        "All X values equal",
+        "Different positive SDs for X and Y"
+      ]
+    },
+    "answer": [
+      "All X values equal",
+      "All Y values equal"
+    ],
+    "explanation": "A constant series makes the product of SDs zero.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21224,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What should an analyst investigate before giving a causal interpretation to sales and weather correlation?",
+    "payload": {
+      "options": [
+        "Time trends shared by both series",
+        "Whether correlation is symmetric as proof of direction",
+        "Possible confounding"
+      ]
+    },
+    "answer": [
+      "Possible confounding",
+      "Time trends shared by both series"
+    ],
+    "explanation": "Common factors can create observational associations. Symmetry provides no causal direction.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21225,
+    "skill": "2.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Two variables have covariance −6 and SDs 2 and 3. What follows?",
+    "payload": {
+      "options": [
+        "Changing X units to a larger positive scale reverses the sign",
+        "The linear relation is decreasing",
+        "Correlation equals −1",
+        "The covariance must be rescaled before interpreting its sign"
+      ]
+    },
+    "answer": [
+      "Correlation equals −1",
+      "The linear relation is decreasing"
+    ],
+    "explanation": "Dividing by six gives a perfect negative standardized relationship.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21226,
+    "skill": "2.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Scatter directions.",
+    "payload": {
+      "options": [
+        "Zero linear trend possible",
+        "Negative linear trend",
+        "Positive linear trend"
+      ],
+      "items": [
+        "Rising straight line",
+        "Falling straight line",
+        "Symmetric parabola on symmetric grid"
+      ]
+    },
+    "answer": [
+      "Positive linear trend",
+      "Negative linear trend",
+      "Zero linear trend possible"
+    ],
+    "explanation": "Centered products are positive for like signs and negative for opposite signs. Their aggregate determines covariance direction.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21227,
+    "skill": "2.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Unit changes.",
+    "payload": {
+      "options": [
+        "Covariance unchanged",
+        "Covariance sign flips",
+        "Covariance scales by ten"
+      ],
+      "items": [
+        "Multiply X by 10",
+        "Add 10 to Y",
+        "Negate X"
+      ]
+    },
+    "answer": [
+      "Covariance scales by ten",
+      "Covariance unchanged",
+      "Covariance sign flips"
+    ],
+    "explanation": "Centering removes shifts. Positive scale factors cancel in correlation and reversing one axis reverses its sign.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21228,
+    "skill": "2.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Dependence evidence.",
+    "payload": {
+      "options": [
+        "Zero covariance guaranteed",
+        "Dependence still possible",
+        "Absolute correlation one"
+      ],
+      "items": [
+        "Independence with finite variance",
+        "Zero correlation alone",
+        "Perfect nonconstant line"
+      ]
+    },
+    "answer": [
+      "Zero covariance guaranteed",
+      "Dependence still possible",
+      "Absolute correlation one"
+    ],
+    "explanation": "Only a nonconstant exact straight line guarantees unit absolute Pearson correlation. Nonlinear effects can cancel across a symmetric range.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21229,
+    "skill": "2.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Correlation inputs.",
+    "payload": {
+      "options": [
+        "Scale for covariance",
+        "Undefined coefficient",
+        "Numerator before scaling"
+      ],
+      "items": [
+        "Cross-product sum",
+        "Product of SDs",
+        "Constant response"
+      ]
+    },
+    "answer": [
+      "Numerator before scaling",
+      "Scale for covariance",
+      "Undefined coefficient"
+    ],
+    "explanation": "Standardizing covariance by positive standard deviations bounds correlation between minus one and one. Zero spread makes the ratio undefined.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21230,
+    "skill": "2.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Causal caution.",
+    "payload": {
+      "options": [
+        "Sensitivity check",
+        "Confounding explanation",
+        "Scale check"
+      ],
+      "items": [
+        "A third driver",
+        "Changing units",
+        "Removing one extreme pair temporarily"
+      ]
+    },
+    "answer": [
+      "Confounding explanation",
+      "Scale check",
+      "Sensitivity check"
+    ],
+    "explanation": "A coefficient describes linear direction and strength in the data. Confounding and future changes require separate evidence.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21231,
+    "skill": "2.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort centered pairs by covariance contribution.",
+    "payload": {
+      "options": [
+        "Positive",
+        "Negative"
+      ],
+      "items": [
+        "(−2,5)",
+        "(2,3)",
+        "(3,−2)",
+        "(−1,−4)"
+      ]
+    },
+    "answer": [
+      "Negative",
+      "Positive",
+      "Negative",
+      "Positive"
+    ],
+    "explanation": "Centered products are positive for like signs and negative for opposite signs. Their aggregate determines covariance direction.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21232,
+    "skill": "2.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort operations on a nonzero Pearson correlation.",
+    "payload": {
+      "options": [
+        "Preserves r",
+        "Reverses sign"
+      ],
+      "items": [
+        "Convert dollars to cents",
+        "Subtract each mean",
+        "Multiply X by −3",
+        "Negate only Y"
+      ]
+    },
+    "answer": [
+      "Preserves r",
+      "Preserves r",
+      "Reverses sign",
+      "Reverses sign"
+    ],
+    "explanation": "Centering removes shifts. Positive scale factors cancel in correlation and reversing one axis reverses its sign.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21233,
+    "skill": "2.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort patterns by whether Pearson correlation must have unit magnitude for nonconstant X.",
+    "payload": {
+      "options": [
+        "Must",
+        "Need not"
+      ],
+      "items": [
+        "Y is independent noise",
+        "Y=2X+5",
+        "Y=X²",
+        "Y=−X"
+      ]
+    },
+    "answer": [
+      "Need not",
+      "Must",
+      "Need not",
+      "Must"
+    ],
+    "explanation": "Only a nonconstant exact straight line guarantees unit absolute Pearson correlation. Nonlinear effects can cancel across a symmetric range.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21234,
+    "skill": "2.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort candidate reported correlations.",
+    "payload": {
+      "options": [
+        "Possible",
+        "Outside valid range"
+      ],
+      "items": [
+        "−1",
+        "−2",
+        "1.03",
+        ".03"
+      ]
+    },
+    "answer": [
+      "Possible",
+      "Outside valid range",
+      "Outside valid range",
+      "Possible"
+    ],
+    "explanation": "Standardizing covariance by positive standard deviations bounds correlation between minus one and one. Zero spread makes the ratio undefined.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21235,
+    "skill": "2.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort statements supported by r=−.85 alone.",
+    "payload": {
+      "options": [
+        "Requires more evidence",
+        "Supported"
+      ],
+      "items": [
+        "Causal effect of X",
+        "Accurate future predictions",
+        "Negative covariance",
+        "Strong negative linear tendency"
+      ]
+    },
+    "answer": [
+      "Requires more evidence",
+      "Requires more evidence",
+      "Supported",
+      "Supported"
+    ],
+    "explanation": "A coefficient describes linear direction and strength in the data. Confounding and future changes require separate evidence.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21236,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What does negative covariance between price and units sold suggest?",
+    "payload": {},
+    "answer": [
+      "Above-average prices tend to accompany below-average quantities or conversely. Opposite centered signs contribute negative products."
+    ],
+    "explanation": "Above-average prices tend to accompany below-average quantities or conversely. Opposite centered signs contribute negative products.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Above-average prices tend to accompany below-average quantities or conversely",
+        "Opposite centered signs contribute negative products"
+      ],
+      "concepts": [
+        "Direction",
+        "Opposite centered signs contribute negative products"
+      ],
+      "misconceptions": [
+        "Inferring a causal effect"
+      ],
+      "example_feedback": "A complete response also explains why. Opposite centered signs contribute negative products."
+    }
+  },
+  {
+    "id": 21237,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might a perfectly constant temperature series have zero covariance but undefined Pearson correlation with demand?",
+    "payload": {},
+    "answer": [
+      "Centered temperatures are zero. Standardizing divides by zero temperature spread."
+    ],
+    "explanation": "Centered temperatures are zero. Standardizing divides by zero temperature spread.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Centered temperatures are zero",
+        "Standardizing divides by zero temperature spread"
+      ],
+      "concepts": [
+        "Direction",
+        "Standardizing divides by zero temperature spread"
+      ],
+      "misconceptions": [
+        "Reporting correlation zero"
+      ],
+      "example_feedback": "A complete response also explains why. Standardizing divides by zero temperature spread."
+    }
+  },
+  {
+    "id": 21238,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain what happens to covariance with sales if advertising changes from dollars to cents.",
+    "payload": {},
+    "answer": [
+      "Covariance grows by a factor of one hundred in magnitude for nonzero covariance. Only one centered factor is rescaled."
+    ],
+    "explanation": "Covariance grows by a factor of one hundred in magnitude for nonzero covariance. Only one centered factor is rescaled.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Covariance grows by a factor of one hundred in magnitude for nonzero covariance",
+        "Only one centered factor is rescaled"
+      ],
+      "concepts": [
+        "Units",
+        "Only one centered factor is rescaled"
+      ],
+      "misconceptions": [
+        "Squaring the unit conversion"
+      ],
+      "example_feedback": "A complete response also explains why. Only one centered factor is rescaled."
+    }
+  },
+  {
+    "id": 21239,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why prefer correlation over covariance when comparing linear association across different measurement units?",
+    "payload": {},
+    "answer": [
+      "Correlation divides by both standard deviations. This removes positive scale effects and bounds the measure."
+    ],
+    "explanation": "Correlation divides by both standard deviations. This removes positive scale effects and bounds the measure.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Correlation divides by both standard deviations",
+        "This removes positive scale effects and bounds the measure"
+      ],
+      "concepts": [
+        "Units",
+        "This removes positive scale effects and bounds the measure"
+      ],
+      "misconceptions": [
+        "Ranking strength by raw covariance"
+      ],
+      "example_feedback": "A complete response also explains why. This removes positive scale effects and bounds the measure."
+    }
+  },
+  {
+    "id": 21240,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A scatter plot forms a symmetric V. How can Pearson correlation miss the relationship?",
+    "payload": {},
+    "answer": [
+      "Opposite sides contribute opposing centered products. The response may be deterministic despite little linear association."
+    ],
+    "explanation": "Opposite sides contribute opposing centered products. The response may be deterministic despite little linear association.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Opposite sides contribute opposing centered products",
+        "The response may be deterministic despite little linear association"
+      ],
+      "concepts": [
+        "Nonlinearity",
+        "The response may be deterministic despite little linear association"
+      ],
+      "misconceptions": [
+        "Concluding independence"
+      ],
+      "example_feedback": "A complete response also explains why. The response may be deterministic despite little linear association."
+    }
+  },
+  {
+    "id": 21241,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How might a single distant point make a weak cloud look linear?",
+    "payload": {},
+    "answer": [
+      "Large centered coordinates can dominate the sums. Inspect the scatter and compare with and without the point."
+    ],
+    "explanation": "Large centered coordinates can dominate the sums. Inspect the scatter and compare with and without the point.",
+    "concept": "Nonlinearity",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Large centered coordinates can dominate the sums",
+        "Inspect the scatter and compare with and without the point"
+      ],
+      "concepts": [
+        "Nonlinearity",
+        "Inspect the scatter and compare with and without the point"
+      ],
+      "misconceptions": [
+        "Assuming correlation is robust"
+      ],
+      "example_feedback": "A complete response also explains why. Inspect the scatter and compare with and without the point."
+    }
+  },
+  {
+    "id": 21242,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What is the covariance of two variables standardized consistently to unit spread and why?",
+    "payload": {},
+    "answer": [
+      "It equals their original correlation. Standardization divides centered products by the two spreads."
+    ],
+    "explanation": "It equals their original correlation. Standardization divides centered products by the two spreads.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It equals their original correlation",
+        "Standardization divides centered products by the two spreads"
+      ],
+      "concepts": [
+        "Standardization",
+        "Standardization divides centered products by the two spreads"
+      ],
+      "misconceptions": [
+        "Dividing again by sample size after computing covariance"
+      ],
+      "example_feedback": "A complete response also explains why. Standardization divides centered products by the two spreads."
+    }
+  },
+  {
+    "id": 21243,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A quality score is replaced by its negative. Predict the change to a nonzero Pearson coefficient.",
+    "payload": {},
+    "answer": [
+      "Its sign reverses. The numerator changes sign while the spread stays positive."
+    ],
+    "explanation": "Its sign reverses. The numerator changes sign while the spread stays positive.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Its sign reverses",
+        "The numerator changes sign while the spread stays positive"
+      ],
+      "concepts": [
+        "Standardization",
+        "The numerator changes sign while the spread stays positive"
+      ],
+      "misconceptions": [
+        "Reversing both signs in the ratio"
+      ],
+      "example_feedback": "A complete response also explains why. The numerator changes sign while the spread stays positive."
+    }
+  },
+  {
+    "id": 21244,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Ice cream sales and server cooling costs rise together. Suggest a noncausal explanation.",
+    "payload": {},
+    "answer": [
+      "Outdoor temperature may drive both. Shared seasonality can create association without direct causation."
+    ],
+    "explanation": "Outdoor temperature may drive both. Shared seasonality can create association without direct causation.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Outdoor temperature may drive both",
+        "Shared seasonality can create association without direct causation"
+      ],
+      "concepts": [
+        "Interpretation",
+        "Shared seasonality can create association without direct causation"
+      ],
+      "misconceptions": [
+        "Treating association as mechanism"
+      ],
+      "example_feedback": "A complete response also explains why. Shared seasonality can create association without direct causation."
+    }
+  },
+  {
+    "id": 21245,
+    "skill": "2.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might correlation drop when a study retains only a narrow range of input values?",
+    "payload": {},
+    "answer": [
+      "Restriction removes much predictor variation. Remaining noise can dominate the reduced linear signal."
+    ],
+    "explanation": "Restriction removes much predictor variation. Remaining noise can dominate the reduced linear signal.",
+    "concept": "Interpretation",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Restriction removes much predictor variation",
+        "Remaining noise can dominate the reduced linear signal"
+      ],
+      "concepts": [
+        "Interpretation",
+        "Remaining noise can dominate the reduced linear signal"
+      ],
+      "misconceptions": [
+        "Expecting correlation to transfer across all samples"
+      ],
+      "example_feedback": "A complete response also explains why. Remaining noise can dominate the reduced linear signal."
+    }
+  },
+  {
+    "id": 21246,
+    "skill": "2.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "X=[1,2,3] and Y=[2,4,6]. Enter the sample covariance.",
+    "payload": {},
+    "answer": [
+      "2"
+    ],
+    "explanation": "Centered products total four. Divide by two degrees of freedom.",
+    "concept": "Direction",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21247,
+    "skill": "2.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For nonconstant X and Y=5−2X, enter Pearson r.",
+    "payload": {},
+    "answer": [
+      "-1"
+    ],
+    "explanation": "An exact line with negative slope has perfect negative association.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21248,
+    "skill": "2.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "What is the largest possible absolute Pearson correlation?",
+    "payload": {},
+    "answer": [
+      "1"
+    ],
+    "explanation": "Standardization bounds the magnitude by one.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21249,
+    "skill": "2.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "The correlation is .5, and both SDs are 4. Enter covariance.",
+    "payload": {},
+    "answer": [
+      "8"
+    ],
+    "explanation": "Multiply .5 by four times four.",
+    "concept": "Standardization",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21250,
+    "skill": "2.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "After adding 30 to each Y observation, the original covariance was −4. Enter the new covariance.",
+    "payload": {},
+    "answer": [
+      "-4"
+    ],
+    "explanation": "Adding the same constant shifts the mean equally, preserving centered values.",
+    "concept": "Units",
+    "reference": "learn/2.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

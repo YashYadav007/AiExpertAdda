@@ -1,0 +1,1219 @@
+[
+  {
+    "id": 13201,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two labels overlap and some items have neither label. Can they directly serve as a partition?",
+    "payload": {
+      "options": [
+        "Yes, if both rates are known",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Every item must belong to exactly one branch.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13202,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fleet splits into domestic and all other deliveries. Why does this support total probability?",
+    "payload": {
+      "options": [
+        "The groups cover every delivery once",
+        "They must be equally likely"
+      ]
+    },
+    "answer": "The groups cover every delivery once",
+    "explanation": "A group and its complement form a partition even when their shares differ.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13203,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Three suppliers cover 90% of orders. What must be added for an overall failure rate?",
+    "payload": {
+      "options": [
+        "A branch for the remaining orders",
+        "Only rescale the three known shares"
+      ]
+    },
+    "answer": "A branch for the remaining orders",
+    "explanation": "Rescaling would condition on known suppliers and omit the remaining risk.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13204,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An office processes 80% clean images at 1% error and 20% noisy images at 6% error. Overall error?",
+    "payload": {
+      "options": [
+        "3.5%",
+        "1.2%",
+        "7%",
+        "2%"
+      ]
+    },
+    "answer": "2%",
+    "explanation": "Weighting yields .8 × .01 plus .2 × .06.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13205,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two branches have different rates. When does their simple average equal their total rate?",
+    "payload": {
+      "options": [
+        "Whenever groups are disjoint",
+        "When the groups are equally large"
+      ]
+    },
+    "answer": "When the groups are equally large",
+    "explanation": "Equal shares assign each rate the weight one half.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13206,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "All group defect rates lie between 3% and 8%. Can overall risk be 10%?",
+    "payload": {
+      "options": [
+        "Yes if a group dominates",
+        "No"
+      ]
+    },
+    "answer": "No",
+    "explanation": "A weighted average with nonnegative shares lies between the extremes.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13207,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A machine handles 40% of parts and rejects 5% of its output. What proportion of all parts follows that rejection path?",
+    "payload": {
+      "options": [
+        "2%",
+        ".125%",
+        "5%",
+        "12.5%"
+      ]
+    },
+    "answer": "2%",
+    "explanation": "Multiply branch share by the conditional rejection rate.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13208,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why add rather than multiply defect paths across distinct factories?",
+    "payload": {
+      "options": [
+        "The paths are mutually exclusive",
+        "Their rates are independent"
+      ]
+    },
+    "answer": "The paths are mutually exclusive",
+    "explanation": "Each defective item contributes to exactly one path, so the masses add.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13209,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A tree branches by device then by network. Which weight belongs on a Wi-Fi edge below mobile?",
+    "payload": {
+      "options": [
+        "Wi-Fi share across all devices",
+        "Wi-Fi share among mobile devices",
+        "Mobile share among Wi-Fi devices"
+      ]
+    },
+    "answer": "Wi-Fi share among mobile devices",
+    "explanation": "Every outgoing edge uses its parent as the conditioning group.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13210,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Both segment error rates stay fixed but more traffic moves to the harder segment. What happens to overall error?",
+    "payload": {
+      "options": [
+        "It rises",
+        "It stays fixed"
+      ]
+    },
+    "answer": "It rises",
+    "explanation": "More weight moves to the higher conditional rate.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13211,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model is tested on a balanced language sample. How should production accuracy be estimated for a different mix with stable rates?",
+    "payload": {
+      "options": [
+        "Use sample shares by default",
+        "Use deployment language shares"
+      ]
+    },
+    "answer": "Use deployment language shares",
+    "explanation": "The target mixture controls the population average.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13212,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A branch with zero production share has an unknown defect rate. What is its contribution to current total defects?",
+    "payload": {
+      "options": [
+        "Its rate divided equally among active branches",
+        "Equal to its hypothetical rate",
+        "Zero"
+      ]
+    },
+    "answer": "Zero",
+    "explanation": "A branch carrying no population mass contributes no cases.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13213,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A warehouse contributes .03 to total failure probability .12. Given failure, chance the item came from that warehouse?",
+    "payload": {
+      "options": [
+        ".03",
+        ".09",
+        ".25",
+        ".36"
+      ]
+    },
+    "answer": ".25",
+    "explanation": "Divide the warehouse failure path by the total failure mass.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13214,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "What supplies the denominator in a Bayes update across three exhaustive sources?",
+    "payload": {
+      "options": [
+        "Only the most likely path",
+        "Overall evidence from all paths"
+      ]
+    },
+    "answer": "Overall evidence from all paths",
+    "explanation": "All mutually exclusive explanations contribute to the observed event.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13215,
+    "skill": "1.3.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two routes have mean times 10 and 20 minutes and shares .7 and .3. What is mean time overall?",
+    "payload": {
+      "options": [
+        "13 minutes",
+        "17 minutes",
+        "10 minutes",
+        "15 minutes"
+      ]
+    },
+    "answer": "13 minutes",
+    "explanation": "Total expectation weights the two conditional means by route shares.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13216,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which groupings partition a queue of requests?",
+    "payload": {
+      "options": [
+        "Requests tagged urgent versus requests tagged mobile with overlapping tags",
+        "Logged in versus anonymous when each request has one status",
+        "Exactly one device type assigned to every request"
+      ]
+    },
+    "answer": [
+      "Logged in versus anonymous when each request has one status",
+      "Exactly one device type assigned to every request"
+    ],
+    "explanation": "Each request must appear on exactly one branch.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13217,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What should be checked before adding path probabilities?",
+    "payload": {
+      "options": [
+        "All relevant routes are represented",
+        "All paths have equal weight",
+        "Each outcome contributes to a single included path"
+      ]
+    },
+    "answer": [
+      "All relevant routes are represented",
+      "Each outcome contributes to a single included path"
+    ],
+    "explanation": "Disjoint coverage permits summing even when branch shares differ.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13218,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Two groups have error rates .1 and .3 with weights .75 and .25. Which results follow?",
+    "payload": {
+      "options": [
+        "The smaller group contributes .025",
+        "The combined rate is .15",
+        "Each group contributes .075",
+        "The combined rate is .20"
+      ]
+    },
+    "answer": [
+      "Each group contributes .075",
+      "The combined rate is .15"
+    ],
+    "explanation": "Each weighted product is .075. An unweighted mean would overstate the smaller high-risk group.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13219,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which properties hold for an exhaustive mixture with positive shares?",
+    "payload": {
+      "options": [
+        "The result cannot exceed the maximum rate",
+        "The smallest group determines the total",
+        "The result cannot fall below the minimum rate"
+      ]
+    },
+    "answer": [
+      "The result cannot exceed the maximum rate",
+      "The result cannot fall below the minimum rate"
+    ],
+    "explanation": "A convex combination lies inside the range of its components.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13220,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A tree splits first by country and then channel. Which operations are valid?",
+    "payload": {
+      "options": [
+        "Use global channel share for every country without assumptions",
+        "Sum disjoint country paths to the same channel",
+        "Multiply the country share by its within-country channel rate"
+      ]
+    },
+    "answer": [
+      "Multiply the country share by its within-country channel rate",
+      "Sum disjoint country paths to the same channel"
+    ],
+    "explanation": "Second-level edges must describe the group reached by the first edge.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13221,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A supplier makes half of all units with a .04 defect rate. Which statements follow?",
+    "payload": {
+      "options": [
+        "Its nondefective path is .48",
+        "The supplier contributes .04 to overall defect probability",
+        "Its joint defect path is .02",
+        "It accounts for exactly half of all defects necessarily"
+      ]
+    },
+    "answer": [
+      "Its joint defect path is .02",
+      "Its nondefective path is .48"
+    ],
+    "explanation": "The two paths sum to .5. Its share among defects requires total defects across suppliers.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13222,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A model’s deployment mix changes. What can explain higher aggregate accuracy?",
+    "payload": {
+      "options": [
+        "A simple relabeling of identical groups with all rates and shares fixed",
+        "Improved performance inside a large group",
+        "More traffic in easy groups"
+      ]
+    },
+    "answer": [
+      "More traffic in easy groups",
+      "Improved performance inside a large group"
+    ],
+    "explanation": "Both population weights and group performance affect the weighted average.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13223,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When is an equally weighted average justified for two exhaustive groups?",
+    "payload": {
+      "options": [
+        "Different rates and unequal weights in every case",
+        "Equal conditional rates",
+        "Equal group sizes"
+      ]
+    },
+    "answer": [
+      "Equal group sizes",
+      "Equal conditional rates"
+    ],
+    "explanation": "With equal rates any weighting agrees. Otherwise equal shares are required.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13224,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which terms are needed for the posterior probability of machine A given defect?",
+    "payload": {
+      "options": [
+        "Total defect probability",
+        "Joint mass of A and defect",
+        "Probability of machine A alone as the denominator"
+      ]
+    },
+    "answer": [
+      "Joint mass of A and defect",
+      "Total defect probability"
+    ],
+    "explanation": "Bayes restricts the denominator to defects and selects the path from A in the numerator.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13225,
+    "skill": "1.3.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A route mixture has means 12 and 18 minutes with weights one third and two thirds. What follows?",
+    "payload": {
+      "options": [
+        "Route one contributes eight minutes",
+        "Overall mean 15 minutes",
+        "Overall mean 16 minutes",
+        "The second route contributes 12 minutes to the weighted mean"
+      ]
+    },
+    "answer": [
+      "Overall mean 16 minutes",
+      "The second route contributes 12 minutes to the weighted mean"
+    ],
+    "explanation": "The weighted contributions are four and twelve minutes.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13226,
+    "skill": "1.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Partition tests.",
+    "payload": {
+      "options": [
+        "Coverage violation",
+        "Overlap violation",
+        "Valid partition"
+      ],
+      "items": [
+        "Shared members",
+        "Missing cases",
+        "Exactly one group per item"
+      ]
+    },
+    "answer": [
+      "Overlap violation",
+      "Coverage violation",
+      "Valid partition"
+    ],
+    "explanation": "Partition membership must be exhaustive and mutually exclusive. A gap misses cases and an overlap double counts them.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13227,
+    "skill": "1.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Weighting.",
+    "payload": {
+      "options": [
+        "Weighted contribution",
+        "Weight",
+        "Conditional rate"
+      ],
+      "items": [
+        "Production share",
+        "Defects within a line",
+        "Defects from a line among all items"
+      ]
+    },
+    "answer": [
+      "Weight",
+      "Conditional rate",
+      "Weighted contribution"
+    ],
+    "explanation": "Multiply each within-group rate by its share. For two rates the result lies closer to the more heavily weighted rate unless weights tie.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13228,
+    "skill": "1.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Path logic.",
+    "payload": {
+      "options": [
+        "Joint probability",
+        "Group shares",
+        "Within-group probabilities"
+      ],
+      "items": [
+        "Split at root",
+        "Second-level edges",
+        "Terminal path"
+      ]
+    },
+    "answer": [
+      "Group shares",
+      "Within-group probabilities",
+      "Joint probability"
+    ],
+    "explanation": "Multiply conditional probabilities along a path. Sum separate mutually exclusive paths reaching the desired outcome.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13229,
+    "skill": "1.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Deployment mix.",
+    "payload": {
+      "options": [
+        "Mix has no effect",
+        "Within-group shift",
+        "Mix shift"
+      ],
+      "items": [
+        "Same errors and new weights",
+        "Same weights and new errors",
+        "Identical segment rates"
+      ]
+    },
+    "answer": [
+      "Mix shift",
+      "Within-group shift",
+      "Mix has no effect"
+    ],
+    "explanation": "A weighted mean shifts toward the rate of the group gaining share, even with unchanged conditional rates.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13230,
+    "skill": "1.3.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Reverse inference.",
+    "payload": {
+      "options": [
+        "Evidence across sources",
+        "Source before evidence",
+        "Source after evidence"
+      ],
+      "items": [
+        "Prior share",
+        "Total probability",
+        "Posterior share"
+      ]
+    },
+    "answer": [
+      "Source before evidence",
+      "Evidence across sources",
+      "Source after evidence"
+    ],
+    "explanation": "Source mix and defect likelihoods define joint paths. Normalizing defect paths gives source probabilities conditional on a defect.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13231,
+    "skill": "1.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort proposed partitions for integer ages 0 through 99.",
+    "payload": {
+      "options": [
+        "Invalid",
+        "Valid"
+      ],
+      "items": [
+        "Below 50 and 50 or above",
+        "At most 60 and at least 40",
+        "Under 20 and over 30",
+        "Even and odd"
+      ]
+    },
+    "answer": [
+      "Valid",
+      "Invalid",
+      "Invalid",
+      "Valid"
+    ],
+    "explanation": "Partition membership must be exhaustive and mutually exclusive. A gap misses cases and an overlap double counts them.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13232,
+    "skill": "1.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort two positive group weights for rates 10% and 30% by whether the result exceeds 20%.",
+    "payload": {
+      "options": [
+        "Above 20%",
+        "Below 20%"
+      ],
+      "items": [
+        "Weights .2 and .8",
+        "Weights .4 and .6",
+        "Weights .7 and .3",
+        "Weights .9 and .1"
+      ]
+    },
+    "answer": [
+      "Above 20%",
+      "Above 20%",
+      "Below 20%",
+      "Below 20%"
+    ],
+    "explanation": "Multiply each within-group rate by its share. For two rates the result lies closer to the more heavily weighted rate unless weights tie.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13233,
+    "skill": "1.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort probability tree computations.",
+    "payload": {
+      "options": [
+        "Add",
+        "Multiply"
+      ],
+      "items": [
+        "All terminal masses",
+        "Two successive conditional edges along a path",
+        "Disjoint defective paths",
+        "Source share and its defect rate"
+      ]
+    },
+    "answer": [
+      "Add",
+      "Multiply",
+      "Add",
+      "Multiply"
+    ],
+    "explanation": "Multiply conditional probabilities along a path. Sum separate mutually exclusive paths reaching the desired outcome.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13234,
+    "skill": "1.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort changes with fixed clean error 1% and noisy error 8%.",
+    "payload": {
+      "options": [
+        "Lowers total error",
+        "Raises total error"
+      ],
+      "items": [
+        "Fewer clean scans as a fraction",
+        "More noisy scans",
+        "More clean scans",
+        "Less noisy traffic as a fraction"
+      ]
+    },
+    "answer": [
+      "Raises total error",
+      "Raises total error",
+      "Lowers total error",
+      "Lowers total error"
+    ],
+    "explanation": "A weighted mean shifts toward the rate of the group gaining share, even with unchanged conditional rates.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13235,
+    "skill": "1.3.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort machine quantities used to predict defects.",
+    "payload": {
+      "options": [
+        "Known before observing defect status",
+        "Computed after learning an item is defective"
+      ],
+      "items": [
+        "Most probable origin given defect",
+        "Production shares",
+        "Updated machine probabilities",
+        "Machine-specific defect rates"
+      ]
+    },
+    "answer": [
+      "Computed after learning an item is defective",
+      "Known before observing defect status",
+      "Computed after learning an item is defective",
+      "Known before observing defect status"
+    ],
+    "explanation": "Source mix and defect likelihoods define joint paths. Normalizing defect paths gives source probabilities conditional on a defect.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13236,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Can mobile users and premium users directly partition a customer base?",
+    "payload": {},
+    "answer": [
+      "They may overlap and omit users. Cross-classify membership and include neither to form a partition."
+    ],
+    "explanation": "They may overlap and omit users. Cross-classify membership and include neither to form a partition.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "They may overlap and omit users",
+        "Cross-classify membership and include neither to form a partition"
+      ],
+      "concepts": [
+        "Partitions",
+        "Cross-classify membership and include neither to form a partition"
+      ],
+      "misconceptions": [
+        "Assuming distinct names imply disjoint groups"
+      ],
+      "example_feedback": "A complete response also explains why. Cross-classify membership and include neither to form a partition."
+    }
+  },
+  {
+    "id": 13237,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A tree lists only successful and failed completed payments. What about pending payments when estimating risk across all requests?",
+    "payload": {},
+    "answer": [
+      "Add a pending branch if it occurs. First-stage groups must cover every request."
+    ],
+    "explanation": "Add a pending branch if it occurs. First-stage groups must cover every request.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Add a pending branch if it occurs",
+        "First-stage groups must cover every request"
+      ],
+      "concepts": [
+        "Partitions",
+        "First-stage groups must cover every request"
+      ],
+      "misconceptions": [
+        "Renormalizing away pending cases"
+      ],
+      "example_feedback": "A complete response also explains why. First-stage groups must cover every request."
+    }
+  },
+  {
+    "id": 13238,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A large warehouse has a lower error rate than a small one. Why might the overall error rate resemble the large site’s rate?",
+    "payload": {},
+    "answer": [
+      "Each rate is weighted by shipment share. The large site contributes more shipments."
+    ],
+    "explanation": "Each rate is weighted by shipment share. The large site contributes more shipments.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Each rate is weighted by shipment share",
+        "The large site contributes more shipments"
+      ],
+      "concepts": [
+        "Weighted averages",
+        "The large site contributes more shipments"
+      ],
+      "misconceptions": [
+        "Giving sites equal weight"
+      ],
+      "example_feedback": "A complete response also explains why. The large site contributes more shipments."
+    }
+  },
+  {
+    "id": 13239,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "All channels convert between 8% and 13%. Can their overall conversion be 15% for a complete partition?",
+    "payload": {},
+    "answer": [
+      "No, it is a convex weighted average. Nonnegative shares sum to one."
+    ],
+    "explanation": "No, it is a convex weighted average. Nonnegative shares sum to one.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No, it is a convex weighted average",
+        "Nonnegative shares sum to one"
+      ],
+      "concepts": [
+        "Weighted averages",
+        "Nonnegative shares sum to one"
+      ],
+      "misconceptions": [
+        "Adding rates directly"
+      ],
+      "example_feedback": "A complete response also explains why. Nonnegative shares sum to one."
+    }
+  },
+  {
+    "id": 13240,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain which tree paths to use for late delivery across couriers.",
+    "payload": {},
+    "answer": [
+      "Multiply each courier share by its conditional late rate. Add all late paths across couriers."
+    ],
+    "explanation": "Multiply each courier share by its conditional late rate. Add all late paths across couriers.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Multiply each courier share by its conditional late rate",
+        "Add all late paths across couriers"
+      ],
+      "concepts": [
+        "Tree paths",
+        "Add all late paths across couriers"
+      ],
+      "misconceptions": [
+        "Adding first-stage probabilities to conditional rates"
+      ],
+      "example_feedback": "A complete response also explains why. Add all late paths across couriers."
+    }
+  },
+  {
+    "id": 13241,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A two-stage tree first splits region and then subscription tier. How do you obtain overall churn?",
+    "payload": {},
+    "answer": [
+      "Weight each region-tier churn rate by its joint segment share. Sum contributions from every terminal segment."
+    ],
+    "explanation": "Weight each region-tier churn rate by its joint segment share. Sum contributions from every terminal segment.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Weight each region-tier churn rate by its joint segment share",
+        "Sum contributions from every terminal segment"
+      ],
+      "concepts": [
+        "Tree paths",
+        "Sum contributions from every terminal segment"
+      ],
+      "misconceptions": [
+        "Using unweighted tier rates"
+      ],
+      "example_feedback": "A complete response also explains why. Sum contributions from every terminal segment."
+    }
+  },
+  {
+    "id": 13242,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Can aggregate accuracy fall when each device’s accuracy rises? Explain.",
+    "payload": {},
+    "answer": [
+      "Yes, device shares can shift. More traffic on the harder device can outweigh within-device gains."
+    ],
+    "explanation": "Yes, device shares can shift. More traffic on the harder device can outweigh within-device gains.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Yes, device shares can shift",
+        "More traffic on the harder device can outweigh within-device gains"
+      ],
+      "concepts": [
+        "Changing mix",
+        "More traffic on the harder device can outweigh within-device gains"
+      ],
+      "misconceptions": [
+        "Assuming constant mix"
+      ],
+      "example_feedback": "A complete response also explains why. More traffic on the harder device can outweigh within-device gains."
+    }
+  },
+  {
+    "id": 13243,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How would you isolate model changes from changing document proportions?",
+    "payload": {},
+    "answer": [
+      "Choose common document-type weights. Compare both models’ weighted within-type accuracies using those weights."
+    ],
+    "explanation": "Choose common document-type weights. Compare both models’ weighted within-type accuracies using those weights.",
+    "concept": "Changing mix",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Choose common document-type weights",
+        "Compare both models’ weighted within-type accuracies using those weights"
+      ],
+      "concepts": [
+        "Changing mix",
+        "Compare both models’ weighted within-type accuracies using those weights"
+      ],
+      "misconceptions": [
+        "Comparing unmatched overall percentages"
+      ],
+      "example_feedback": "A complete response also explains why. Compare both models’ weighted within-type accuracies using those weights."
+    }
+  },
+  {
+    "id": 13244,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "You know branch shares and complaint rates. How can you find the branch composition of complaints?",
+    "payload": {},
+    "answer": [
+      "Compute each branch’s weighted complaint contribution. Divide each by total complaint probability if positive."
+    ],
+    "explanation": "Compute each branch’s weighted complaint contribution. Divide each by total complaint probability if positive.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Compute each branch’s weighted complaint contribution",
+        "Divide each by total complaint probability if positive"
+      ],
+      "concepts": [
+        "Reverse reasoning",
+        "Divide each by total complaint probability if positive"
+      ],
+      "misconceptions": [
+        "Normalizing branch rates alone"
+      ],
+      "example_feedback": "A complete response also explains why. Divide each by total complaint probability if positive."
+    }
+  },
+  {
+    "id": 13245,
+    "skill": "1.3.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "An overall loss rate and one group’s rate are known for two groups. What else is needed to recover the other rate?",
+    "payload": {},
+    "answer": [
+      "Obtain the group proportions with positive unknown-group weight. Subtract the known contribution and divide by the remaining share."
+    ],
+    "explanation": "Obtain the group proportions with positive unknown-group weight. Subtract the known contribution and divide by the remaining share.",
+    "concept": "Reverse reasoning",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Obtain the group proportions with positive unknown-group weight",
+        "Subtract the known contribution and divide by the remaining share"
+      ],
+      "concepts": [
+        "Reverse reasoning",
+        "Subtract the known contribution and divide by the remaining share"
+      ],
+      "misconceptions": [
+        "Subtracting unweighted percentages"
+      ],
+      "example_feedback": "A complete response also explains why. Subtract the known contribution and divide by the remaining share."
+    }
+  },
+  {
+    "id": 13246,
+    "skill": "1.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A machine supplies 25% of orders. Enter the decimal share of its complement.",
+    "payload": {},
+    "answer": [
+      "0.75"
+    ],
+    "explanation": "The two shares must add to one.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13247,
+    "skill": "1.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A 60% document group has 5% errors and the rest have 15%. Enter overall error in percent.",
+    "payload": {},
+    "answer": [
+      "9",
+      "9%",
+      "9 %"
+    ],
+    "explanation": "The paths contribute three and six percentage points.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13248,
+    "skill": "1.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A defect path has probability .012 and machine share .3. Enter the conditional defect probability.",
+    "payload": {},
+    "answer": [
+      "0.04"
+    ],
+    "explanation": "Divide joint path mass by machine share.",
+    "concept": "Tree paths",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13249,
+    "skill": "1.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Two equal groups score 70% and 90%. Enter the combined percentage.",
+    "payload": {},
+    "answer": [
+      "80",
+      "80%",
+      "80 %"
+    ],
+    "explanation": "Equal group sizes give each accuracy weight one half.",
+    "concept": "Weighted averages",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 13250,
+    "skill": "1.3.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Three exhaustive language groups have shares .45, .35 and ___.",
+    "payload": {},
+    "answer": [
+      "0.2"
+    ],
+    "explanation": "The missing group accounts for the remaining fifth.",
+    "concept": "Partitions",
+    "reference": "learn/1.3.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

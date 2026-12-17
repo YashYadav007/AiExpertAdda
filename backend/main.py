@@ -10,6 +10,7 @@ from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
+from . import assessment, bank
 from .storage import ROOT, database, migrate, password_hash, token_hash, verify_password
 
 COOKIE = "adda_session"
@@ -21,6 +22,7 @@ DUMMY = password_hash(secrets.token_hex(32))
 @asynccontextmanager
 async def lifespan(app):
     migrate()
+    bank.preload()
     yield
 
 app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
@@ -193,6 +195,8 @@ def change_user(user_id: int,body: Change,admin=Depends(administrator)):
         if encoded is not None or body.active is False:
             db.execute("DELETE FROM sessions WHERE user_id=?", (user_id,))
     return {"ok":True}
+
+app.include_router(assessment.router(identity))
 
 if (ROOT / "dist").is_dir():
     # Windows registry associations can override Python's default MIME types.

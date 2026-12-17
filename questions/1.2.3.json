@@ -1,0 +1,1253 @@
+[
+  {
+    "id": 12301,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The plotted uniform density reaches 2 over a width of .5. Is it normalized?",
+    "payload": {
+      "options": [
+        "Yes",
+        "No, heights must be at most one"
+      ],
+      "plot": {
+        "x": "x",
+        "y": "Density",
+        "series": [
+          {
+            "points": [
+              [
+                -0.1,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0.5,
+                2
+              ],
+              [
+                0.5,
+                0
+              ],
+              [
+                0.6,
+                0
+              ]
+            ],
+            "kind": "line"
+          }
+        ]
+      }
+    },
+    "answer": "Yes",
+    "explanation": "The rectangle has unit area because height times width equals one.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12302,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Latency is measured in seconds. Which units belong on its density axis?",
+    "payload": {
+      "options": [
+        "Inverse seconds",
+        "Seconds",
+        "Dimensionless",
+        "Seconds squared"
+      ]
+    },
+    "answer": "Inverse seconds",
+    "explanation": "Density multiplied by a time interval must give a dimensionless probability.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12303,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model density dips below zero over a small interval but integrates to one. Can it be a PDF?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "Every interval needs nonnegative probability, which the negative region violates.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12304,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A density is constant at .2 between 1 and 3. How much probability lies there?",
+    "payload": {
+      "options": [
+        ".8",
+        ".6",
+        ".2",
+        ".4"
+      ]
+    },
+    "answer": ".4",
+    "explanation": "The interval has width two and area .2 times two.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12305,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two continuous intervals have equal width but different average heights. Which has more mass?",
+    "payload": {
+      "options": [
+        "Both have equal mass",
+        "The higher average density"
+      ]
+    },
+    "answer": "The higher average density",
+    "explanation": "The integral equals interval width times average density.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12306,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A latency PDF peaks at 50 ms. What does the peak indicate?",
+    "payload": {
+      "options": [
+        "Positive probability of exactly 50 ms",
+        "High local concentration",
+        "The median must equal 50 ms"
+      ]
+    },
+    "answer": "High local concentration",
+    "explanation": "A density peak describes neighborhoods of a value, while a single point has zero area.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12307,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Where a smooth CDF rises fastest, what is true of the density?",
+    "payload": {
+      "options": [
+        "It is largest there",
+        "It must be zero there"
+      ]
+    },
+    "answer": "It is largest there",
+    "explanation": "Density is the local derivative of the cumulative probability.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12308,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "The CDF is flat between two scores. What does this imply?",
+    "payload": {
+      "options": [
+        "Constant positive density throughout",
+        "No mass inside that interval"
+      ]
+    },
+    "answer": "No mass inside that interval",
+    "explanation": "A flat CDF accumulates zero additional probability.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12309,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "F(t)=.92 for a response time. Which integral yields the chance of exceeding t?",
+    "payload": {
+      "options": [
+        "Area to the left .92",
+        "Density at t",
+        "Right tail area .08"
+      ]
+    },
+    "answer": "Right tail area .08",
+    "explanation": "The complementary event occupies the remaining eight percent.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12310,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two models share a mean but differ in spread. Several observations lie far in the tails. How should the models be compared?",
+    "payload": {
+      "options": [
+        "Compare products of densities for independent data",
+        "Choose the highest central peak"
+      ]
+    },
+    "answer": "Compare products of densities for independent data",
+    "explanation": "Likelihood uses the actual observations. A wider model may assign them larger densities.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12311,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why use log likelihood for many independent observations?",
+    "payload": {
+      "options": [
+        "It converts a product into a sum",
+        "It eliminates sensitivity to unlikely observations",
+        "It normalizes the parameter distribution"
+      ]
+    },
+    "answer": "It converts a product into a sum",
+    "explanation": "Logs preserve the maximizer and make multiplication additive.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12312,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An analyst treats the likelihood as a probability density over parameters. What is missing for Bayesian updating?",
+    "payload": {
+      "options": [
+        "Only a larger sample",
+        "The prior and normalization"
+      ]
+    },
+    "answer": "The prior and normalization",
+    "explanation": "Likelihood describes the data as a function of parameters. The posterior also needs prior weighting and normalization.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12313,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two valid densities are mixed with weights .3 and .7. What is their combined area?",
+    "payload": {
+      "options": [
+        ".21",
+        ".7",
+        ".5",
+        "1"
+      ]
+    },
+    "answer": "1",
+    "explanation": "Integration is linear and the two weights sum to one.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12314,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which integral gives expected cost for a continuous variable X?",
+    "payload": {
+      "options": [
+        "Integral of f(x) alone",
+        "Integral of x² f(x)",
+        "Integral of x f(x)"
+      ]
+    },
+    "answer": "Integral of x f(x)",
+    "explanation": "Weight each outcome by its density to compute the expectation.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12315,
+    "skill": "1.2.3",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Converting seconds to milliseconds stretches the horizontal scale by 1000. How must density heights change?",
+    "payload": {
+      "options": [
+        "Keep heights fixed",
+        "Divide by 1000",
+        "Multiply by 1000"
+      ]
+    },
+    "answer": "Divide by 1000",
+    "explanation": "The corresponding interval is 1000 times wider so its height must shrink to preserve area.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12316,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which features invalidate a proposed PDF?",
+    "payload": {
+      "options": [
+        "A local peak above one",
+        "Total area 1.2",
+        "Negative height across an interval",
+        "Zero density on a finite gap"
+      ]
+    },
+    "answer": [
+      "Negative height across an interval",
+      "Total area 1.2"
+    ],
+    "explanation": "A density must be nonnegative and integrate to one. Heights may exceed one.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12317,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A time density is converted from hours to minutes. What changes?",
+    "payload": {
+      "options": [
+        "The probability of the same event multiplies by 60",
+        "The corresponding heights divide by 60",
+        "The support values multiply by 60"
+      ]
+    },
+    "answer": [
+      "The support values multiply by 60",
+      "The corresponding heights divide by 60"
+    ],
+    "explanation": "Horizontal stretching requires vertical compression to preserve area.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12318,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which operations yield a continuous interval probability from a density?",
+    "payload": {
+      "options": [
+        "Subtract the lower CDF value from the upper",
+        "Integrate between endpoints",
+        "Subtract density heights at the endpoints"
+      ]
+    },
+    "answer": [
+      "Integrate between endpoints",
+      "Subtract the lower CDF value from the upper"
+    ],
+    "explanation": "The cumulative integral measures accumulated probability. Heights alone omit width.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12319,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For a flat density of .4 on [0,2.5], which claims hold?",
+    "payload": {
+      "options": [
+        "The total area is one",
+        "The CDF is constant on the support",
+        "P(X=1)=.4",
+        "The first half unit has mass .2"
+      ]
+    },
+    "answer": [
+      "The total area is one",
+      "The first half unit has mass .2"
+    ],
+    "explanation": "Multiply .4 by the relevant width. A single point has width zero.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12320,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "The CDF is smooth and flat from 2 to 4. Which follow?",
+    "payload": {
+      "options": [
+        "The CDF derivative is zero in the interior",
+        "There is no probability between 2 and 4",
+        "The CDF itself must be zero throughout"
+      ]
+    },
+    "answer": [
+      "The CDF derivative is zero in the interior",
+      "There is no probability between 2 and 4"
+    ],
+    "explanation": "A flat segment can sit at any valid cumulative value while accumulating no new mass.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12321,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which characterize the CDF of an absolutely continuous model?",
+    "payload": {
+      "options": [
+        "It is continuous",
+        "It is an integral of the PDF",
+        "It approaches zero far to the left",
+        "It must be strictly increasing everywhere"
+      ]
+    },
+    "answer": [
+      "It is continuous",
+      "It is an integral of the PDF",
+      "It approaches zero far to the left"
+    ],
+    "explanation": "Gaps in the support may give flat portions.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12322,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which statements about maximum likelihood are valid for independent continuous observations?",
+    "payload": {
+      "options": [
+        "The fitted likelihood must integrate to one over parameters",
+        "Maximizing the log of positive likelihood gives the same parameter",
+        "Multiply densities evaluated at the observations"
+      ]
+    },
+    "answer": [
+      "Multiply densities evaluated at the observations",
+      "Maximizing the log of positive likelihood gives the same parameter"
+    ],
+    "explanation": "The logarithm is increasing and independent densities multiply. Normalization over parameters is a separate issue.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12323,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "How can two normal models differ with the same mean?",
+    "payload": {
+      "options": [
+        "They must have different centers",
+        "Tail probabilities beyond a fixed distance can differ",
+        "Peak heights can differ"
+      ]
+    },
+    "answer": [
+      "Peak heights can differ",
+      "Tail probabilities beyond a fixed distance can differ"
+    ],
+    "explanation": "Different spreads alter concentration and tail risk while preserving the specified center.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12324,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What can a valid mixture of two distinct PDFs use?",
+    "payload": {
+      "options": [
+        "Weights .4 and .6",
+        "Weights .1 and .9",
+        "Weights .3 and .4 without any other component",
+        "Weights .8 and .8 without normalization"
+      ]
+    },
+    "answer": [
+      "Weights .4 and .6",
+      "Weights .1 and .9"
+    ],
+    "explanation": "Nonnegative mixture probabilities must sum to one.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12325,
+    "skill": "1.2.3",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which integrals summarize a continuous variable assuming finite moments?",
+    "payload": {
+      "options": [
+        "Integral of squared deviation times density for variance",
+        "Integral of x times density for the mean",
+        "Integral of density alone for SD"
+      ]
+    },
+    "answer": [
+      "Integral of x times density for the mean",
+      "Integral of squared deviation times density for variance"
+    ],
+    "explanation": "The density supplies the weights. Its own integral gives total probability one.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12326,
+    "skill": "1.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Dimensions.",
+    "payload": {
+      "options": [
+        "Per second",
+        "Per meter",
+        "Unitless"
+      ],
+      "items": [
+        "Density of time",
+        "Density of length",
+        "Integrated probability"
+      ]
+    },
+    "answer": [
+      "Per second",
+      "Per meter",
+      "Unitless"
+    ],
+    "explanation": "Density must be nonnegative and integrate to one. For a rectangle multiply its width by its height.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12327,
+    "skill": "1.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Area calculations.",
+    "payload": {
+      "options": [
+        "Mass equals half the height",
+        "Zero area",
+        "Mass equals height numerically"
+      ],
+      "items": [
+        "Unit-width flat interval",
+        "Half-width flat interval",
+        "Single point"
+      ]
+    },
+    "answer": [
+      "Mass equals height numerically",
+      "Mass equals half the height",
+      "Zero area"
+    ],
+    "explanation": "Under constant density interval probability is width times height. On zero to four the height is one quarter.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12328,
+    "skill": "1.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Density and CDF.",
+    "payload": {
+      "options": [
+        "PDF where differentiable",
+        "CDF",
+        "One minus CDF"
+      ],
+      "items": [
+        "CDF slope",
+        "PDF integral from far left",
+        "Survival beyond x"
+      ]
+    },
+    "answer": [
+      "PDF where differentiable",
+      "CDF",
+      "One minus CDF"
+    ],
+    "explanation": "CDF differences give accumulated interval probability. A flat segment adds no mass and a rising segment adds positive mass.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12329,
+    "skill": "1.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Model fitting.",
+    "payload": {
+      "options": [
+        "Sum of log densities",
+        "Normalized likelihood times prior",
+        "Product of densities"
+      ],
+      "items": [
+        "Independent likelihood",
+        "Log likelihood",
+        "Bayesian posterior"
+      ]
+    },
+    "answer": [
+      "Product of densities",
+      "Sum of log densities",
+      "Normalized likelihood times prior"
+    ],
+    "explanation": "Independent observations multiply likelihood factors. Bayesian updating adds prior weights and normalizes across hypotheses.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12330,
+    "skill": "1.2.3",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Uncertainty summaries.",
+    "payload": {
+      "options": [
+        "Weight density by x",
+        "Weight by squared deviation",
+        "Weight component densities"
+      ],
+      "items": [
+        "Mean integral",
+        "Variance integral",
+        "Mixture density"
+      ]
+    },
+    "answer": [
+      "Weight density by x",
+      "Weight by squared deviation",
+      "Weight component densities"
+    ],
+    "explanation": "A density integrates to one. Translation and averaging preserve this area while stretching just one axis changes it.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12331,
+    "skill": "1.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify flat densities on the stated support and zero elsewhere.",
+    "payload": {
+      "options": [
+        "Normalized",
+        "Invalid"
+      ],
+      "items": [
+        "Height .25 over width 4",
+        "Height 1 over width 3",
+        "Height −1 over width 1",
+        "Height 2 over width .5"
+      ]
+    },
+    "answer": [
+      "Normalized",
+      "Invalid",
+      "Invalid",
+      "Normalized"
+    ],
+    "explanation": "Density must be nonnegative and integrate to one. For a rectangle multiply its width by its height.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12332,
+    "skill": "1.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort regions under Uniform(0,4).",
+    "payload": {
+      "options": [
+        "Probability .5",
+        "Probability .25"
+      ],
+      "items": [
+        "[0,1]",
+        "[2,3]",
+        "[1,3]",
+        "[0,2]"
+      ]
+    },
+    "answer": [
+      "Probability .25",
+      "Probability .25",
+      "Probability .5",
+      "Probability .5"
+    ],
+    "explanation": "Under constant density interval probability is width times height. On zero to four the height is one quarter.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12333,
+    "skill": "1.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort CDF behavior on an interval.",
+    "payload": {
+      "options": [
+        "Zero interval mass",
+        "Positive interval mass"
+      ],
+      "items": [
+        "Flat at zero",
+        "Rises from .8 to 1",
+        "Rises from .2 to .6",
+        "Flat at .4"
+      ]
+    },
+    "answer": [
+      "Zero interval mass",
+      "Positive interval mass",
+      "Positive interval mass",
+      "Zero interval mass"
+    ],
+    "explanation": "CDF differences give accumulated interval probability. A flat segment adds no mass and a rising segment adds positive mass.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12334,
+    "skill": "1.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort modeling steps.",
+    "payload": {
+      "options": [
+        "Likelihood evaluation",
+        "Posterior construction beyond likelihood"
+      ],
+      "items": [
+        "Evaluate each observed density",
+        "Normalize over parameter values",
+        "Apply prior weights",
+        "Multiply independent factors"
+      ]
+    },
+    "answer": [
+      "Likelihood evaluation",
+      "Posterior construction beyond likelihood",
+      "Posterior construction beyond likelihood",
+      "Likelihood evaluation"
+    ],
+    "explanation": "Independent observations multiply likelihood factors. Bayesian updating adds prior weights and normalizes across hypotheses.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12335,
+    "skill": "1.2.3",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify density operations.",
+    "payload": {
+      "options": [
+        "Preserves total unit area for every PDF",
+        "Changes total area"
+      ],
+      "items": [
+        "Double height at fixed width",
+        "Translate the curve horizontally",
+        "Average two valid densities",
+        "Double width at fixed height"
+      ]
+    },
+    "answer": [
+      "Changes total area",
+      "Preserves total unit area for every PDF",
+      "Preserves total unit area for every PDF",
+      "Changes total area"
+    ],
+    "explanation": "A density integrates to one. Translation and averaging preserve this area while stretching just one axis changes it.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12336,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why does changing from minutes to seconds shrink density heights for the same wait?",
+    "payload": {},
+    "answer": [
+      "Horizontal distances expand sixtyfold. Heights shrink sixtyfold so interval probabilities stay fixed."
+    ],
+    "explanation": "Horizontal distances expand sixtyfold. Heights shrink sixtyfold so interval probabilities stay fixed.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Horizontal distances expand sixtyfold",
+        "Heights shrink sixtyfold so interval probabilities stay fixed"
+      ],
+      "concepts": [
+        "Density scale",
+        "Heights shrink sixtyfold so interval probabilities stay fixed"
+      ],
+      "misconceptions": [
+        "Leaving density units unchanged"
+      ],
+      "example_feedback": "A complete response also explains why. Heights shrink sixtyfold so interval probabilities stay fixed."
+    }
+  },
+  {
+    "id": 12337,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A sharply concentrated PDF reaches 12. What checks establish validity?",
+    "payload": {},
+    "answer": [
+      "Verify nonnegativity everywhere. Verify total integrated area equals one."
+    ],
+    "explanation": "Verify nonnegativity everywhere. Verify total integrated area equals one.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Verify nonnegativity everywhere",
+        "Verify total integrated area equals one"
+      ],
+      "concepts": [
+        "Density scale",
+        "Verify total integrated area equals one"
+      ],
+      "misconceptions": [
+        "Rejecting a peak above one"
+      ],
+      "example_feedback": "A complete response also explains why. Verify total integrated area equals one."
+    }
+  },
+  {
+    "id": 12338,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How could you approximate a probability under a smooth density using narrow strips?",
+    "payload": {},
+    "answer": [
+      "Multiply each representative height by strip width. Sum those areas over the interval."
+    ],
+    "explanation": "Multiply each representative height by strip width. Sum those areas over the interval.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Multiply each representative height by strip width",
+        "Sum those areas over the interval"
+      ],
+      "concepts": [
+        "Integration",
+        "Sum those areas over the interval"
+      ],
+      "misconceptions": [
+        "Summing heights without widths"
+      ],
+      "example_feedback": "A complete response also explains why. Sum those areas over the interval."
+    }
+  },
+  {
+    "id": 12339,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A density is triangular from 0 to 2 with peak one at 1. Explain the mass below 1.",
+    "payload": {},
+    "answer": [
+      "It is one half. The left triangle has base and height one."
+    ],
+    "explanation": "It is one half. The left triangle has base and height one.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It is one half",
+        "The left triangle has base and height one"
+      ],
+      "concepts": [
+        "Integration",
+        "The left triangle has base and height one"
+      ],
+      "misconceptions": [
+        "Reading the peak as the probability"
+      ],
+      "example_feedback": "A complete response also explains why. The left triangle has base and height one."
+    }
+  },
+  {
+    "id": 12340,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What information does the steepest part of a differentiable CDF convey?",
+    "payload": {},
+    "answer": [
+      "Density is greatest there. Cumulative mass grows fastest per unit distance."
+    ],
+    "explanation": "Density is greatest there. Cumulative mass grows fastest per unit distance.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Density is greatest there",
+        "Cumulative mass grows fastest per unit distance"
+      ],
+      "concepts": [
+        "CDF connection",
+        "Cumulative mass grows fastest per unit distance"
+      ],
+      "misconceptions": [
+        "Equating steepness with largest cumulative value"
+      ],
+      "example_feedback": "A complete response also explains why. Cumulative mass grows fastest per unit distance."
+    }
+  },
+  {
+    "id": 12341,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A valid CDF flattens near one in its right tail. Interpret the remaining chance beyond a cutoff there.",
+    "payload": {},
+    "answer": [
+      "The survival probability is one minus the CDF. Little mass remains above that cutoff."
+    ],
+    "explanation": "The survival probability is one minus the CDF. Little mass remains above that cutoff.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The survival probability is one minus the CDF",
+        "Little mass remains above that cutoff"
+      ],
+      "concepts": [
+        "CDF connection",
+        "Little mass remains above that cutoff"
+      ],
+      "misconceptions": [
+        "Using the density height as tail probability"
+      ],
+      "example_feedback": "A complete response also explains why. Little mass remains above that cutoff."
+    }
+  },
+  {
+    "id": 12342,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two candidate models assign different positive densities to one observed reading. What can you compare?",
+    "payload": {},
+    "answer": [
+      "Compare relative likelihoods for that observation on the same scale. Neither height is the probability of that exact continuous value."
+    ],
+    "explanation": "Compare relative likelihoods for that observation on the same scale. Neither height is the probability of that exact continuous value.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Compare relative likelihoods for that observation on the same scale",
+        "Neither height is the probability of that exact continuous value"
+      ],
+      "concepts": [
+        "Likelihood",
+        "Neither height is the probability of that exact continuous value"
+      ],
+      "misconceptions": [
+        "Reading a larger density as posterior certainty"
+      ],
+      "example_feedback": "A complete response also explains why. Neither height is the probability of that exact continuous value."
+    }
+  },
+  {
+    "id": 12343,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How would independent readings contribute to a joint density under one model?",
+    "payload": {},
+    "answer": [
+      "Multiply their individual densities. Independence permits factorization on the common model."
+    ],
+    "explanation": "Multiply their individual densities. Independence permits factorization on the common model.",
+    "concept": "Likelihood",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Multiply their individual densities",
+        "Independence permits factorization on the common model"
+      ],
+      "concepts": [
+        "Likelihood",
+        "Independence permits factorization on the common model"
+      ],
+      "misconceptions": [
+        "Adding densities as disjoint outcomes"
+      ],
+      "example_feedback": "A complete response also explains why. Independence permits factorization on the common model."
+    }
+  },
+  {
+    "id": 12344,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "An engineer wants the probability of a tolerance violation on either side of a spec. Describe the integral.",
+    "payload": {},
+    "answer": [
+      "Integrate each tail outside the limits. Add the disjoint areas or subtract the central area from one."
+    ],
+    "explanation": "Integrate each tail outside the limits. Add the disjoint areas or subtract the central area from one.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Integrate each tail outside the limits",
+        "Add the disjoint areas or subtract the central area from one"
+      ],
+      "concepts": [
+        "Modeling uncertainty",
+        "Add the disjoint areas or subtract the central area from one"
+      ],
+      "misconceptions": [
+        "Integrating only the upper tail"
+      ],
+      "example_feedback": "A complete response also explains why. Add the disjoint areas or subtract the central area from one."
+    }
+  },
+  {
+    "id": 12345,
+    "skill": "1.2.3",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why can two sensors with equal mean errors have different reliability within a fixed tolerance?",
+    "payload": {},
+    "answer": [
+      "Their spreads or tail shapes may differ. Reliability depends on enclosed probability across the tolerance band."
+    ],
+    "explanation": "Their spreads or tail shapes may differ. Reliability depends on enclosed probability across the tolerance band.",
+    "concept": "Modeling uncertainty",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Their spreads or tail shapes may differ",
+        "Reliability depends on enclosed probability across the tolerance band"
+      ],
+      "concepts": [
+        "Modeling uncertainty",
+        "Reliability depends on enclosed probability across the tolerance band"
+      ],
+      "misconceptions": [
+        "Ranking only by mean"
+      ],
+      "example_feedback": "A complete response also explains why. Reliability depends on enclosed probability across the tolerance band."
+    }
+  },
+  {
+    "id": 12346,
+    "skill": "1.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A valid PDF has total area ___.",
+    "payload": {},
+    "answer": [
+      "1"
+    ],
+    "explanation": "The full support accounts for every possible outcome.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12347,
+    "skill": "1.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Uniform(0,.5) gives what probability to [.1,.3]?",
+    "payload": {},
+    "answer": [
+      "0.4"
+    ],
+    "explanation": "The height is two and the width is .2.",
+    "concept": "Integration",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12348,
+    "skill": "1.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A density is .25 throughout its single rectangular support. Enter the support width.",
+    "payload": {},
+    "answer": [
+      "4"
+    ],
+    "explanation": "Unit area requires width 1/.25.",
+    "concept": "Density scale",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12349,
+    "skill": "1.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A service meets a deadline 97% of the time. Enter the right-tail probability as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.03"
+    ],
+    "explanation": "Time beyond the deadline occupies the complementary area.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12350,
+    "skill": "1.2.3",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A smooth CDF has slope .6 at x. Enter the corresponding density.",
+    "payload": {},
+    "answer": [
+      "0.6"
+    ],
+    "explanation": "Differentiate the cumulative function at x.",
+    "concept": "CDF connection",
+    "reference": "learn/1.2.3",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

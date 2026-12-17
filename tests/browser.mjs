@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { randomBytes } from "node:crypto";
 import { spawn, execFileSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, rmSync } from "node:fs";
+import { readFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { chromium } from "playwright";
 
@@ -92,7 +92,7 @@ try {
     );
     if (shots)
       await page.screenshot({
-        path: `screenshots/${name}.png`,
+        path: `screenshots/after/${name}.png`,
         animations: "disabled",
       });
   }
@@ -101,7 +101,9 @@ try {
     .locator('script[type="module"][src]')
     .getAttribute("src");
   assert.ok(moduleScript);
-  const moduleResponse = await page.request.get(new URL(moduleScript, url).href);
+  const moduleResponse = await page.request.get(
+    new URL(moduleScript, url).href,
+  );
   assert.equal(moduleResponse.status(), 200);
   assert.match(moduleResponse.headers()["content-type"], /^text\/javascript\b/);
   await page.getByRole("button", { name: "Sign up" }).click();
@@ -214,7 +216,7 @@ try {
   await mobile.goto(url);
   if (shots)
     await mobile.screenshot({
-      path: "screenshots/06-mobile-login.png",
+      path: "screenshots/after/06-mobile-login.png",
       animations: "disabled",
     });
   await signIn(mobile);
@@ -232,14 +234,14 @@ try {
   );
   if (shots)
     await mobile.screenshot({
-      path: "screenshots/07-mobile-lesson.png",
+      path: "screenshots/after/07-mobile-lesson.png",
       animations: "disabled",
     });
   await mobile.getByRole("link", { name: "Interactive lab" }).click();
   await mobile.locator(".lab").scrollIntoViewIfNeeded();
   if (shots)
     await mobile.screenshot({
-      path: "screenshots/08-mobile-lab.png",
+      path: "screenshots/after/08-mobile-lab.png",
       animations: "disabled",
     });
   await page.reload();
@@ -293,6 +295,135 @@ try {
   await mobile.goto(url + "?reset-check=1");
   await mobile.getByRole("button", { name: "Enter the Adda" }).waitFor();
   await signIn(mobile, "qa-second", password + " reset");
+  const button = (name, p = page) =>
+    p.getByRole("button", { name, exact: true });
+  await button("Tests").click();
+  await page.selectOption("[name=level]", "skill");
+  await page.selectOption("[name=scope]", "3.2.1");
+  await page.selectOption("[name=size]", "10");
+  await capture("09-setup");
+  await button("Start test").click();
+  const bank = JSON.parse(readFileSync("questions/3.2.1.json", "utf8"));
+  const formats = new Set();
+  let total = 0;
+  const saved = () =>
+    page.locator(".test-status").filter({ hasText: "Saved" }).waitFor();
+  for (let i = 1; i <= 10; i++) {
+    await page.getByText("Question " + i + " of 10", { exact: true }).waitFor();
+    const prompt = await page.locator(".testing h2").innerText();
+    const { format, answer, payload } = bank.find((x) => x.prompt === prompt);
+    formats.add(format);
+    if (payload.plot) {
+      await page.locator(".testing .plot svg").waitFor();
+      await capture("13-graph");
+    }
+    if (format !== "subjective") total++;
+    if (format === "single_select")
+      await page.getByLabel(answer, { exact: true }).check();
+    if (format === "multiple_select")
+      for (const text of answer)
+        await page.getByLabel(text, { exact: true }).check();
+    if (format === "subjective")
+      await page
+        .locator("fieldset textarea")
+        .fill("My independent interpretation");
+    if (format === "fill_blank")
+      await page.locator("fieldset input").fill(answer[0]);
+    if (payload.items) {
+      for (const [j, text] of payload.items.entries()) {
+        const control = page.locator(".association select").nth(j);
+        if (format === "drag_drop" && j === 0) {
+          await page
+            .locator("[draggable=true]")
+            .first()
+            .dragTo(
+              page
+                .locator(".destinations button")
+                .filter({ hasText: answer[0] })
+                .first(),
+            );
+          assert.equal(await control.inputValue(), answer[0]);
+        } else await control.selectOption({ label: answer[j] });
+      }
+      if (format === "drag_drop") {
+        await page.evaluate(() => scrollTo(0, 0));
+        await capture("10-drag");
+        await page.setViewportSize({ width: 390, height: 844 });
+        await page.locator("[draggable=true]").first().click();
+        await page
+          .locator(".destinations button")
+          .filter({ hasText: answer[0] })
+          .first()
+          .click();
+        await page.locator("fieldset").scrollIntoViewIfNeeded();
+        await capture("11-mobile-sort");
+        await page.setViewportSize({ width: 1366, height: 768 });
+      }
+    }
+    if (i === 1) {
+      await button("Mark for review").click();
+      await saved();
+      await page.reload();
+      await button("Remove flag").waitFor();
+      assert.equal(
+        await page
+          .locator("progress[aria-label='Questions answered']")
+          .getAttribute("value"),
+        "1",
+      );
+    }
+    await button("Check and lock answer").click();
+    await page.locator(".solution").waitFor();
+    if (format === "subjective")
+      await page.getByText(/Self-review · 2 marks/).waitFor();
+    else
+      assert.equal(
+        await page.locator(".solution strong").innerText(),
+        "Correct answer",
+      );
+    if (i < 10) await button("Next").click();
+  }
+  assert.equal(formats.size, 6);
+  async function submit(p) {
+    await button("Submit test", p).click();
+    await button("Confirm submission", p).click();
+    await p.getByText("Objective score", { exact: true }).waitFor();
+  }
+  await submit(page);
+  await page
+    .getByRole("heading", { name: total + " / " + total, exact: true })
+    .waitFor();
+  await page.evaluate(() => scrollTo(0, 0));
+  await capture("12-results");
+  await page.goto(url + "#progress");
+  await page.locator(".history button").first().click();
+  await page.getByText("Objective score", { exact: true }).waitFor();
+  for (const level of ["subdomain", "domain"]) {
+    await mobile.goto(url + "#test");
+    await mobile.selectOption("[name=level]", level);
+    await mobile.selectOption(
+      "[name=mode]",
+      level === "domain" ? "revision" : "adaptive",
+    );
+    await mobile.selectOption("[name=feedback]", "exam");
+    await mobile.uncheck("[name=subjective]");
+    await button("Start test", mobile).click();
+    await mobile.getByText("Question 1 of 5").waitFor();
+    assert.equal(await mobile.locator(".solution").count(), 0);
+    await button("Skip", mobile).click();
+    await mobile.getByText("Question 2 of 5").waitFor();
+    await button("Previous", mobile).click();
+    await submit(mobile);
+    await mobile.getByText(/5 unanswered/).waitFor();
+    assert.ok(
+      await mobile.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth + 1,
+      ),
+    );
+  }
+  console.log(
+    "Assessment UI passed all six formats, three levels, saved answers, marking and history.",
+  );
   assert.deepEqual(errors, []);
   console.log(
     "Browser QA passed: 20 bilingual skills, responsive layouts, login/logout, history-backed progress, notes, bookmarks, reset and deactivation.",

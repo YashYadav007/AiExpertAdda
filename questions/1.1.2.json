@@ -1,0 +1,1224 @@
+[
+  {
+    "id": 11201,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A factory estimates a 2% defect rate before running a scanner. Which Bayesian quantity is 2%?",
+    "payload": {
+      "options": [
+        "Posterior",
+        "Evidence probability",
+        "Likelihood of a flag",
+        "Prior"
+      ]
+    },
+    "answer": "Prior",
+    "explanation": "The estimate precedes the new scanner evidence.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11202,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "95% of defective parts trigger a flag. Which input does this supply for updating defect risk?",
+    "payload": {
+      "options": [
+        "Likelihood of a flag under defect",
+        "Probability of defect after a flag",
+        "Marginal flag rate"
+      ]
+    },
+    "answer": "Likelihood of a flag under defect",
+    "explanation": "The denominator contains known defective parts, fixing the hypothesis.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11203,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A filter catches 80% of spam. What else sets the chance a flagged message is spam?",
+    "payload": {
+      "options": [
+        "Only the number of messages tested",
+        "Spam prevalence and the false-alarm rate"
+      ]
+    },
+    "answer": "Spam prevalence and the false-alarm rate",
+    "explanation": "The denominator combines flags from spam and legitimate mail.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11204,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A rare fault affects 1 in 100 units. All faults trigger alerts and 1 in 11 good units also alerts. Among 100 expected units, what share of alerts are faults?",
+    "payload": {
+      "options": [
+        "50%",
+        "9%",
+        "1%",
+        "10%"
+      ]
+    },
+    "answer": "10%",
+    "explanation": "One real alert competes with nine false alerts, making ten alerts in total.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11205,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A clinic moves an unchanged informative test to a higher prevalence group. Both likelihoods are positive. What happens to positive predictive value?",
+    "payload": {
+      "options": [
+        "It falls as positive tests become more frequent",
+        "It stays fixed with sensitivity",
+        "It rises"
+      ]
+    },
+    "answer": "It rises",
+    "explanation": "More prior weight on true cases increases their share among positive results.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11206,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A test has 99% specificity. Which number multiplies the healthy population to find expected false alerts?",
+    "payload": {
+      "options": [
+        ".99",
+        ".0199",
+        ".5",
+        ".01"
+      ]
+    },
+    "answer": ".01",
+    "explanation": "Specificity counts correct negatives. Its complement counts alerts on healthy cases.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11207,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two equally productive lines have fault rates 1% and 4%. A part is faulty. Chance it came from line two?",
+    "payload": {
+      "options": [
+        "20%",
+        "4%",
+        "50%",
+        "80%"
+      ]
+    },
+    "answer": "80%",
+    "explanation": "Equal prior weights cancel, leaving 4 divided by 1 plus 4.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11208,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A signal occurs 30% of the time under either hypothesis. How should odds change?",
+    "payload": {
+      "options": [
+        "Move to even odds",
+        "Keep prior odds",
+        "Multiply prior odds by .3"
+      ]
+    },
+    "answer": "Keep prior odds",
+    "explanation": "The two likelihoods cancel. Equal likelihoods preserve any original imbalance.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11209,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A log message occurs only under fault A, which has positive prior and positive message likelihood. After the message, what is P(A)?",
+    "payload": {
+      "options": [
+        "1",
+        "The prior for A"
+      ]
+    },
+    "answer": "1",
+    "explanation": "All other hypotheses contribute zero to the observed evidence.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11210,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A team reports prior times likelihood as a posterior. What is missing?",
+    "payload": {
+      "options": [
+        "Multiplication by specificity",
+        "Division by the total evidence probability",
+        "Division by the prior alone"
+      ]
+    },
+    "answer": "Division by the total evidence probability",
+    "explanation": "The product is a joint probability. Normalization divides by all paths to the evidence.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11211,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Three suppliers cover every order. Which construction gives the denominator after a failed inspection?",
+    "payload": {
+      "options": [
+        "Sum of share times failure rate over suppliers",
+        "Product of the three weighted rates",
+        "Sum of the three failure rates"
+      ]
+    },
+    "answer": "Sum of share times failure rate over suppliers",
+    "explanation": "Every failure path carries its own supplier share before addition.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11212,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A model assigns zero total probability to an observed code. Can ordinary discrete Bayes update on it?",
+    "payload": {
+      "options": [
+        "Yes, return the prior",
+        "No, revisit the model"
+      ]
+    },
+    "answer": "No, revisit the model",
+    "explanation": "A zero evidence denominator makes the update undefined.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11213,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An OCR model sees a second independent observation conditional on the class. Which belief starts the second update?",
+    "payload": {
+      "options": [
+        "First posterior",
+        "Original prior alone",
+        "Second observation likelihood alone"
+      ]
+    },
+    "answer": "First posterior",
+    "explanation": "The first posterior incorporates earlier evidence and can serve as the next prior.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11214,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A classifier multiplies likelihoods for duplicated copies of one feature. Which assumption is at risk?",
+    "payload": {
+      "options": [
+        "Equal class prevalence",
+        "Constant loss per error",
+        "Conditional independence within class"
+      ]
+    },
+    "answer": "Conditional independence within class",
+    "explanation": "Exact copies generally share information even once class is fixed.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11215,
+    "skill": "1.1.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two teams see the same posterior risk but face different review costs. Must their decisions coincide?",
+    "payload": {
+      "options": [
+        "Equal risk forces identical actions",
+        "Different choices can be rational"
+      ]
+    },
+    "answer": "Different choices can be rational",
+    "explanation": "Bayesian decisions can combine posterior risk with the losses of each action.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11216,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What is needed to update a nonzero prior after an alert using a binary model?",
+    "payload": {
+      "options": [
+        "Alert probability under its complement",
+        "Unconditional probability of a correct decision in place of both likelihoods",
+        "Alert probability under the target",
+        "The posterior as an additional input"
+      ]
+    },
+    "answer": [
+      "Alert probability under the target",
+      "Alert probability under its complement"
+    ],
+    "explanation": "The two likelihoods weight the prior masses and supply the normalizer.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11217,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What distinguishes a prior estimate from a posterior estimate?",
+    "payload": {
+      "options": [
+        "It must equal one half",
+        "It can reflect earlier observations",
+        "It precedes the current evidence"
+      ]
+    },
+    "answer": [
+      "It precedes the current evidence",
+      "It can reflect earlier observations"
+    ],
+    "explanation": "Prior knowledge can include historical experience before the new signal.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11218,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A rare defect generates many false alarms despite good sensitivity. Which changes can raise precision at fixed positive sensitivity?",
+    "payload": {
+      "options": [
+        "Better specificity",
+        "Higher false positive rate",
+        "Greater defect prevalence with other rates fixed"
+      ]
+    },
+    "answer": [
+      "Better specificity",
+      "Greater defect prevalence with other rates fixed"
+    ],
+    "explanation": "Fewer false alarms or more genuine cases increase the true fraction among alerts.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11219,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A detector has sensitivity .8 and specificity .9. Which rates follow?",
+    "payload": {
+      "options": [
+        "Miss rate .2",
+        "Prevalence .1",
+        "Positive predictive value .8 necessarily",
+        "False alarm rate .1"
+      ]
+    },
+    "answer": [
+      "Miss rate .2",
+      "False alarm rate .1"
+    ],
+    "explanation": "Complements are within the true class. Predictive value also depends on prevalence.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11220,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When does an observation leave an interior prior unchanged?",
+    "payload": {
+      "options": [
+        "Both hypotheses assign it probability .2",
+        "The signal is certain under either hypothesis",
+        "Only the alternative can produce it"
+      ]
+    },
+    "answer": [
+      "Both hypotheses assign it probability .2",
+      "The signal is certain under either hypothesis"
+    ],
+    "explanation": "Equal positive likelihoods cancel in the update.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11221,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "With equal source shares and defect rates .03 and .06, which conclusions hold?",
+    "payload": {
+      "options": [
+        "The second source accounts for two thirds of defects",
+        "One third of defects come from the first source",
+        "The posterior for the second source equals .06",
+        "Total defect chance is .045"
+      ]
+    },
+    "answer": [
+      "The second source accounts for two thirds of defects",
+      "Total defect chance is .045",
+      "One third of defects come from the first source"
+    ],
+    "explanation": "The two paths have weights .015 and .03. Divide the second by their sum.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11222,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which expressions give the evidence probability for hypotheses H and its complement?",
+    "payload": {
+      "options": [
+        "Prior-weighted average of the likelihoods",
+        "Product of the two likelihoods",
+        "Unweighted sum of class likelihoods",
+        "Sum of both evidence joint paths"
+      ]
+    },
+    "answer": [
+      "Sum of both evidence joint paths",
+      "Prior-weighted average of the likelihoods"
+    ],
+    "explanation": "The mutually exclusive paths add and each path already includes its prior.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11223,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which checks should follow a zero Bayes denominator?",
+    "payload": {
+      "options": [
+        "Check for impossible conditioning events",
+        "Divide by one and continue",
+        "Inspect whether the model excluded the observation"
+      ]
+    },
+    "answer": [
+      "Inspect whether the model excluded the observation",
+      "Check for impossible conditioning events"
+    ],
+    "explanation": "Zero total evidence mass leaves the ordinary ratio undefined.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11224,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "How can repeated evidence be mishandled?",
+    "payload": {
+      "options": [
+        "Ignoring dependence within a class",
+        "Counting a duplicated signal twice",
+        "Updating the prior with genuinely new evidence"
+      ]
+    },
+    "answer": [
+      "Counting a duplicated signal twice",
+      "Ignoring dependence within a class"
+    ],
+    "explanation": "Correlated features can carry redundant information and inflate apparent support.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11225,
+    "skill": "1.1.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which inputs help turn posterior risk into a review decision?",
+    "payload": {
+      "options": [
+        "Cost of an unnecessary review",
+        "A guarantee that the most likely class minimizes every cost",
+        "Loss from a missed fault"
+      ]
+    },
+    "answer": [
+      "Cost of an unnecessary review",
+      "Loss from a missed fault"
+    ],
+    "explanation": "The decision depends on the losses weighted by posterior probabilities.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11226,
+    "skill": "1.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Inspection inputs.",
+    "payload": {
+      "options": [
+        "Sensitivity",
+        "Prior",
+        "Posterior"
+      ],
+      "items": [
+        "Before inspection",
+        "Alert among defects",
+        "Defect among alerts"
+      ]
+    },
+    "answer": [
+      "Prior",
+      "Sensitivity",
+      "Posterior"
+    ],
+    "explanation": "The prior describes risk before seeing a flag. Sensitivity uses actual defects and specificity uses actual good units.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11227,
+    "skill": "1.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Prevalence changes.",
+    "payload": {
+      "options": [
+        "Lower flag credibility at fixed positive rates",
+        "All flags genuine",
+        "All flags false"
+      ],
+      "items": [
+        "Rarer faults",
+        "No false alarms and some hits",
+        "No hits but some false alarms"
+      ]
+    },
+    "answer": [
+      "Lower flag credibility at fixed positive rates",
+      "All flags genuine",
+      "All flags false"
+    ],
+    "explanation": "Credibility is the true-alert share among all alerts. False alarms contribute to the denominator alone.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11228,
+    "skill": "1.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Evidence strength.",
+    "payload": {
+      "options": [
+        "No change in odds",
+        "Higher odds for A",
+        "Posterior A is zero"
+      ],
+      "items": [
+        "Equal likelihoods",
+        "Evidence favors A",
+        "Impossible under A alone"
+      ]
+    },
+    "answer": [
+      "No change in odds",
+      "Higher odds for A",
+      "Posterior A is zero"
+    ],
+    "explanation": "Posterior odds are prior odds multiplied by the likelihood ratio. With equal priors compare the two likelihoods directly.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11229,
+    "skill": "1.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Bayes arithmetic.",
+    "payload": {
+      "options": [
+        "Posterior share",
+        "Joint path mass",
+        "Evidence mass"
+      ],
+      "items": [
+        "Prior × likelihood",
+        "Sum across paths",
+        "Path divided by total"
+      ]
+    },
+    "answer": [
+      "Joint path mass",
+      "Evidence mass",
+      "Posterior share"
+    ],
+    "explanation": "The desired joint path goes on top. All paths consistent with the evidence, including that one, supply the normalizer.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11230,
+    "skill": "1.1.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Classifier design.",
+    "payload": {
+      "options": [
+        "Prior for next independent update",
+        "Naive Bayes assumption",
+        "Decision input"
+      ],
+      "items": [
+        "Feature independence given class",
+        "Earlier posterior",
+        "Loss per mistake"
+      ]
+    },
+    "answer": [
+      "Naive Bayes assumption",
+      "Prior for next independent update",
+      "Decision input"
+    ],
+    "explanation": "A model specifies class frequencies and conditional feature probabilities in advance. Observed features update beliefs which then inform decisions.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11231,
+    "skill": "1.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort detector quantities by their denominator.",
+    "payload": {
+      "options": [
+        "All good items",
+        "All defective items"
+      ],
+      "items": [
+        "Sensitivity",
+        "False alarm rate",
+        "Miss fraction",
+        "Specificity"
+      ]
+    },
+    "answer": [
+      "All defective items",
+      "All good items",
+      "All defective items",
+      "All good items"
+    ],
+    "explanation": "The prior describes risk before seeing a flag. Sensitivity uses actual defects and specificity uses actual good units.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11232,
+    "skill": "1.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort flagged products by contribution to posterior defect probability.",
+    "payload": {
+      "options": [
+        "Numerator and denominator",
+        "Denominator only"
+      ],
+      "items": [
+        "Good flagged batch A",
+        "Good flagged batch B",
+        "Faulty flagged batch A",
+        "Faulty flagged batch B"
+      ]
+    },
+    "answer": [
+      "Denominator only",
+      "Denominator only",
+      "Numerator and denominator",
+      "Numerator and denominator"
+    ],
+    "explanation": "Credibility is the true-alert share among all alerts. False alarms contribute to the denominator alone.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11233,
+    "skill": "1.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "For equal positive priors, sort likelihood pairs (under A, under B).",
+    "payload": {
+      "options": [
+        "Favors B",
+        "Favors A"
+      ],
+      "items": [
+        "(.6, .9)",
+        "(.8, .3)",
+        "(.2, .7)",
+        "(.4, .1)"
+      ]
+    },
+    "answer": [
+      "Favors B",
+      "Favors A",
+      "Favors B",
+      "Favors A"
+    ],
+    "explanation": "Posterior odds are prior odds multiplied by the likelihood ratio. With equal priors compare the two likelihoods directly.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11234,
+    "skill": "1.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort terms for P(rain given wet road).",
+    "payload": {
+      "options": [
+        "Only adds to denominator",
+        "Appears in numerator"
+      ],
+      "items": [
+        "Rain with wet concrete",
+        "Dry weather with wet concrete",
+        "Rain with wet asphalt",
+        "Dry weather with wet asphalt"
+      ]
+    },
+    "answer": [
+      "Appears in numerator",
+      "Only adds to denominator",
+      "Appears in numerator",
+      "Only adds to denominator"
+    ],
+    "explanation": "The desired joint path goes on top. All paths consistent with the evidence, including that one, supply the normalizer.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11235,
+    "skill": "1.1.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify statements about a spam filter.",
+    "payload": {
+      "options": [
+        "Inference after reading it",
+        "Model input before reading this message"
+      ],
+      "items": [
+        "Historical spam share",
+        "Updated spam probability",
+        "Likelihood of a token given spam",
+        "Expected loss under the updated belief"
+      ]
+    },
+    "answer": [
+      "Model input before reading this message",
+      "Inference after reading it",
+      "Model input before reading this message",
+      "Inference after reading it"
+    ],
+    "explanation": "A model specifies class frequencies and conditional feature probabilities in advance. Observed features update beliefs which then inform decisions.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11236,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Design a Bayesian update for detecting an outage from a pager alert.",
+    "payload": {},
+    "answer": [
+      "Start with the outage frequency before seeing the alert. Weight outage and normal states by their alert probabilities and normalize."
+    ],
+    "explanation": "Start with the outage frequency before seeing the alert. Weight outage and normal states by their alert probabilities and normalize.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Start with the outage frequency before seeing the alert",
+        "Weight outage and normal states by their alert probabilities and normalize"
+      ],
+      "concepts": [
+        "Prior and likelihood",
+        "Weight outage and normal states by their alert probabilities and normalize"
+      ],
+      "misconceptions": [
+        "Using alert frequency as the prior for outages"
+      ],
+      "example_feedback": "A complete response also explains why. Weight outage and normal states by their alert probabilities and normalize."
+    }
+  },
+  {
+    "id": 11237,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two classifiers give the same likelihood ratio for a message. Why can different inboxes yield different spam estimates?",
+    "payload": {},
+    "answer": [
+      "The inboxes may have different prior odds. The same evidence multiplier then yields different posterior odds."
+    ],
+    "explanation": "The inboxes may have different prior odds. The same evidence multiplier then yields different posterior odds.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The inboxes may have different prior odds",
+        "The same evidence multiplier then yields different posterior odds"
+      ],
+      "concepts": [
+        "Prior and likelihood",
+        "The same evidence multiplier then yields different posterior odds"
+      ],
+      "misconceptions": [
+        "Treating likelihood ratio as posterior"
+      ],
+      "example_feedback": "A complete response also explains why. The same evidence multiplier then yields different posterior odds."
+    }
+  },
+  {
+    "id": 11238,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "An accurate rare-disease screen produces many false alarms. Explain without blaming the lab.",
+    "payload": {},
+    "answer": [
+      "Healthy people greatly outnumber patients. Even a small false-positive rate can generate many alerts."
+    ],
+    "explanation": "Healthy people greatly outnumber patients. Even a small false-positive rate can generate many alerts.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Healthy people greatly outnumber patients",
+        "Even a small false-positive rate can generate many alerts"
+      ],
+      "concepts": [
+        "Base rates",
+        "Even a small false-positive rate can generate many alerts"
+      ],
+      "misconceptions": [
+        "Equating specificity with precision"
+      ],
+      "example_feedback": "A complete response also explains why. Even a small false-positive rate can generate many alerts."
+    }
+  },
+  {
+    "id": 11239,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A pilot oversamples fraudulent invoices. Why might its observed alert precision mislead production?",
+    "payload": {},
+    "answer": [
+      "The pilot fraud prior is inflated. Production alerts can contain a smaller true-positive share at unchanged class rates."
+    ],
+    "explanation": "The pilot fraud prior is inflated. Production alerts can contain a smaller true-positive share at unchanged class rates.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The pilot fraud prior is inflated",
+        "Production alerts can contain a smaller true-positive share at unchanged class rates"
+      ],
+      "concepts": [
+        "Base rates",
+        "Production alerts can contain a smaller true-positive share at unchanged class rates"
+      ],
+      "misconceptions": [
+        "Assuming precision transfers unchanged"
+      ],
+      "example_feedback": "A complete response also explains why. Production alerts can contain a smaller true-positive share at unchanged class rates."
+    }
+  },
+  {
+    "id": 11240,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A device reports the same alarm probability with and without a fault. What does an alarm tell you if alarms occur?",
+    "payload": {},
+    "answer": [
+      "The posterior equals the prior. The alarm weights both states equally."
+    ],
+    "explanation": "The posterior equals the prior. The alarm weights both states equally.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The posterior equals the prior",
+        "The alarm weights both states equally"
+      ],
+      "concepts": [
+        "Evidence",
+        "The alarm weights both states equally"
+      ],
+      "misconceptions": [
+        "Assuming every alarm raises risk"
+      ],
+      "example_feedback": "A complete response also explains why. The alarm weights both states equally."
+    }
+  },
+  {
+    "id": 11241,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A sensor never alarms on healthy machines. Interpret an alarm under this idealized model when alerts have positive probability.",
+    "payload": {},
+    "answer": [
+      "Fault probability becomes one. Healthy machines contribute zero alert mass."
+    ],
+    "explanation": "Fault probability becomes one. Healthy machines contribute zero alert mass.",
+    "concept": "Evidence",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Fault probability becomes one",
+        "Healthy machines contribute zero alert mass"
+      ],
+      "concepts": [
+        "Evidence",
+        "Healthy machines contribute zero alert mass"
+      ],
+      "misconceptions": [
+        "Confusing no false alarms with no misses"
+      ],
+      "example_feedback": "A complete response also explains why. Healthy machines contribute zero alert mass."
+    }
+  },
+  {
+    "id": 11242,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain the denominator when diagnosing a defect from a failed inspection.",
+    "payload": {},
+    "answer": [
+      "It is the overall chance of a failed inspection. Add true failures and false alarms weighted by their group shares."
+    ],
+    "explanation": "It is the overall chance of a failed inspection. Add true failures and false alarms weighted by their group shares.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "It is the overall chance of a failed inspection",
+        "Add true failures and false alarms weighted by their group shares"
+      ],
+      "concepts": [
+        "Normalization",
+        "Add true failures and false alarms weighted by their group shares"
+      ],
+      "misconceptions": [
+        "Including only defective units"
+      ],
+      "example_feedback": "A complete response also explains why. Add true failures and false alarms weighted by their group shares."
+    }
+  },
+  {
+    "id": 11243,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why can two unnormalized class scores sum to less than one when scoring a word?",
+    "payload": {},
+    "answer": [
+      "They represent joint masses of class and word. Their sum is word probability and divides each score to obtain class probabilities."
+    ],
+    "explanation": "They represent joint masses of class and word. Their sum is word probability and divides each score to obtain class probabilities.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "They represent joint masses of class and word",
+        "Their sum is word probability and divides each score to obtain class probabilities"
+      ],
+      "concepts": [
+        "Normalization",
+        "Their sum is word probability and divides each score to obtain class probabilities"
+      ],
+      "misconceptions": [
+        "Reading joint masses as posteriors"
+      ],
+      "example_feedback": "A complete response also explains why. Their sum is word probability and divides each score to obtain class probabilities."
+    }
+  },
+  {
+    "id": 11244,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A repeated warning is an exact copy of yesterday’s. Should it multiply the evidence again?",
+    "payload": {},
+    "answer": [
+      "No additional information is supplied. The duplicate is certain given the original in either state."
+    ],
+    "explanation": "No additional information is supplied. The duplicate is certain given the original in either state.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "No additional information is supplied",
+        "The duplicate is certain given the original in either state"
+      ],
+      "concepts": [
+        "Bayesian decisions",
+        "The duplicate is certain given the original in either state"
+      ],
+      "misconceptions": [
+        "Assuming independent warnings"
+      ],
+      "example_feedback": "A complete response also explains why. The duplicate is certain given the original in either state."
+    }
+  },
+  {
+    "id": 11245,
+    "skill": "1.1.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What would you re-estimate after deploying an unchanged medical screen in a higher-risk clinic?",
+    "payload": {},
+    "answer": [
+      "Update the disease prior. Recompute positive predictive value with the clinic’s prior and applicable test rates."
+    ],
+    "explanation": "Update the disease prior. Recompute positive predictive value with the clinic’s prior and applicable test rates.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Update the disease prior",
+        "Recompute positive predictive value with the clinic’s prior and applicable test rates"
+      ],
+      "concepts": [
+        "Bayesian decisions",
+        "Recompute positive predictive value with the clinic’s prior and applicable test rates"
+      ],
+      "misconceptions": [
+        "Keeping the old posterior by default"
+      ],
+      "example_feedback": "A complete response also explains why. Recompute positive predictive value with the clinic’s prior and applicable test rates."
+    }
+  },
+  {
+    "id": 11246,
+    "skill": "1.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Across a batch there are 18 true and 42 false alerts. Enter the posterior defect percentage.",
+    "payload": {},
+    "answer": [
+      "30",
+      "30%",
+      "30 %"
+    ],
+    "explanation": "Eighteen of sixty flagged items are defective.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11247,
+    "skill": "1.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "The probability of evidence is .2 and the joint event has probability .08. Enter the posterior as a decimal.",
+    "payload": {},
+    "answer": [
+      "0.4"
+    ],
+    "explanation": "Normalize .08 by .2.",
+    "concept": "Normalization",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11248,
+    "skill": "1.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "At 98% specificity, how many false flags are expected among 500 good products?",
+    "payload": {},
+    "answer": [
+      "10"
+    ],
+    "explanation": "Two percent of 500 equals ten.",
+    "concept": "Base rates",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11249,
+    "skill": "1.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "The updated probability after observing a signal is the ___.",
+    "payload": {},
+    "answer": [
+      "posterior"
+    ],
+    "explanation": "The posterior incorporates information from the likelihood and prior.",
+    "concept": "Bayesian decisions",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 11250,
+    "skill": "1.1.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "In 200 units at 5% prevalence and 80% sensitivity, how many true positives are expected?",
+    "payload": {},
+    "answer": [
+      "8"
+    ],
+    "explanation": "Ten affected units times .8 gives eight.",
+    "concept": "Prior and likelihood",
+    "reference": "learn/1.1.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

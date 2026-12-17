@@ -1,0 +1,1218 @@
+[
+  {
+    "id": 21101,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "One large contract dominates a list of small invoices. Which measure better describes a typical invoice?",
+    "payload": {
+      "options": [
+        "Median",
+        "Arithmetic mean"
+      ]
+    },
+    "answer": "Median",
+    "explanation": "The middle rank resists a single extreme invoice while the mean absorbs its full amount.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21102,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fair die has mean 3.5. What does this describe?",
+    "payload": {
+      "options": [
+        "A long-run average",
+        "The most frequent individual face"
+      ]
+    },
+    "answer": "A long-run average",
+    "explanation": "Expected value can fall between possible observations.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21103,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A file archive contains only format labels. Which statistic summarizes its most frequent format?",
+    "payload": {
+      "options": [
+        "Range",
+        "Median",
+        "Mode"
+      ]
+    },
+    "answer": "Mode",
+    "explanation": "Nominal labels support counting frequencies without a numerical ordering.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21104,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Two teams average 50, with scores 48–52 and 30–70 respectively, each consisting of both endpoints. Which has greater variance?",
+    "payload": {
+      "options": [
+        "They tie",
+        "The second"
+      ]
+    },
+    "answer": "The second",
+    "explanation": "Squared deviations from the common center are larger for the second pair.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21105,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why square deviations when measuring spread?",
+    "payload": {
+      "options": [
+        "To retain the direction of each deviation",
+        "To avoid positive and negative cancellation"
+      ]
+    },
+    "answer": "To avoid positive and negative cancellation",
+    "explanation": "Signed deviations sum to zero around the arithmetic mean. Squaring measures magnitude.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21106,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Latency is measured in ms. What units describe variance?",
+    "payload": {
+      "options": [
+        "ms per observation",
+        "ms²",
+        "ms"
+      ]
+    },
+    "answer": "ms²",
+    "explanation": "Each deviation is squared before averaging.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21107,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Five iid observations with estimated mean have squared deviations totaling 28. What is unbiased sample variance?",
+    "payload": {
+      "options": [
+        "5.6",
+        "7",
+        "28",
+        "√7"
+      ]
+    },
+    "answer": "7",
+    "explanation": "Estimating one mean leaves four degrees of freedom.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21108,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A data file covers every employee in the target company. Which divisor describes population variance?",
+    "payload": {
+      "options": [
+        "√N",
+        "N−1",
+        "N"
+      ]
+    },
+    "answer": "N",
+    "explanation": "The target is the complete listed population. Its mean is known from the file.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21109,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Does taking the square root of an unbiased variance estimate guarantee unbiased SD?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "A nonlinear transformation can introduce bias even when its input is unbiased.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21110,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A reporting system adds 10 to every reading. Which statistic stays fixed?",
+    "payload": {
+      "options": [
+        "Standard deviation",
+        "Median"
+      ]
+    },
+    "answer": "Standard deviation",
+    "explanation": "Distances from the shifted mean stay the same, while the middle shifts.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21111,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A sensor doubles each observation. Which variance change follows?",
+    "payload": {
+      "options": [
+        "Fourfold",
+        "Twofold",
+        "Unchanged"
+      ]
+    },
+    "answer": "Fourfold",
+    "explanation": "Each deviation doubles, so each squared deviation quadruples.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21112,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "All costs are multiplied by −3 in a signed ledger. How does SD change?",
+    "payload": {
+      "options": [
+        "Multiplies by three",
+        "Multiplies by nine",
+        "Multiplies by negative three"
+      ]
+    },
+    "answer": "Multiplies by three",
+    "explanation": "The square root of the variance scale factor nine is positive three.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21113,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Process A averages 100 with SD 10. B averages 20 with SD 4. Which is relatively more variable?",
+    "payload": {
+      "options": [
+        "A",
+        "B"
+      ]
+    },
+    "answer": "B",
+    "explanation": "The coefficients of variation are .10 and .20 respectively.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21114,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why avoid the coefficient of variation for a mean near zero?",
+    "payload": {
+      "options": [
+        "Variance becomes negative",
+        "The ratio becomes unstable"
+      ]
+    },
+    "answer": "The ratio becomes unstable",
+    "explanation": "Small denominator changes can produce very large ratio changes.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21115,
+    "skill": "2.1.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A report lists typical variation of individual response times. Which measure is in original units and captures that spread?",
+    "payload": {
+      "options": [
+        "Standard error of the mean",
+        "SD"
+      ]
+    },
+    "answer": "SD",
+    "explanation": "Standard error describes variation of repeated estimates. SD describes individuals.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21116,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A sample contains [1,2,2,3,12]. Which summaries equal two?",
+    "payload": {
+      "options": [
+        "Median",
+        "Range",
+        "Mean",
+        "Mode"
+      ]
+    },
+    "answer": [
+      "Median",
+      "Mode"
+    ],
+    "explanation": "The central position and most frequent value are both two. The total 20 gives mean four.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21117,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which statistics could describe a nominal product category?",
+    "payload": {
+      "options": [
+        "Most frequent category",
+        "Median of unordered labels",
+        "Proportion in a named category"
+      ]
+    },
+    "answer": [
+      "Most frequent category",
+      "Proportion in a named category"
+    ],
+    "explanation": "Counting by label is meaningful without imposing a numeric order.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21118,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A measurement has positive variance. What follows?",
+    "payload": {
+      "options": [
+        "No values can repeat",
+        "At least two values differ",
+        "Its SD is positive",
+        "The mean must be positive"
+      ]
+    },
+    "answer": [
+      "At least two values differ",
+      "Its SD is positive"
+    ],
+    "explanation": "Variance measures differences irrespective of the sign of the average.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21119,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A data pipeline switches from meters to centimeters. Which changes follow?",
+    "payload": {
+      "options": [
+        "The mean in centimeters is 100 times the mean in meters",
+        "SD multiplies by 100",
+        "Variance multiplies by 10,000",
+        "Variance stays fixed"
+      ]
+    },
+    "answer": [
+      "SD multiplies by 100",
+      "Variance multiplies by 10,000",
+      "The mean in centimeters is 100 times the mean in meters"
+    ],
+    "explanation": "Distances scale by 100 and squared distances by its square.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21120,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A team estimates variance from five iid observations. Which statements hold with the usual sample mean?",
+    "payload": {
+      "options": [
+        "Residual deviations sum to zero",
+        "The unbiased variance divisor is four",
+        "The unbiased SD necessarily equals the square root of unbiased variance"
+      ]
+    },
+    "answer": [
+      "Residual deviations sum to zero",
+      "The unbiased variance divisor is four"
+    ],
+    "explanation": "The fitted center costs a degree of freedom and square roots can introduce bias.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21121,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which features make the median useful for skewed pay data?",
+    "payload": {
+      "options": [
+        "It depends on order",
+        "It can resist an isolated extreme value",
+        "It must equal the highest-frequency salary"
+      ]
+    },
+    "answer": [
+      "It depends on order",
+      "It can resist an isolated extreme value"
+    ],
+    "explanation": "The middle rank can stay fixed while a tail value changes. The mode follows frequency.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21122,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Every test score increases by seven. What changes by seven?",
+    "payload": {
+      "options": [
+        "Median",
+        "Variance",
+        "Range",
+        "Arithmetic mean"
+      ]
+    },
+    "answer": [
+      "Arithmetic mean",
+      "Median"
+    ],
+    "explanation": "All locations translate equally. Centered deviations are preserved.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21123,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A nonconstant variable is multiplied by zero. Which summaries become zero?",
+    "payload": {
+      "options": [
+        "SD",
+        "Mean",
+        "A well-defined coefficient of variation"
+      ]
+    },
+    "answer": [
+      "Mean",
+      "SD"
+    ],
+    "explanation": "All new observations are zero so CV has zero denominator.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21124,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which processes have CV of 20%?",
+    "payload": {
+      "options": [
+        "Mean 50 and SD 10",
+        "Mean 5 and SD 1",
+        "Mean 20 and SD 5",
+        "Mean 25 and SD 5"
+      ]
+    },
+    "answer": [
+      "Mean 50 and SD 10",
+      "Mean 25 and SD 5",
+      "Mean 5 and SD 1"
+    ],
+    "explanation": "The first two ratios are one fifth. The last is one quarter.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21125,
+    "skill": "2.1.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which distinctions matter in a report on employee salary dispersion?",
+    "payload": {
+      "options": [
+        "Variance weights large deviations quadratically",
+        "SD uses the salary unit",
+        "SE measures the spread of individual salaries"
+      ]
+    },
+    "answer": [
+      "SD uses the salary unit",
+      "Variance weights large deviations quadratically"
+    ],
+    "explanation": "SE measures estimator variation, whereas variance and SD summarize individual dispersion.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21126,
+    "skill": "2.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Business summaries.",
+    "payload": {
+      "options": [
+        "Mean",
+        "Median",
+        "Mode"
+      ],
+      "items": [
+        "Typical skewed salary",
+        "Total divided by headcount",
+        "Most frequent job title"
+      ]
+    },
+    "answer": [
+      "Median",
+      "Mean",
+      "Mode"
+    ],
+    "explanation": "The mean uses every magnitude. The median follows order, the mode follows frequency and the range depends on endpoints.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21127,
+    "skill": "2.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Measuring spread.",
+    "payload": {
+      "options": [
+        "Relative scale",
+        "Original scale",
+        "Squared scale"
+      ],
+      "items": [
+        "SD in meters",
+        "Variance in meters squared",
+        "CV as a percentage"
+      ]
+    },
+    "answer": [
+      "Original scale",
+      "Squared scale",
+      "Relative scale"
+    ],
+    "explanation": "Variance averages squared departures and vanishes only when every value agrees. Taking a square root restores the original units.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21128,
+    "skill": "2.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Divisors.",
+    "payload": {
+      "options": [
+        "Divide by n−1",
+        "Divide by N",
+        "Divide raw sum by n"
+      ],
+      "items": [
+        "Whole population squared deviations",
+        "Unbiased iid variance estimate",
+        "Sample mean"
+      ]
+    },
+    "answer": [
+      "Divide by N",
+      "Divide by n−1",
+      "Divide raw sum by n"
+    ],
+    "explanation": "A complete population average uses the full count. Estimating a mean consumes one degree of freedom in unbiased sample variance or covariance.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21129,
+    "skill": "2.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Rescaling.",
+    "payload": {
+      "options": [
+        "Mean increases by five",
+        "Variance quadruples",
+        "SD stays unchanged"
+      ],
+      "items": [
+        "Add five to every score",
+        "Double all scores",
+        "Reverse every sign"
+      ]
+    },
+    "answer": [
+      "Mean increases by five",
+      "Variance quadruples",
+      "SD stays unchanged"
+    ],
+    "explanation": "Adding constants leaves distances unchanged. Multiplication scales standard deviation by absolute factor and variance by its square.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21130,
+    "skill": "2.1.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Relative comparisons.",
+    "payload": {
+      "options": [
+        "CV 5%",
+        "CV 20%",
+        "CV 10%"
+      ],
+      "items": [
+        "Mean 50 SD 5",
+        "Mean 40 SD 8",
+        "Mean 60 SD 3"
+      ]
+    },
+    "answer": [
+      "CV 10%",
+      "CV 20%",
+      "CV 5%"
+    ],
+    "explanation": "CV divides standard deviation by the mean. Ratios are meaningful on a positive scale with a genuine zero.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21131,
+    "skill": "2.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort summaries after raising only the largest value in [1,2,2,4,9] to 90.",
+    "payload": {
+      "options": [
+        "Changes",
+        "Stays fixed"
+      ],
+      "items": [
+        "Median",
+        "Mode",
+        "Range",
+        "Mean"
+      ]
+    },
+    "answer": [
+      "Stays fixed",
+      "Stays fixed",
+      "Changes",
+      "Changes"
+    ],
+    "explanation": "The mean uses every magnitude. The median follows order, the mode follows frequency and the range depends on endpoints.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21132,
+    "skill": "2.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort datasets by whether population variance is zero.",
+    "payload": {
+      "options": [
+        "Zero",
+        "Positive"
+      ],
+      "items": [
+        "[0,0]",
+        "[1,1,1]",
+        "[1,2,1]",
+        "[−1,1]"
+      ]
+    },
+    "answer": [
+      "Zero",
+      "Zero",
+      "Positive",
+      "Positive"
+    ],
+    "explanation": "Variance averages squared departures and vanishes only when every value agrees. Taking a square root restores the original units.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21133,
+    "skill": "2.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort computations for a five-item sample.",
+    "payload": {
+      "options": [
+        "Divide by four",
+        "Divide by five"
+      ],
+      "items": [
+        "Variance treating all five as population",
+        "Sample covariance",
+        "Unbiased sample variance",
+        "Arithmetic average"
+      ]
+    },
+    "answer": [
+      "Divide by five",
+      "Divide by four",
+      "Divide by four",
+      "Divide by five"
+    ],
+    "explanation": "A complete population average uses the full count. Estimating a mean consumes one degree of freedom in unbiased sample variance or covariance.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21134,
+    "skill": "2.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort transformations of a nonconstant variable.",
+    "payload": {
+      "options": [
+        "Preserves SD",
+        "Changes SD"
+      ],
+      "items": [
+        "X+20",
+        "3X",
+        "X/2",
+        "−X"
+      ]
+    },
+    "answer": [
+      "Preserves SD",
+      "Changes SD",
+      "Changes SD",
+      "Preserves SD"
+    ],
+    "explanation": "Adding constants leaves distances unchanged. Multiplication scales standard deviation by absolute factor and variance by its square.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21135,
+    "skill": "2.1.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort variables for meaningful CV comparisons.",
+    "payload": {
+      "options": [
+        "Problematic scale",
+        "Suitable positive ratio scale"
+      ],
+      "items": [
+        "Centered deviations with zero mean",
+        "Positive delivery times",
+        "Positive file sizes",
+        "Celsius temperature"
+      ]
+    },
+    "answer": [
+      "Problematic scale",
+      "Suitable positive ratio scale",
+      "Suitable positive ratio scale",
+      "Problematic scale"
+    ],
+    "explanation": "CV divides standard deviation by the mean. Ratios are meaningful on a positive scale with a genuine zero.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21136,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How would one unusually large executive salary affect a report of typical earnings?",
+    "payload": {},
+    "answer": [
+      "The mean is pulled upward. The median depends on ranks and is generally more robust."
+    ],
+    "explanation": "The mean is pulled upward. The median depends on ranks and is generally more robust.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The mean is pulled upward",
+        "The median depends on ranks and is generally more robust"
+      ],
+      "concepts": [
+        "Location",
+        "The median depends on ranks and is generally more robust"
+      ],
+      "misconceptions": [
+        "Assuming both shift equally"
+      ],
+      "example_feedback": "A complete response also explains why. The median depends on ranks and is generally more robust."
+    }
+  },
+  {
+    "id": 21137,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Which summary would you report for the most frequently requested programming language and why?",
+    "payload": {},
+    "answer": [
+      "Use the mode. Nominal categories have frequencies without a numerical order."
+    ],
+    "explanation": "Use the mode. Nominal categories have frequencies without a numerical order.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use the mode",
+        "Nominal categories have frequencies without a numerical order"
+      ],
+      "concepts": [
+        "Location",
+        "Nominal categories have frequencies without a numerical order"
+      ],
+      "misconceptions": [
+        "Averaging arbitrary category codes"
+      ],
+      "example_feedback": "A complete response also explains why. Nominal categories have frequencies without a numerical order."
+    }
+  },
+  {
+    "id": 21138,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Two teams have the same mean delivery time. How could you compare consistency in days?",
+    "payload": {},
+    "answer": [
+      "Compute each standard deviation. Smaller spread means less variation around the mean in day units."
+    ],
+    "explanation": "Compute each standard deviation. Smaller spread means less variation around the mean in day units.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Compute each standard deviation",
+        "Smaller spread means less variation around the mean in day units"
+      ],
+      "concepts": [
+        "Spread",
+        "Smaller spread means less variation around the mean in day units"
+      ],
+      "misconceptions": [
+        "Reporting variance in days"
+      ],
+      "example_feedback": "A complete response also explains why. Smaller spread means less variation around the mean in day units."
+    }
+  },
+  {
+    "id": 21139,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why square deviations before averaging for variance?",
+    "payload": {},
+    "answer": [
+      "Signed deviations around the mean cancel. Squaring retains magnitude and emphasizes larger deviations."
+    ],
+    "explanation": "Signed deviations around the mean cancel. Squaring retains magnitude and emphasizes larger deviations.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Signed deviations around the mean cancel",
+        "Squaring retains magnitude and emphasizes larger deviations"
+      ],
+      "concepts": [
+        "Spread",
+        "Squaring retains magnitude and emphasizes larger deviations"
+      ],
+      "misconceptions": [
+        "Claiming variance is the signed average"
+      ],
+      "example_feedback": "A complete response also explains why. Squaring retains magnitude and emphasizes larger deviations."
+    }
+  },
+  {
+    "id": 21140,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why distinguish a sample average from the average for every employee?",
+    "payload": {},
+    "answer": [
+      "The sample average is a statistic that varies with selection. The population mean is the fixed parameter being estimated."
+    ],
+    "explanation": "The sample average is a statistic that varies with selection. The population mean is the fixed parameter being estimated.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The sample average is a statistic that varies with selection",
+        "The population mean is the fixed parameter being estimated"
+      ],
+      "concepts": [
+        "Estimation",
+        "The population mean is the fixed parameter being estimated"
+      ],
+      "misconceptions": [
+        "Calling the sample result a known parameter"
+      ],
+      "example_feedback": "A complete response also explains why. The population mean is the fixed parameter being estimated."
+    }
+  },
+  {
+    "id": 21141,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Explain the lost degree of freedom in a sample variance calculation.",
+    "payload": {},
+    "answer": [
+      "The sample mean is estimated from the same data. The deviations must sum to zero leaving n minus one free deviations."
+    ],
+    "explanation": "The sample mean is estimated from the same data. The deviations must sum to zero leaving n minus one free deviations.",
+    "concept": "Estimation",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The sample mean is estimated from the same data",
+        "The deviations must sum to zero leaving n minus one free deviations"
+      ],
+      "concepts": [
+        "Estimation",
+        "The deviations must sum to zero leaving n minus one free deviations"
+      ],
+      "misconceptions": [
+        "Using n minus one for every population variance"
+      ],
+      "example_feedback": "A complete response also explains why. The deviations must sum to zero leaving n minus one free deviations."
+    }
+  },
+  {
+    "id": 21142,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A sensor has a constant additive calibration error. Which location and spread summaries change?",
+    "payload": {},
+    "answer": [
+      "The mean shifts by the offset. Distances from the mean and standard deviation stay unchanged."
+    ],
+    "explanation": "The mean shifts by the offset. Distances from the mean and standard deviation stay unchanged.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The mean shifts by the offset",
+        "Distances from the mean and standard deviation stay unchanged"
+      ],
+      "concepts": [
+        "Transformations",
+        "Distances from the mean and standard deviation stay unchanged"
+      ],
+      "misconceptions": [
+        "Adding the offset to standard deviation"
+      ],
+      "example_feedback": "A complete response also explains why. Distances from the mean and standard deviation stay unchanged."
+    }
+  },
+  {
+    "id": 21143,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How does converting lengths from metres to millimetres affect variance?",
+    "payload": {},
+    "answer": [
+      "Multiply variance by one million. Each centered difference is multiplied by a thousand before squaring."
+    ],
+    "explanation": "Multiply variance by one million. Each centered difference is multiplied by a thousand before squaring.",
+    "concept": "Transformations",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Multiply variance by one million",
+        "Each centered difference is multiplied by a thousand before squaring"
+      ],
+      "concepts": [
+        "Transformations",
+        "Each centered difference is multiplied by a thousand before squaring"
+      ],
+      "misconceptions": [
+        "Scaling variance linearly"
+      ],
+      "example_feedback": "A complete response also explains why. Each centered difference is multiplied by a thousand before squaring."
+    }
+  },
+  {
+    "id": 21144,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Compare relative variability for positive processes averaging 10 and 100 with equal SD.",
+    "payload": {},
+    "answer": [
+      "The smaller mean has larger coefficient of variation. The same SD is divided by a smaller positive mean."
+    ],
+    "explanation": "The smaller mean has larger coefficient of variation. The same SD is divided by a smaller positive mean.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The smaller mean has larger coefficient of variation",
+        "The same SD is divided by a smaller positive mean"
+      ],
+      "concepts": [
+        "Relative variability",
+        "The same SD is divided by a smaller positive mean"
+      ],
+      "misconceptions": [
+        "Equating absolute and relative dispersion"
+      ],
+      "example_feedback": "A complete response also explains why. The same SD is divided by a smaller positive mean."
+    }
+  },
+  {
+    "id": 21145,
+    "skill": "2.1.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why avoid coefficient of variation for near-zero signed prediction errors?",
+    "payload": {},
+    "answer": [
+      "The denominator may be tiny or zero. Small shifts then cause unstable or undefined ratios."
+    ],
+    "explanation": "The denominator may be tiny or zero. Small shifts then cause unstable or undefined ratios.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The denominator may be tiny or zero",
+        "Small shifts then cause unstable or undefined ratios"
+      ],
+      "concepts": [
+        "Relative variability",
+        "Small shifts then cause unstable or undefined ratios"
+      ],
+      "misconceptions": [
+        "Interpreting a huge ratio as necessarily large errors"
+      ],
+      "example_feedback": "A complete response also explains why. Small shifts then cause unstable or undefined ratios."
+    }
+  },
+  {
+    "id": 21146,
+    "skill": "2.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Enter the median of 2, 8, 10, 12.",
+    "payload": {},
+    "answer": [
+      "9"
+    ],
+    "explanation": "Average the two central values eight and ten.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21147,
+    "skill": "2.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A dataset has five identical ratings. Enter its sample variance.",
+    "payload": {},
+    "answer": [
+      "0"
+    ],
+    "explanation": "Every deviation from the common rating is zero.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21148,
+    "skill": "2.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A population variance is 36. Enter the population SD.",
+    "payload": {},
+    "answer": [
+      "6"
+    ],
+    "explanation": "The positive square root of 36 is six.",
+    "concept": "Spread",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21149,
+    "skill": "2.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "What is the mode of 1, 2, 2, 4, 7?",
+    "payload": {},
+    "answer": [
+      "2"
+    ],
+    "explanation": "Only two occurs more than once.",
+    "concept": "Location",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 21150,
+    "skill": "2.1.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A positive ratio-scale variable has mean 80 and SD 12. Enter the coefficient of variation as a percentage.",
+    "payload": {},
+    "answer": [
+      "15",
+      "15%",
+      "15 %"
+    ],
+    "explanation": "Divide 12 by 80 and multiply by 100.",
+    "concept": "Relative variability",
+    "reference": "learn/2.1.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

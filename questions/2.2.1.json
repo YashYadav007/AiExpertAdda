@@ -1,0 +1,1221 @@
+[
+  {
+    "id": 22101,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A lottery draws 50 unique IDs from a complete list with every subset equally likely. Which design is this?",
+    "payload": {
+      "options": [
+        "Systematic",
+        "Quota sampling",
+        "Cluster sampling",
+        "Simple random"
+      ]
+    },
+    "answer": "Simple random",
+    "explanation": "There is no fixed spacing. Equal subset probabilities define this design.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22102,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A random generator selects only registered users to represent everyone including guests. Which problem remains?",
+    "payload": {
+      "options": [
+        "Coverage bias",
+        "An absence of sampling variability",
+        "Periodicity from a fixed step"
+      ]
+    },
+    "answer": "Coverage bias",
+    "explanation": "Guest users have zero chance of selection despite randomization inside the frame.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22103,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fair sample produces a mean different from the population mean. What could explain it without bias?",
+    "payload": {
+      "options": [
+        "Sampling variability",
+        "Random sampling must be defective"
+      ]
+    },
+    "answer": "Sampling variability",
+    "explanation": "Different random subsets produce different estimates around the target.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22104,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Auditors independently sample every language group. Which method ensures this coverage?",
+    "payload": {
+      "options": [
+        "Convenience",
+        "One-stage cluster",
+        "Systematic with one start",
+        "Stratified"
+      ]
+    },
+    "answer": "Stratified",
+    "explanation": "Every language is represented through a separate random draw.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22105,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Half a sample comes from a group forming 10% of traffic. What weight should its group mean receive for the traffic estimate?",
+    "payload": {
+      "options": [
+        "90%",
+        "20%",
+        "10%",
+        "50%"
+      ]
+    },
+    "answer": "10%",
+    "explanation": "Oversampling improves minority information while the target share controls overall contribution.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22106,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "What makes stratification especially efficient for estimating a mean?",
+    "payload": {
+      "options": [
+        "High within-stratum variability with identical means",
+        "Low variation within strata and different group means"
+      ]
+    },
+    "answer": "Low variation within strata and different group means",
+    "explanation": "Separating distinct groups removes much of the between-group variation from sampling error.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22107,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A district randomly picks six schools and surveys everyone there. Which sampling unit is selected first?",
+    "payload": {
+      "options": [
+        "School",
+        "Classroom",
+        "Student"
+      ]
+    },
+    "answer": "School",
+    "explanation": "The first-stage randomization operates on natural groups.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22108,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Why might 100 pages from one document carry less information than 100 independent documents?",
+    "payload": {
+      "options": [
+        "The sample mean cannot be computed",
+        "Errors within a document may be correlated"
+      ]
+    },
+    "answer": "Errors within a document may be correlated",
+    "explanation": "Shared typography or scanning artifacts can make repeated pages similar.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22109,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A survey team can visit only a few distant offices. Which design directly reduces travel?",
+    "payload": {
+      "options": [
+        "Randomly sample offices and interview staff there",
+        "Require staff samples from every office"
+      ]
+    },
+    "answer": "Randomly sample offices and interview staff there",
+    "explanation": "Cluster selection concentrates collection in a few places.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22110,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A random start at 4 is followed by IDs 14, 24 and 34. Which plan fits?",
+    "payload": {
+      "options": [
+        "Proportional stratification",
+        "Systematic",
+        "One-stage cluster",
+        "Simple random without replacement"
+      ]
+    },
+    "answer": "Systematic",
+    "explanation": "The gap is fixed after the random start.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22111,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Every tenth record is generated by one special machine. Why worry about a sampling step of ten?",
+    "payload": {
+      "options": [
+        "All records will be selected twice",
+        "The sample can lock onto one machine"
+      ]
+    },
+    "answer": "The sample can lock onto one machine",
+    "explanation": "A periodic ordering aligned with the step can make one realized sample highly unrepresentative.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22112,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A list of 2,000 records must yield 100 systematically spaced records. Which interval fits?",
+    "payload": {
+      "options": [
+        "10",
+        "20",
+        "100"
+      ]
+    },
+    "answer": "20",
+    "explanation": "The interval is the population size divided by the target sample size.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22113,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A developer polls whoever is online at lunch. What is the selection mechanism?",
+    "payload": {
+      "options": [
+        "Proportional stratification",
+        "Convenience",
+        "Purposive expert recruitment"
+      ]
+    },
+    "answer": "Convenience",
+    "explanation": "Availability determines inclusion without controlled group probabilities.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22114,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An OCR researcher deliberately interviews only script specialists. What is the defensible goal?",
+    "payload": {
+      "options": [
+        "Unbiased workforce prevalence",
+        "Targeted expert insight"
+      ]
+    },
+    "answer": "Targeted expert insight",
+    "explanation": "Purposeful selection can provide specialist knowledge while excluding many employees.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22115,
+    "skill": "2.2.1",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A huge voluntary survey misses dissatisfied former users. What happens as more current users reply?",
+    "payload": {
+      "options": [
+        "The estimate may stay biased",
+        "Size alone removes selection bias"
+      ]
+    },
+    "answer": "The estimate may stay biased",
+    "explanation": "Extra observations from the same frame cannot represent systematically missing people.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22116,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A team uses simple random sampling without replacement. Which properties hold?",
+    "payload": {
+      "options": [
+        "No item is chosen twice",
+        "Each listed unit has equal inclusion probability",
+        "Every small subgroup must appear",
+        "All size-n subsets have equal chance"
+      ]
+    },
+    "answer": [
+      "No item is chosen twice",
+      "All size-n subsets have equal chance",
+      "Each listed unit has equal inclusion probability"
+    ],
+    "explanation": "Even a fair draw can omit a rare group.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22117,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which flaws can bias an online satisfaction sample?",
+    "payload": {
+      "options": [
+        "Excluding closed accounts from a target that includes them",
+        "Participation driven by unusually strong opinions",
+        "Drawing uniform random IDs from the complete target frame alone"
+      ]
+    },
+    "answer": [
+      "Excluding closed accounts from a target that includes them",
+      "Participation driven by unusually strong opinions"
+    ],
+    "explanation": "Undercoverage and selective response can distort which experiences are represented.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22118,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "What makes a stratified study of languages credible?",
+    "payload": {
+      "options": [
+        "Each document must appear in several strata",
+        "Overall estimates account for population shares",
+        "Every language group is sampled"
+      ]
+    },
+    "answer": [
+      "Every language group is sampled",
+      "Overall estimates account for population shares"
+    ],
+    "explanation": "Non-overlapping strata support weighted estimation after random within-group sampling.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22119,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which situations favor a stratified design?",
+    "payload": {
+      "options": [
+        "Only one convenient office is available with unknown coverage",
+        "Rare device types must receive representation",
+        "Large differences across well-defined groups"
+      ]
+    },
+    "answer": [
+      "Rare device types must receive representation",
+      "Large differences across well-defined groups"
+    ],
+    "explanation": "Explicit strata support guaranteed coverage and potentially more precise estimates.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22120,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which statements correctly describe one-stage sampling of whole clusters?",
+    "payload": {
+      "options": [
+        "Every geographic region must supply a random subsample",
+        "Only some natural groups are chosen",
+        "Units within one selected group may be correlated"
+      ]
+    },
+    "answer": [
+      "Only some natural groups are chosen",
+      "Units within one selected group may be correlated"
+    ],
+    "explanation": "Cluster sampling selects groups first and can miss some groups completely.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22121,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Why compare a school-cluster design with an individual lottery?",
+    "payload": {
+      "options": [
+        "The effective information may change",
+        "Clustering must lower sampling variance",
+        "Travel cost may drop"
+      ]
+    },
+    "answer": [
+      "Travel cost may drop",
+      "The effective information may change"
+    ],
+    "explanation": "Geographic grouping can save travel while similar classmates may increase sampling variance.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22122,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A list is sampled from a random start of two at step six. Which entries are selected?",
+    "payload": {
+      "options": [
+        "16",
+        "14",
+        "20",
+        "8"
+      ]
+    },
+    "answer": [
+      "8",
+      "20",
+      "14"
+    ],
+    "explanation": "The sequence begins 2, 8, 14, 20 and advances in fixed increments.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22123,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which details matter for a systematic design?",
+    "payload": {
+      "options": [
+        "The guarantee that all subsets are equally likely",
+        "Random start",
+        "Ordering of the sampling frame"
+      ]
+    },
+    "answer": [
+      "Ordering of the sampling frame",
+      "Random start"
+    ],
+    "explanation": "Fixed spacing interacts with periodicity and selects only certain subsets.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22124,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which are examples of deliberate nonrandom selection?",
+    "payload": {
+      "options": [
+        "Interview the five most experienced reviewers",
+        "Select a uniform subset from the entire staff",
+        "Randomly sample every department from its roster",
+        "Ask only engineers sitting nearby"
+      ]
+    },
+    "answer": [
+      "Interview the five most experienced reviewers",
+      "Ask only engineers sitting nearby"
+    ],
+    "explanation": "Expert choice and availability determine the first two selections.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22125,
+    "skill": "2.2.1",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which statements describe sampling variability?",
+    "payload": {
+      "options": [
+        "It can occur under a fair design",
+        "It can decrease with more independent units",
+        "It explains every systematic selection problem"
+      ]
+    },
+    "answer": [
+      "It can occur under a fair design",
+      "It can decrease with more independent units"
+    ],
+    "explanation": "Random error varies over draws while a design bias can persist.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22126,
+    "skill": "2.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Survey vocabulary.",
+    "payload": {
+      "options": [
+        "Sample",
+        "Target population",
+        "Statistic"
+      ],
+      "items": [
+        "All active accounts",
+        "Randomly inspected accounts",
+        "Observed failure share"
+      ]
+    },
+    "answer": [
+      "Target population",
+      "Sample",
+      "Statistic"
+    ],
+    "explanation": "Population parameters summarize the full target group while statistics use selected observations.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22127,
+    "skill": "2.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Sampling groups.",
+    "payload": {
+      "options": [
+        "Cluster design",
+        "Simple random design",
+        "Stratified design"
+      ],
+      "items": [
+        "Sample every region",
+        "Sample a few whole regions",
+        "Random IDs across the full list"
+      ]
+    },
+    "answer": [
+      "Stratified design",
+      "Cluster design",
+      "Simple random design"
+    ],
+    "explanation": "Stratified sampling draws from every stratum. A global lottery or selection of whole clusters can leave groups out.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22128,
+    "skill": "2.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Cluster structure.",
+    "payload": {
+      "options": [
+        "Observation unit",
+        "Within-group correlation",
+        "Cluster"
+      ],
+      "items": [
+        "School selected first",
+        "Surveyed pupil",
+        "Similar classmates"
+      ]
+    },
+    "answer": [
+      "Cluster",
+      "Observation unit",
+      "Within-group correlation"
+    ],
+    "explanation": "Clusters are sampled together, often sharing influences. Stratification instead samples within each defined group.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22129,
+    "skill": "2.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Sampling intervals.",
+    "payload": {
+      "options": [
+        "Periodicity concern",
+        "Random starting offset",
+        "Population divided by target n"
+      ],
+      "items": [
+        "Step size",
+        "First selected ID",
+        "Recurring batch pattern"
+      ]
+    },
+    "answer": [
+      "Population divided by target n",
+      "Random starting offset",
+      "Periodicity concern"
+    ],
+    "explanation": "From a random start keep adding the interval. Repeated structure aligned with the step can distort coverage.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22130,
+    "skill": "2.2.1",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Targeted selection.",
+    "payload": {
+      "options": [
+        "Purposive",
+        "Convenience",
+        "Probability sample"
+      ],
+      "items": [
+        "Nearby desks",
+        "Handpicked experts",
+        "Complete-list lottery"
+      ]
+    },
+    "answer": [
+      "Convenience",
+      "Purposive",
+      "Probability sample"
+    ],
+    "explanation": "Probability sampling uses a specified random mechanism. Convenience, deliberate choice and self-selection do not give known random inclusion chances.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22131,
+    "skill": "2.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort quantities for an audit of all invoices using 100 selected invoices.",
+    "payload": {
+      "options": [
+        "Population parameter",
+        "Sample statistic"
+      ],
+      "items": [
+        "Fraction rejected in the selected set",
+        "True archive error rate",
+        "Median of the 100",
+        "Mean across every invoice"
+      ]
+    },
+    "answer": [
+      "Sample statistic",
+      "Population parameter",
+      "Sample statistic",
+      "Population parameter"
+    ],
+    "explanation": "Population parameters summarize the full target group while statistics use selected observations.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22132,
+    "skill": "2.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort approaches by whether every stratum is guaranteed representation.",
+    "payload": {
+      "options": [
+        "May omit a group",
+        "Guaranteed"
+      ],
+      "items": [
+        "A single global lottery",
+        "Positive quota sampled randomly per language",
+        "Five random users per region",
+        "Choose three of ten regions"
+      ]
+    },
+    "answer": [
+      "May omit a group",
+      "Guaranteed",
+      "Guaranteed",
+      "May omit a group"
+    ],
+    "explanation": "Stratified sampling draws from every stratum. A global lottery or selection of whole clusters can leave groups out.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22133,
+    "skill": "2.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort decisions for a school survey.",
+    "payload": {
+      "options": [
+        "Stratified sampling",
+        "Cluster sampling"
+      ],
+      "items": [
+        "Sample within every grade",
+        "Choose two schools and survey all children",
+        "Randomly interview pupils in every school",
+        "Randomly pick classes then poll each selected class"
+      ]
+    },
+    "answer": [
+      "Stratified sampling",
+      "Cluster sampling",
+      "Stratified sampling",
+      "Cluster sampling"
+    ],
+    "explanation": "Clusters are sampled together, often sharing influences. Stratification instead samples within each defined group.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22134,
+    "skill": "2.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Classify IDs under start 3 and step 5.",
+    "payload": {
+      "options": [
+        "Skipped",
+        "Selected"
+      ],
+      "items": [
+        "18",
+        "17",
+        "8",
+        "10"
+      ]
+    },
+    "answer": [
+      "Selected",
+      "Skipped",
+      "Selected",
+      "Skipped"
+    ],
+    "explanation": "From a random start keep adding the interval. Repeated structure aligned with the step can distort coverage.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22135,
+    "skill": "2.2.1",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort recruitment plans.",
+    "payload": {
+      "options": [
+        "Probability design",
+        "Nonprobability design"
+      ],
+      "items": [
+        "Pick senior specialists deliberately",
+        "Randomly draw staff IDs",
+        "Random selection within teams",
+        "Invite only volunteers"
+      ]
+    },
+    "answer": [
+      "Nonprobability design",
+      "Probability design",
+      "Probability design",
+      "Nonprobability design"
+    ],
+    "explanation": "Probability sampling uses a specified random mechanism. Convenience, deliberate choice and self-selection do not give known random inclusion chances.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22136,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How would you draw a simple random audit of distinct invoices from a complete ledger?",
+    "payload": {},
+    "answer": [
+      "Assign each invoice a unique entry. Select a uniform subset without replacement."
+    ],
+    "explanation": "Assign each invoice a unique entry. Select a uniform subset without replacement.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Assign each invoice a unique entry",
+        "Select a uniform subset without replacement"
+      ],
+      "concepts": [
+        "Random frames",
+        "Select a uniform subset without replacement"
+      ],
+      "misconceptions": [
+        "Taking the first invoices"
+      ],
+      "example_feedback": "A complete response also explains why. Select a uniform subset without replacement."
+    }
+  },
+  {
+    "id": 22137,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A staff directory excludes contractors. What bias remains after random sampling for a study of all workers?",
+    "payload": {},
+    "answer": [
+      "Contractors have zero selection probability. Random selection within the directory cannot repair undercoverage."
+    ],
+    "explanation": "Contractors have zero selection probability. Random selection within the directory cannot repair undercoverage.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Contractors have zero selection probability",
+        "Random selection within the directory cannot repair undercoverage"
+      ],
+      "concepts": [
+        "Random frames",
+        "Random selection within the directory cannot repair undercoverage"
+      ],
+      "misconceptions": [
+        "Increasing sample size alone"
+      ],
+      "example_feedback": "A complete response also explains why. Random selection within the directory cannot repair undercoverage."
+    }
+  },
+  {
+    "id": 22138,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Design a sample ensuring representation of a rare support language.",
+    "payload": {},
+    "answer": [
+      "Make language groups explicit strata. Sample randomly within each including the rare group."
+    ],
+    "explanation": "Make language groups explicit strata. Sample randomly within each including the rare group.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Make language groups explicit strata",
+        "Sample randomly within each including the rare group"
+      ],
+      "concepts": [
+        "Strata",
+        "Sample randomly within each including the rare group"
+      ],
+      "misconceptions": [
+        "Hoping an unrestricted sample includes enough"
+      ],
+      "example_feedback": "A complete response also explains why. Sample randomly within each including the rare group."
+    }
+  },
+  {
+    "id": 22139,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A survey samples equal numbers from very unequal departments. How should the overall mean be estimated?",
+    "payload": {},
+    "answer": [
+      "Weight department means by population shares. Equal sample counts otherwise overrepresent small departments."
+    ],
+    "explanation": "Weight department means by population shares. Equal sample counts otherwise overrepresent small departments.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Weight department means by population shares",
+        "Equal sample counts otherwise overrepresent small departments"
+      ],
+      "concepts": [
+        "Strata",
+        "Equal sample counts otherwise overrepresent small departments"
+      ],
+      "misconceptions": [
+        "Taking an unweighted average"
+      ],
+      "example_feedback": "A complete response also explains why. Equal sample counts otherwise overrepresent small departments."
+    }
+  },
+  {
+    "id": 22140,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How can a field team reduce travel by selecting villages for a survey?",
+    "payload": {},
+    "answer": [
+      "Randomly select villages as clusters. Survey households in selected villages rather than every village."
+    ],
+    "explanation": "Randomly select villages as clusters. Survey households in selected villages rather than every village.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Randomly select villages as clusters",
+        "Survey households in selected villages rather than every village"
+      ],
+      "concepts": [
+        "Clusters",
+        "Survey households in selected villages rather than every village"
+      ],
+      "misconceptions": [
+        "Calling villages strata when only a subset is visited"
+      ],
+      "example_feedback": "A complete response also explains why. Survey households in selected villages rather than every village."
+    }
+  },
+  {
+    "id": 22141,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might 100 pupils in one classroom give less information than 100 spread across classrooms?",
+    "payload": {},
+    "answer": [
+      "Classmates share influences. Positive within-class correlation reduces independent information."
+    ],
+    "explanation": "Classmates share influences. Positive within-class correlation reduces independent information.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Classmates share influences",
+        "Positive within-class correlation reduces independent information"
+      ],
+      "concepts": [
+        "Clusters",
+        "Positive within-class correlation reduces independent information"
+      ],
+      "misconceptions": [
+        "Counting all rows as independent"
+      ],
+      "example_feedback": "A complete response also explains why. Positive within-class correlation reduces independent information."
+    }
+  },
+  {
+    "id": 22142,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Design a systematic sample of one in every twenty records.",
+    "payload": {},
+    "answer": [
+      "Choose a random start among the first twenty. Then take every twentieth record."
+    ],
+    "explanation": "Choose a random start among the first twenty. Then take every twentieth record.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Choose a random start among the first twenty",
+        "Then take every twentieth record"
+      ],
+      "concepts": [
+        "Systematic sampling",
+        "Then take every twentieth record"
+      ],
+      "misconceptions": [
+        "Always starting at record one"
+      ],
+      "example_feedback": "A complete response also explains why. Then take every twentieth record."
+    }
+  },
+  {
+    "id": 22143,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A weekly process is sampled every seventh day. What could go wrong?",
+    "payload": {},
+    "answer": [
+      "A single weekday may dominate. Periodicity can hide differences across weekdays."
+    ],
+    "explanation": "A single weekday may dominate. Periodicity can hide differences across weekdays.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "A single weekday may dominate",
+        "Periodicity can hide differences across weekdays"
+      ],
+      "concepts": [
+        "Systematic sampling",
+        "Periodicity can hide differences across weekdays"
+      ],
+      "misconceptions": [
+        "Assuming fixed spacing ensures coverage"
+      ],
+      "example_feedback": "A complete response also explains why. Periodicity can hide differences across weekdays."
+    }
+  },
+  {
+    "id": 22144,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A developer polls volunteers in a product fan channel. Discuss representativeness.",
+    "payload": {},
+    "answer": [
+      "Coverage favors engaged fans. Volunteering may also depend on satisfaction."
+    ],
+    "explanation": "Coverage favors engaged fans. Volunteering may also depend on satisfaction.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Coverage favors engaged fans",
+        "Volunteering may also depend on satisfaction"
+      ],
+      "concepts": [
+        "Nonprobability designs",
+        "Volunteering may also depend on satisfaction"
+      ],
+      "misconceptions": [
+        "Treating many responses as random"
+      ],
+      "example_feedback": "A complete response also explains why. Volunteering may also depend on satisfaction."
+    }
+  },
+  {
+    "id": 22145,
+    "skill": "2.2.1",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "When might recruiting participants through referrals be useful and what caveat applies?",
+    "payload": {},
+    "answer": [
+      "Referrals can reach a hard-to-locate population. Connected networks may be overrepresented."
+    ],
+    "explanation": "Referrals can reach a hard-to-locate population. Connected networks may be overrepresented.",
+    "concept": "Nonprobability designs",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Referrals can reach a hard-to-locate population",
+        "Connected networks may be overrepresented"
+      ],
+      "concepts": [
+        "Nonprobability designs",
+        "Connected networks may be overrepresented"
+      ],
+      "misconceptions": [
+        "Assuming equal inclusion chances"
+      ],
+      "example_feedback": "A complete response also explains why. Connected networks may be overrepresented."
+    }
+  },
+  {
+    "id": 22146,
+    "skill": "2.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A 200-item proportional sample represents a language with 15% share. How many items come from that group?",
+    "payload": {},
+    "answer": [
+      "30"
+    ],
+    "explanation": "Multiply 200 by .15.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22147,
+    "skill": "2.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A systematic sample starts at 7 with step 10. Enter the fourth selected ID.",
+    "payload": {},
+    "answer": [
+      "37"
+    ],
+    "explanation": "Advance three intervals after seven.",
+    "concept": "Systematic sampling",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22148,
+    "skill": "2.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Name the design that randomly selects a few entire neighborhoods and surveys every home there.",
+    "payload": {},
+    "answer": [
+      "cluster",
+      "cluster sampling"
+    ],
+    "explanation": "Whole groups are selected first.",
+    "concept": "Clusters",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22149,
+    "skill": "2.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A population accuracy is a parameter. The corresponding sample accuracy is a ___.",
+    "payload": {},
+    "answer": [
+      "statistic"
+    ],
+    "explanation": "A statistic is calculated from observed sample data.",
+    "concept": "Random frames",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 22150,
+    "skill": "2.2.1",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Name the design that samples randomly within every department.",
+    "payload": {},
+    "answer": [
+      "stratified",
+      "stratified sampling"
+    ],
+    "explanation": "Each department acts as a stratum.",
+    "concept": "Strata",
+    "reference": "learn/2.2.1",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]

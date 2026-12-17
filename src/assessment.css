@@ -1,0 +1,381 @@
+body {
+  background: #fafaf8;
+  color: #242337;
+}
+:root {
+  --accent: #49418b;
+  --accent-dark: #3d3676;
+  --shadow: none;
+  --line: #dedde3;
+}
+button,
+.primary,
+.lab,
+.surface,
+.continue,
+.lab-stats > div,
+.study-tools,
+.worked,
+.callout,
+.plot,
+.switch,
+.switch button,
+.login-main,
+.core-card,
+.search,
+.skill-tag,
+.login-icon,
+.pill,
+.katex-display,
+.slider,
+.home-progress {
+  border-radius: 4px;
+  box-shadow: none;
+}
+.app-header {
+  height: 60px;
+  background: #fff;
+}
+.app-header nav button[aria-current] {
+  background: transparent;
+  border-bottom: 2px solid var(--accent);
+  border-radius: 0;
+}
+.page h1,
+.lesson-head h1 {
+  font-size: clamp(1.95rem, 3.1vw, 3rem);
+  letter-spacing: -0.035em;
+}
+.page {
+  padding-top: 32px;
+}
+.greeting-icon,
+.core-icon,
+.login-icon,
+.login-footer,
+.art-footer > span:last-child,
+.dot,
+.core-card .muted,
+.welcome p {
+  display: none;
+}
+.login-page {
+  max-width: 1240px;
+}
+.login-main {
+  min-height: 490px;
+}
+.login-art {
+  background: #292944;
+}
+.login-art h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+.login-form h2 {
+  font-size: 2rem;
+}
+.login-form-side {
+  padding: 30px;
+}
+.core-grid:not(.three-domains) {
+  display: block;
+  border-top: 2px solid var(--ink);
+}
+.core-card {
+  display: grid;
+  grid-template-columns: 90px 1fr 1fr 140px;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+}
+.core-top {
+  grid-column: 4;
+  grid-row: 1;
+  justify-content: end;
+  margin: 0;
+}
+.core-card .text-button {
+  grid-column: 4;
+  grid-row: 1;
+  justify-self: end;
+}
+.core-card .active-pill {
+  display: none;
+}
+.core-top .pill {
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.continue {
+  background: #efedf6;
+  border: 0;
+  border-left: 3px solid var(--accent);
+  padding: 22px;
+}
+.home-progress {
+  background: transparent;
+  border: 0;
+}
+.continue h2 {
+  font-size: 1.75rem;
+}
+.curriculum {
+  top: 60px;
+  background: #f5f4f3;
+}
+.lesson {
+  padding-top: 18px;
+}
+.reading {
+  font-size: 1rem;
+}
+.reading .callout.intuition {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+.lab {
+  border-top: 2px solid var(--accent);
+}
+.lab-icon {
+  display: none;
+}
+.lab-stats > div {
+  background: #f6f5fa;
+}
+.testing {
+  padding: 10px 0 26px;
+  max-width: 980px;
+}
+.testing h2 {
+  margin: 18px 0 12px;
+  line-height: 1.4;
+}
+.testing h3,
+.testing h4 {
+  margin: 14px 0 8px;
+}
+.testing p {
+  margin: 5px 0 10px;
+  font-size: 0.92rem;
+  overflow-wrap: anywhere;
+}
+.test-config,
+.breakdown {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 24px;
+  margin: 20px 0;
+  align-items: center;
+}
+.testing select {
+  font-size: 0.9rem;
+  min-width: 0;
+}
+.attempt {
+  max-width: 980px;
+}
+.testing fieldset {
+  border: 0;
+  padding: 0;
+  margin: 15px 0;
+  min-width: 0;
+}
+.testing .choice,
+.association {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 8px;
+  border-top: 1px solid var(--line);
+  font-size: 0.94rem;
+  font-weight: 550;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.testing .choice:has(:checked),
+.association button[aria-pressed="true"] {
+  background: #eeecfa;
+}
+.choice input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--accent);
+  flex: none;
+}
+.association {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.association button {
+  text-align: left;
+  justify-content: start;
+  cursor: grab;
+}
+.destinations {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.destinations button {
+  flex: 1;
+  min-width: 110px;
+  min-height: 72px;
+  border: 1px dashed var(--accent);
+  background: #f4f2fa;
+  flex-direction: column;
+}
+.testing small {
+  display: block;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.testing progress {
+  width: 100%;
+  height: 7px;
+  accent-color: var(--accent);
+}
+.test-status,
+.navigator,
+.test-nav,
+.history button,
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+.navigator,
+.test-nav {
+  justify-content: flex-start;
+  margin: 15px 0;
+}
+.navigator button {
+  min-width: 36px;
+  padding: 8px;
+}
+.navigator .filled {
+  background: #e0eee6;
+}
+.navigator button[aria-current] {
+  border: 2px solid var(--accent);
+}
+.test-nav {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.test-nav .primary {
+  margin-left: auto;
+}
+.history button,
+.result-row,
+.testing details {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 13px 0;
+  background: transparent;
+  line-height: 1.5;
+}
+.history button:hover {
+  background: #f2f0f7;
+}
+.history strong,
+.result-row b {
+  color: var(--accent);
+}
+.history {
+  margin-top: 28px;
+}
+.solution,
+.confirmation {
+  padding: 15px;
+  border-left: 3px solid #497765;
+  background: #eef5f0;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.solution p {
+  white-space: pre-line;
+}
+.testing summary {
+  cursor: pointer;
+}
+.testing button {
+  font-size: 0.84rem;
+}
+@media (max-width: 650px) {
+  .app-header {
+    height: auto;
+  }
+  .curriculum {
+    top: 74px;
+  }
+  .test-config,
+  .breakdown {
+    grid-template-columns: 1fr;
+  }
+  .core-card {
+    grid-template-columns: 60px 1fr;
+    gap: 5px;
+  }
+  .core-card .core-top,
+  .core-card .text-button {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+    justify-content: start;
+  }
+  .core-card p {
+    display: none;
+  }
+  .login-form-side {
+    padding: 18px;
+  }
+  .test-nav .primary {
+    margin-left: 0;
+  }
+  .association {
+    grid-template-columns: 1fr;
+  }
+}
+html,
+body {
+  background-color: #fafaf8;
+  min-height: 100vh;
+}
+.breakdown {
+  align-items: start;
+}
+.testing .plot {
+  max-width: 620px;
+  margin: 18px auto;
+}
+.testing
+  :is(.result-row, .association, .choice, .destinations button, summary) {
+  overflow-wrap: anywhere;
+}
+.testing label,
+.testing .association > *,
+.test-config > * {
+  min-width: 0;
+}
+.testing summary b {
+  font-size: 0.86em;
+  color: var(--accent);
+}
+.testing .solution li {
+  margin: 6px 0;
+}

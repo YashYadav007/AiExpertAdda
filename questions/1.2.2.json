@@ -1,0 +1,1883 @@
+[
+  {
+    "id": 12201,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Which distribution best matches the symmetric bell-shaped density shown?",
+    "payload": {
+      "options": [
+        "Poisson",
+        "Binomial",
+        "Uniform",
+        "Normal"
+      ],
+      "plot": {
+        "x": "x",
+        "y": "Density",
+        "series": [
+          {
+            "points": [
+              [
+                -4.0,
+                0.000134
+              ],
+              [
+                -3.95,
+                0.000163
+              ],
+              [
+                -3.9,
+                0.000199
+              ],
+              [
+                -3.85,
+                0.000241
+              ],
+              [
+                -3.8,
+                0.000292
+              ],
+              [
+                -3.75,
+                0.000353
+              ],
+              [
+                -3.7,
+                0.000425
+              ],
+              [
+                -3.65,
+                0.00051
+              ],
+              [
+                -3.6,
+                0.000612
+              ],
+              [
+                -3.55,
+                0.000732
+              ],
+              [
+                -3.5,
+                0.000873
+              ],
+              [
+                -3.45,
+                0.001038
+              ],
+              [
+                -3.4,
+                0.001232
+              ],
+              [
+                -3.35,
+                0.001459
+              ],
+              [
+                -3.3,
+                0.001723
+              ],
+              [
+                -3.25,
+                0.002029
+              ],
+              [
+                -3.2,
+                0.002384
+              ],
+              [
+                -3.15,
+                0.002794
+              ],
+              [
+                -3.1,
+                0.003267
+              ],
+              [
+                -3.05,
+                0.00381
+              ],
+              [
+                -3.0,
+                0.004432
+              ],
+              [
+                -2.95,
+                0.005143
+              ],
+              [
+                -2.9,
+                0.005953
+              ],
+              [
+                -2.85,
+                0.006873
+              ],
+              [
+                -2.8,
+                0.007915
+              ],
+              [
+                -2.75,
+                0.009094
+              ],
+              [
+                -2.7,
+                0.010421
+              ],
+              [
+                -2.65,
+                0.011912
+              ],
+              [
+                -2.6,
+                0.013583
+              ],
+              [
+                -2.55,
+                0.015449
+              ],
+              [
+                -2.5,
+                0.017528
+              ],
+              [
+                -2.45,
+                0.019837
+              ],
+              [
+                -2.4,
+                0.022395
+              ],
+              [
+                -2.35,
+                0.025218
+              ],
+              [
+                -2.3,
+                0.028327
+              ],
+              [
+                -2.25,
+                0.03174
+              ],
+              [
+                -2.2,
+                0.035475
+              ],
+              [
+                -2.15,
+                0.03955
+              ],
+              [
+                -2.1,
+                0.043984
+              ],
+              [
+                -2.05,
+                0.048792
+              ],
+              [
+                -2.0,
+                0.053991
+              ],
+              [
+                -1.95,
+                0.059595
+              ],
+              [
+                -1.9,
+                0.065616
+              ],
+              [
+                -1.85,
+                0.072065
+              ],
+              [
+                -1.8,
+                0.07895
+              ],
+              [
+                -1.75,
+                0.086277
+              ],
+              [
+                -1.7,
+                0.094049
+              ],
+              [
+                -1.65,
+                0.102265
+              ],
+              [
+                -1.6,
+                0.110921
+              ],
+              [
+                -1.55,
+                0.120009
+              ],
+              [
+                -1.5,
+                0.129518
+              ],
+              [
+                -1.45,
+                0.139431
+              ],
+              [
+                -1.4,
+                0.149727
+              ],
+              [
+                -1.35,
+                0.160383
+              ],
+              [
+                -1.3,
+                0.171369
+              ],
+              [
+                -1.25,
+                0.182649
+              ],
+              [
+                -1.2,
+                0.194186
+              ],
+              [
+                -1.15,
+                0.205936
+              ],
+              [
+                -1.1,
+                0.217852
+              ],
+              [
+                -1.05,
+                0.229882
+              ],
+              [
+                -1.0,
+                0.241971
+              ],
+              [
+                -0.95,
+                0.254059
+              ],
+              [
+                -0.9,
+                0.266085
+              ],
+              [
+                -0.85,
+                0.277985
+              ],
+              [
+                -0.8,
+                0.289692
+              ],
+              [
+                -0.75,
+                0.301137
+              ],
+              [
+                -0.7,
+                0.312254
+              ],
+              [
+                -0.65,
+                0.322972
+              ],
+              [
+                -0.6,
+                0.333225
+              ],
+              [
+                -0.55,
+                0.342944
+              ],
+              [
+                -0.5,
+                0.352065
+              ],
+              [
+                -0.45,
+                0.360527
+              ],
+              [
+                -0.4,
+                0.36827
+              ],
+              [
+                -0.35,
+                0.37524
+              ],
+              [
+                -0.3,
+                0.381388
+              ],
+              [
+                -0.25,
+                0.386668
+              ],
+              [
+                -0.2,
+                0.391043
+              ],
+              [
+                -0.15,
+                0.394479
+              ],
+              [
+                -0.1,
+                0.396953
+              ],
+              [
+                -0.05,
+                0.398444
+              ],
+              [
+                0.0,
+                0.398942
+              ],
+              [
+                0.05,
+                0.398444
+              ],
+              [
+                0.1,
+                0.396953
+              ],
+              [
+                0.15,
+                0.394479
+              ],
+              [
+                0.2,
+                0.391043
+              ],
+              [
+                0.25,
+                0.386668
+              ],
+              [
+                0.3,
+                0.381388
+              ],
+              [
+                0.35,
+                0.37524
+              ],
+              [
+                0.4,
+                0.36827
+              ],
+              [
+                0.45,
+                0.360527
+              ],
+              [
+                0.5,
+                0.352065
+              ],
+              [
+                0.55,
+                0.342944
+              ],
+              [
+                0.6,
+                0.333225
+              ],
+              [
+                0.65,
+                0.322972
+              ],
+              [
+                0.7,
+                0.312254
+              ],
+              [
+                0.75,
+                0.301137
+              ],
+              [
+                0.8,
+                0.289692
+              ],
+              [
+                0.85,
+                0.277985
+              ],
+              [
+                0.9,
+                0.266085
+              ],
+              [
+                0.95,
+                0.254059
+              ],
+              [
+                1.0,
+                0.241971
+              ],
+              [
+                1.05,
+                0.229882
+              ],
+              [
+                1.1,
+                0.217852
+              ],
+              [
+                1.15,
+                0.205936
+              ],
+              [
+                1.2,
+                0.194186
+              ],
+              [
+                1.25,
+                0.182649
+              ],
+              [
+                1.3,
+                0.171369
+              ],
+              [
+                1.35,
+                0.160383
+              ],
+              [
+                1.4,
+                0.149727
+              ],
+              [
+                1.45,
+                0.139431
+              ],
+              [
+                1.5,
+                0.129518
+              ],
+              [
+                1.55,
+                0.120009
+              ],
+              [
+                1.6,
+                0.110921
+              ],
+              [
+                1.65,
+                0.102265
+              ],
+              [
+                1.7,
+                0.094049
+              ],
+              [
+                1.75,
+                0.086277
+              ],
+              [
+                1.8,
+                0.07895
+              ],
+              [
+                1.85,
+                0.072065
+              ],
+              [
+                1.9,
+                0.065616
+              ],
+              [
+                1.95,
+                0.059595
+              ],
+              [
+                2.0,
+                0.053991
+              ],
+              [
+                2.05,
+                0.048792
+              ],
+              [
+                2.1,
+                0.043984
+              ],
+              [
+                2.15,
+                0.03955
+              ],
+              [
+                2.2,
+                0.035475
+              ],
+              [
+                2.25,
+                0.03174
+              ],
+              [
+                2.3,
+                0.028327
+              ],
+              [
+                2.35,
+                0.025218
+              ],
+              [
+                2.4,
+                0.022395
+              ],
+              [
+                2.45,
+                0.019837
+              ],
+              [
+                2.5,
+                0.017528
+              ],
+              [
+                2.55,
+                0.015449
+              ],
+              [
+                2.6,
+                0.013583
+              ],
+              [
+                2.65,
+                0.011912
+              ],
+              [
+                2.7,
+                0.010421
+              ],
+              [
+                2.75,
+                0.009094
+              ],
+              [
+                2.8,
+                0.007915
+              ],
+              [
+                2.85,
+                0.006873
+              ],
+              [
+                2.9,
+                0.005953
+              ],
+              [
+                2.95,
+                0.005143
+              ],
+              [
+                3.0,
+                0.004432
+              ],
+              [
+                3.05,
+                0.00381
+              ],
+              [
+                3.1,
+                0.003267
+              ],
+              [
+                3.15,
+                0.002794
+              ],
+              [
+                3.2,
+                0.002384
+              ],
+              [
+                3.25,
+                0.002029
+              ],
+              [
+                3.3,
+                0.001723
+              ],
+              [
+                3.35,
+                0.001459
+              ],
+              [
+                3.4,
+                0.001232
+              ],
+              [
+                3.45,
+                0.001038
+              ],
+              [
+                3.5,
+                0.000873
+              ],
+              [
+                3.55,
+                0.000732
+              ],
+              [
+                3.6,
+                0.000612
+              ],
+              [
+                3.65,
+                0.00051
+              ],
+              [
+                3.7,
+                0.000425
+              ],
+              [
+                3.75,
+                0.000353
+              ],
+              [
+                3.8,
+                0.000292
+              ],
+              [
+                3.85,
+                0.000241
+              ],
+              [
+                3.9,
+                0.000199
+              ],
+              [
+                3.95,
+                0.000163
+              ],
+              [
+                4.0,
+                0.000134
+              ]
+            ],
+            "kind": "line"
+          }
+        ]
+      }
+    },
+    "answer": "Normal",
+    "explanation": "The curve concentrates probability near its center and has symmetric thinning tails.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12202,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A normal model doubles σ at fixed μ. What happens to the peak?",
+    "payload": {
+      "options": [
+        "It doubles",
+        "It falls to one quarter",
+        "It stays fixed",
+        "It halves"
+      ]
+    },
+    "answer": "It halves",
+    "explanation": "The normal density at its mean is inversely proportional to σ.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12203,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "An engineer reports N(70,100) with variance as the second parameter. How far above average is 85?",
+    "payload": {
+      "options": [
+        "3 standard deviations",
+        "10 standard deviations",
+        ".15 standard deviations",
+        "1.5 standard deviations"
+      ]
+    },
+    "answer": "1.5 standard deviations",
+    "explanation": "The SD is the square root of 100, so divide 15 by 10.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12204,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "One predicted word is recorded as correct or incorrect. Which model describes the indicator?",
+    "payload": {
+      "options": [
+        "Continuous uniform",
+        "Poisson",
+        "Bernoulli"
+      ]
+    },
+    "answer": "Bernoulli",
+    "explanation": "Only zero and one can occur in one trial.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12205,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A binary indicator has mean .8. Can an individual observation equal its mean?",
+    "payload": {
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "answer": "No",
+    "explanation": "The mean is a long-run success fraction outside the two possible outcomes.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12206,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A binomial model uses n=1. Which law has exactly the same distribution?",
+    "payload": {
+      "options": [
+        "Poisson with mean p",
+        "Continuous uniform on [0,1]",
+        "Bernoulli with the same p"
+      ]
+    },
+    "answer": "Bernoulli with the same p",
+    "explanation": "A single trial yields either zero or one success.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12207,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A batch has 20 independent predictions with the same correctness chance. Which exact model fits their success count?",
+    "payload": {
+      "options": [
+        "Binomial",
+        "Poisson",
+        "Bernoulli",
+        "Normal"
+      ]
+    },
+    "answer": "Binomial",
+    "explanation": "The count has a fixed ceiling and comes from identical independent binary trials.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12208,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A set of independent OCR tasks has widely varying success probabilities. Which binomial assumption fails?",
+    "payload": {
+      "options": [
+        "Common success probability",
+        "Fixed trial count"
+      ]
+    },
+    "answer": "Common success probability",
+    "explanation": "Independence alone cannot compensate for unequal probabilities.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12209,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Five fair tosses produce exactly three heads. Why multiply one pattern probability by ten?",
+    "payload": {
+      "options": [
+        "Ten possible head counts",
+        "Ten placements of the heads",
+        "Five choices of toss and two choices of face uniquely specify the pattern"
+      ]
+    },
+    "answer": "Ten placements of the heads",
+    "explanation": "Choosing three of five positions yields ten equally probable patterns.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12210,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A help desk gets independent arrivals at a steady rate. Which law models tickets in an hour?",
+    "payload": {
+      "options": [
+        "Normal with variance equal to one",
+        "Binomial with n equal to the average arrivals",
+        "Poisson"
+      ]
+    },
+    "answer": "Poisson",
+    "explanation": "A time window is fixed while the count has no predetermined number of trials.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12211,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A process averages six events per hour. Which parameter applies over 20 minutes?",
+    "payload": {
+      "options": [
+        "2",
+        ".3",
+        "6",
+        "18"
+      ]
+    },
+    "answer": "2",
+    "explanation": "The expected count scales with the length of the observation window.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12212,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "Requests arrive in tightly synchronized bursts. Which modeling claim is risky?",
+    "payload": {
+      "options": [
+        "A homogeneous Poisson process fits automatically",
+        "Nearby arrivals may be dependent"
+      ]
+    },
+    "answer": "A homogeneous Poisson process fits automatically",
+    "explanation": "Bursts can violate independence of increments and the constant-rate assumption.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12213,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A fair spinner selects any angle with constant density. Which arcs have equal probability?",
+    "payload": {
+      "options": [
+        "Equal-length arcs",
+        "All arcs with the same midpoint"
+      ]
+    },
+    "answer": "Equal-length arcs",
+    "explanation": "With constant density, probability scales with angular length.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12214,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A random delay is Uniform(2,10). Where is its mean?",
+    "payload": {
+      "options": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ]
+    },
+    "answer": "6",
+    "explanation": "The mean is the midpoint of the endpoints, including the offset of two.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12215,
+    "skill": "1.2.2",
+    "format": "single_select",
+    "difficulty": "medium",
+    "prompt": "A developer samples an integer from 1 to 10 with equal chances. Which distribution applies?",
+    "payload": {
+      "options": [
+        "Continuous uniform",
+        "Binomial with ten trials",
+        "Discrete uniform"
+      ]
+    },
+    "answer": "Discrete uniform",
+    "explanation": "Each integer receives mass .1 and values between integers have zero probability.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12216,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which changes occur when normal SD increases at fixed mean?",
+    "payload": {
+      "options": [
+        "A fixed central band captures less mass",
+        "The peak falls",
+        "The distribution becomes right-skewed",
+        "Total area increases"
+      ]
+    },
+    "answer": [
+      "The peak falls",
+      "A fixed central band captures less mass"
+    ],
+    "explanation": "The curve spreads symmetrically with unit total area.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12217,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A normal score has mean 50 and SD 5. Which claims hold approximately?",
+    "payload": {
+      "options": [
+        "68% lie from 45 to 55",
+        "99.7% lie from 45 to 55",
+        "95% lie from 40 to 60",
+        "About half lie below 50"
+      ]
+    },
+    "answer": [
+      "68% lie from 45 to 55",
+      "95% lie from 40 to 60",
+      "About half lie below 50"
+    ],
+    "explanation": "The empirical rule assigns 68%, 95% and 99.7% to one, two and three SDs respectively.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12218,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which are valid Bernoulli encodings?",
+    "payload": {
+      "options": [
+        "Record 1 if any word fails and 0 otherwise",
+        "Record 1 for approved and 0 otherwise",
+        "Record the total number of errors in a paragraph"
+      ]
+    },
+    "answer": [
+      "Record 1 for approved and 0 otherwise",
+      "Record 1 if any word fails and 0 otherwise"
+    ],
+    "explanation": "A single indicator can summarize a complex event but must have binary output.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12219,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "A Bernoulli variable has p=.2. What follows?",
+    "payload": {
+      "options": [
+        "Failure probability .2",
+        "Variance .16",
+        "Expected value .2",
+        "Zero occurs with probability .8"
+      ]
+    },
+    "answer": [
+      "Expected value .2",
+      "Variance .16",
+      "Zero occurs with probability .8"
+    ],
+    "explanation": "Failure has mass .8. Multiplying .2 by .8 yields the variance.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12220,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which assumptions justify a binomial count of correct words?",
+    "payload": {
+      "options": [
+        "Sampling until the first error",
+        "Independent binary outcomes in a fixed number of words",
+        "Same chance for each word"
+      ]
+    },
+    "answer": [
+      "Same chance for each word",
+      "Independent binary outcomes in a fixed number of words"
+    ],
+    "explanation": "The binomial counts successes in a predetermined set of iid trials.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12221,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For Binomial(10,.8), which results hold?",
+    "payload": {
+      "options": [
+        "Variance 1.6",
+        "SD equals 1.6",
+        "Mean 8",
+        "The actual count must equal 8"
+      ]
+    },
+    "answer": [
+      "Mean 8",
+      "Variance 1.6"
+    ],
+    "explanation": "The mean is np and variance is np times .2. A realization still varies.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12222,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "When can a Poisson count be a reasonable starting model?",
+    "payload": {
+      "options": [
+        "Independent arrivals at a steady rate",
+        "Exactly one mandatory arrival per interval",
+        "Rare defects across many independent opportunities as an approximation"
+      ]
+    },
+    "answer": [
+      "Independent arrivals at a steady rate",
+      "Rare defects across many independent opportunities as an approximation"
+    ],
+    "explanation": "A rate model allows variable counts. A fixed count has no such variation.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12223,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For a homogeneous Poisson process with four calls per hour, which claims hold?",
+    "payload": {
+      "options": [
+        "Half-hour expected count is two",
+        "Hourly count variance is four",
+        "Ten-minute mean is one",
+        "Half-hour SD is two"
+      ]
+    },
+    "answer": [
+      "Half-hour expected count is two",
+      "Hourly count variance is four"
+    ],
+    "explanation": "The count mean and variance equal the interval-specific rate parameter, so the half-hour SD is √2.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12224,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "For Uniform(−2,2), what follows?",
+    "payload": {
+      "options": [
+        "Density .25 inside the support",
+        "Probability .25 at exactly zero",
+        "Mean zero",
+        "Probability of a negative value is .5"
+      ]
+    },
+    "answer": [
+      "Mean zero",
+      "Density .25 inside the support",
+      "Probability of a negative value is .5"
+    ],
+    "explanation": "The support has length four, is centered at zero and assigns no mass to individual points.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12225,
+    "skill": "1.2.2",
+    "format": "multiple_select",
+    "difficulty": "medium",
+    "prompt": "Which examples have equally likely possible reported values by design?",
+    "payload": {
+      "options": [
+        "A random integer chosen uniformly from 0 to 9",
+        "A fair die",
+        "The number of heads in two fair flips"
+      ]
+    },
+    "answer": [
+      "A fair die",
+      "A random integer chosen uniformly from 0 to 9"
+    ],
+    "explanation": "Head counts 0, 1 and 2 occur in proportions 1:2:1.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12226,
+    "skill": "1.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Bell curves.",
+    "payload": {
+      "options": [
+        "Lower the peak",
+        "Transform to Z",
+        "Move the center"
+      ],
+      "items": [
+        "Mean shift",
+        "Larger SD",
+        "Standardization"
+      ]
+    },
+    "answer": [
+      "Move the center",
+      "Lower the peak",
+      "Transform to Z"
+    ],
+    "explanation": "Standardize by subtracting the mean and dividing by SD. Absolute standardized distance at most one defines the central band.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12227,
+    "skill": "1.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Single trials.",
+    "payload": {
+      "options": [
+        "Bernoulli variable",
+        "Indicator expectation",
+        "Indicator variance"
+      ],
+      "items": [
+        "One click indicator",
+        "Click chance p",
+        "p times its complement"
+      ]
+    },
+    "answer": [
+      "Bernoulli variable",
+      "Indicator expectation",
+      "Indicator variance"
+    ],
+    "explanation": "A Bernoulli indicator has two possible outcomes. Summing several such trials can produce intermediate counts.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12228,
+    "skill": "1.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Trial assumptions.",
+    "payload": {
+      "options": [
+        "No trial informs another",
+        "Known n",
+        "Common p"
+      ],
+      "items": [
+        "Fixed trial count",
+        "Shared success chance",
+        "Independent repetitions"
+      ]
+    },
+    "answer": [
+      "Known n",
+      "Common p",
+      "No trial informs another"
+    ],
+    "explanation": "The binomial model needs fixed trial count, independent trials and unchanged success probability. Stopping early or depleting the pool breaks these conditions.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12229,
+    "skill": "1.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Arrival models.",
+    "payload": {
+      "options": [
+        "Question homogeneous process",
+        "Possible Poisson approximation",
+        "Expected count"
+      ],
+      "items": [
+        "Rate per hour × hours",
+        "Fixed trials with rare success",
+        "Bursty arrivals"
+      ]
+    },
+    "answer": [
+      "Expected count",
+      "Possible Poisson approximation",
+      "Question homogeneous process"
+    ],
+    "explanation": "Exposure at a constant independent event rate suggests Poisson counts. Fixed opportunities with independent identical success chances suggest binomial counts.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12230,
+    "skill": "1.2.2",
+    "format": "match",
+    "difficulty": "medium",
+    "prompt": "Match each entry with its interpretation. Uniform support.",
+    "payload": {
+      "options": [
+        "Expected value",
+        "Density height",
+        "Equal probability inside support"
+      ],
+      "items": [
+        "Equal-length intervals",
+        "Midpoint",
+        "Reciprocal range"
+      ]
+    },
+    "answer": [
+      "Equal probability inside support",
+      "Expected value",
+      "Density height"
+    ],
+    "explanation": "Uniformity assigns equal mass to finite alternatives or equal density across a continuous interval. Interval mass scales with length.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12231,
+    "skill": "1.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort normal observations with mean 60 and SD 5.",
+    "payload": {
+      "options": [
+        "Within one SD inclusive",
+        "More than one SD away"
+      ],
+      "items": [
+        "57",
+        "68",
+        "65",
+        "48"
+      ]
+    },
+    "answer": [
+      "Within one SD inclusive",
+      "More than one SD away",
+      "Within one SD inclusive",
+      "More than one SD away"
+    ],
+    "explanation": "Standardize by subtracting the mean and dividing by SD. Absolute standardized distance at most one defines the central band.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12232,
+    "skill": "1.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort random variables by outcome range.",
+    "payload": {
+      "options": [
+        "Binary indicator",
+        "Count with more than two possible values"
+      ],
+      "items": [
+        "Errors on ten words",
+        "Invoice paid today or not",
+        "Heads in three flips",
+        "Word recognized or missed"
+      ]
+    },
+    "answer": [
+      "Count with more than two possible values",
+      "Binary indicator",
+      "Count with more than two possible values",
+      "Binary indicator"
+    ],
+    "explanation": "A Bernoulli indicator has two possible outcomes. Summing several such trials can produce intermediate counts.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12233,
+    "skill": "1.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort experiments for an ordinary binomial model.",
+    "payload": {
+      "options": [
+        "Violates an assumption",
+        "Fits assumptions"
+      ],
+      "items": [
+        "Stop at first success",
+        "Draw without replacement from a small mixed urn",
+        "Ten independent equal-risk checks",
+        "Eight independent fair tosses"
+      ]
+    },
+    "answer": [
+      "Violates an assumption",
+      "Violates an assumption",
+      "Fits assumptions",
+      "Fits assumptions"
+    ],
+    "explanation": "The binomial model needs fixed trial count, independent trials and unchanged success probability. Stopping early or depleting the pool breaks these conditions.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12234,
+    "skill": "1.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Choose a count model under independent constant rates or equal trial probabilities.",
+    "payload": {
+      "options": [
+        "Binomial",
+        "Poisson"
+      ],
+      "items": [
+        "Flaws per square meter",
+        "Defects among 30 chips",
+        "Correct answers in 12 guesses",
+        "Calls arriving in an hour"
+      ]
+    },
+    "answer": [
+      "Poisson",
+      "Binomial",
+      "Binomial",
+      "Poisson"
+    ],
+    "explanation": "Exposure at a constant independent event rate suggests Poisson counts. Fixed opportunities with independent identical success chances suggest binomial counts.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12235,
+    "skill": "1.2.2",
+    "format": "drag_drop",
+    "difficulty": "medium",
+    "prompt": "Sort uniform mechanisms.",
+    "payload": {
+      "options": [
+        "Discrete uniform",
+        "Continuous uniform"
+      ],
+      "items": [
+        "Fair six-sided die",
+        "Uniform real number between 0 and 1",
+        "Random angle on a circle",
+        "One randomly selected employee ID"
+      ]
+    },
+    "answer": [
+      "Discrete uniform",
+      "Continuous uniform",
+      "Continuous uniform",
+      "Discrete uniform"
+    ],
+    "explanation": "Uniformity assigns equal mass to finite alternatives or equal density across a continuous interval. Interval mass scales with length.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12236,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A bell model assigns some probability to negative processing times. How should this be assessed?",
+    "payload": {},
+    "answer": [
+      "Normal support extends below zero. Check whether the impossible tail is negligible before using the approximation."
+    ],
+    "explanation": "Normal support extends below zero. Check whether the impossible tail is negligible before using the approximation.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Normal support extends below zero",
+        "Check whether the impossible tail is negligible before using the approximation"
+      ],
+      "concepts": [
+        "Normal models",
+        "Check whether the impossible tail is negligible before using the approximation"
+      ],
+      "misconceptions": [
+        "Assuming symmetry prevents negatives"
+      ],
+      "example_feedback": "A complete response also explains why. Check whether the impossible tail is negligible before using the approximation."
+    }
+  },
+  {
+    "id": 12237,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "What does doubling a Normal model’s spread at a fixed mean do to its central peak?",
+    "payload": {},
+    "answer": [
+      "The peak becomes lower. Mass spreads across a wider range while total area stays one."
+    ],
+    "explanation": "The peak becomes lower. Mass spreads across a wider range while total area stays one.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The peak becomes lower",
+        "Mass spreads across a wider range while total area stays one"
+      ],
+      "concepts": [
+        "Normal models",
+        "Mass spreads across a wider range while total area stays one"
+      ],
+      "misconceptions": [
+        "Doubling the peak too"
+      ],
+      "example_feedback": "A complete response also explains why. Mass spreads across a wider range while total area stays one."
+    }
+  },
+  {
+    "id": 12238,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Model whether a single build succeeds and interpret the indicator mean.",
+    "payload": {},
+    "answer": [
+      "Use one Bernoulli indicator with success coded one. Its expectation equals the success probability."
+    ],
+    "explanation": "Use one Bernoulli indicator with success coded one. Its expectation equals the success probability.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Use one Bernoulli indicator with success coded one",
+        "Its expectation equals the success probability"
+      ],
+      "concepts": [
+        "Binary trials",
+        "Its expectation equals the success probability"
+      ],
+      "misconceptions": [
+        "Using the build duration as the indicator"
+      ],
+      "example_feedback": "A complete response also explains why. Its expectation equals the success probability."
+    }
+  },
+  {
+    "id": 12239,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A QA check can pass, fail or be deferred. How could a binary trial be defined honestly?",
+    "payload": {},
+    "answer": [
+      "Define success as pass and group other outcomes as nonpass. The resulting model loses the fail versus deferred distinction."
+    ],
+    "explanation": "Define success as pass and group other outcomes as nonpass. The resulting model loses the fail versus deferred distinction.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Define success as pass and group other outcomes as nonpass",
+        "The resulting model loses the fail versus deferred distinction"
+      ],
+      "concepts": [
+        "Binary trials",
+        "The resulting model loses the fail versus deferred distinction"
+      ],
+      "misconceptions": [
+        "Calling three separate states Bernoulli"
+      ],
+      "example_feedback": "A complete response also explains why. The resulting model loses the fail versus deferred distinction."
+    }
+  },
+  {
+    "id": 12240,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Defend or reject a binomial model for ten retries while a service progressively recovers.",
+    "payload": {},
+    "answer": [
+      "The success probability likely changes. A standard binomial count assumes constant probability and independent trials."
+    ],
+    "explanation": "The success probability likely changes. A standard binomial count assumes constant probability and independent trials.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The success probability likely changes",
+        "A standard binomial count assumes constant probability and independent trials"
+      ],
+      "concepts": [
+        "Binomial counts",
+        "A standard binomial count assumes constant probability and independent trials"
+      ],
+      "misconceptions": [
+        "Using fixed trial count alone"
+      ],
+      "example_feedback": "A complete response also explains why. A standard binomial count assumes constant probability and independent trials."
+    }
+  },
+  {
+    "id": 12241,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "How do the number of attempts and accuracy determine expected correct answers for independent identical trials?",
+    "payload": {},
+    "answer": [
+      "The expected count is np. Each success indicator contributes p in expectation."
+    ],
+    "explanation": "The expected count is np. Each success indicator contributes p in expectation.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The expected count is np",
+        "Each success indicator contributes p in expectation"
+      ],
+      "concepts": [
+        "Binomial counts",
+        "Each success indicator contributes p in expectation"
+      ],
+      "misconceptions": [
+        "Reporting p as the count"
+      ],
+      "example_feedback": "A complete response also explains why. Each success indicator contributes p in expectation."
+    }
+  },
+  {
+    "id": 12242,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "An hourly event rate is used for a ten-minute monitoring window. Explain the Poisson adjustment.",
+    "payload": {},
+    "answer": [
+      "Divide the hourly mean by six for constant intensity. The parameter counts expected events in the chosen exposure."
+    ],
+    "explanation": "Divide the hourly mean by six for constant intensity. The parameter counts expected events in the chosen exposure.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Divide the hourly mean by six for constant intensity",
+        "The parameter counts expected events in the chosen exposure"
+      ],
+      "concepts": [
+        "Poisson rates",
+        "The parameter counts expected events in the chosen exposure"
+      ],
+      "misconceptions": [
+        "Keeping the hourly parameter"
+      ],
+      "example_feedback": "A complete response also explains why. The parameter counts expected events in the chosen exposure."
+    }
+  },
+  {
+    "id": 12243,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Why might a burst of retries after each crash defy a simple Poisson process?",
+    "payload": {},
+    "answer": [
+      "One event triggers additional events. Counts in separated intervals can become dependent."
+    ],
+    "explanation": "One event triggers additional events. Counts in separated intervals can become dependent.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "One event triggers additional events",
+        "Counts in separated intervals can become dependent"
+      ],
+      "concepts": [
+        "Poisson rates",
+        "Counts in separated intervals can become dependent"
+      ],
+      "misconceptions": [
+        "Assuming every timestamped count is Poisson"
+      ],
+      "example_feedback": "A complete response also explains why. Counts in separated intervals can become dependent."
+    }
+  },
+  {
+    "id": 12244,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "A random wait is uniform from 2 to 8 minutes. Compare the first and last minute of that range.",
+    "payload": {},
+    "answer": [
+      "Each has probability one sixth. Equal lengths receive equal mass inside the support."
+    ],
+    "explanation": "Each has probability one sixth. Equal lengths receive equal mass inside the support.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "Each has probability one sixth",
+        "Equal lengths receive equal mass inside the support"
+      ],
+      "concepts": [
+        "Uniform models",
+        "Equal lengths receive equal mass inside the support"
+      ],
+      "misconceptions": [
+        "Giving longer waits greater density"
+      ],
+      "example_feedback": "A complete response also explains why. Equal lengths receive equal mass inside the support."
+    }
+  },
+  {
+    "id": 12245,
+    "skill": "1.2.2",
+    "format": "subjective",
+    "difficulty": "medium",
+    "prompt": "Someone proposes a constant positive density over all real temperatures. Explain the normalization problem.",
+    "payload": {},
+    "answer": [
+      "The total area would be infinite. A positive constant uniform density needs bounded total support length."
+    ],
+    "explanation": "The total area would be infinite. A positive constant uniform density needs bounded total support length.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1,
+    "rubric": {
+      "max_marks": 2,
+      "criteria": [
+        "The total area would be infinite",
+        "A positive constant uniform density needs bounded total support length"
+      ],
+      "concepts": [
+        "Uniform models",
+        "A positive constant uniform density needs bounded total support length"
+      ],
+      "misconceptions": [
+        "Treating constant height as sufficient"
+      ],
+      "example_feedback": "A complete response also explains why. A positive constant uniform density needs bounded total support length."
+    }
+  },
+  {
+    "id": 12246,
+    "skill": "1.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For 12 independent trials with p=.25, enter the expected number of successes.",
+    "payload": {},
+    "answer": [
+      "3"
+    ],
+    "explanation": "The binomial mean is np, or 12 × .25.",
+    "concept": "Binomial counts",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12247,
+    "skill": "1.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "For a Poisson count with mean 9, enter the SD.",
+    "payload": {},
+    "answer": [
+      "3"
+    ],
+    "explanation": "Variance equals nine and SD is its square root.",
+    "concept": "Poisson rates",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12248,
+    "skill": "1.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "What is the variance of a Bernoulli(.5) variable?",
+    "payload": {},
+    "answer": [
+      "0.25"
+    ],
+    "explanation": "Multiply p by its complement.",
+    "concept": "Binary trials",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12249,
+    "skill": "1.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "Mean 40, SD 5, observation 30. Enter the signed Z-score.",
+    "payload": {},
+    "answer": [
+      "-2"
+    ],
+    "explanation": "Subtract 40 then divide by five.",
+    "concept": "Normal models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  },
+  {
+    "id": 12250,
+    "skill": "1.2.2",
+    "format": "fill_blank",
+    "difficulty": "medium",
+    "prompt": "A continuous uniform clock spans 0 to 20 minutes. Enter its density per minute inside the support.",
+    "payload": {},
+    "answer": [
+      "0.05"
+    ],
+    "explanation": "Unit area spread over twenty minutes requires height 1/20.",
+    "concept": "Uniform models",
+    "reference": "learn/1.2.2",
+    "review": "author-reviewed",
+    "version": 1
+  }
+]
