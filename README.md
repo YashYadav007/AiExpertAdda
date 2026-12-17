@@ -8,9 +8,11 @@ AI Expert Adda is a locally hosted study space for colleagues preparing for the 
 
 ## Start on Windows
 
-Install Python 3.12 with the Python launcher and Node.js 22.12 or later. Extract or clone the repository into a writable local folder on an NTFS volume. From Command Prompt in the project root, run:
+Install Git for Windows, Python 3.12 with the Python launcher, and Node.js 22.12 or later. Open Command Prompt in a writable local folder on an NTFS volume and run these commands for first-time setup:
 
 ```bat
+git clone https://github.com/YashYadav007/ai-expert-adda.git
+cd ai-expert-adda
 scripts\setup.cmd
 scripts\create-admin.cmd adda-admin "Site Administrator"
 scripts\start.cmd
@@ -18,7 +20,9 @@ scripts\start.cmd
 
 Enter and confirm a unique administrator password when prompted. The minimum length is 12 characters. Open [http://127.0.0.1:3000](http://127.0.0.1:3000) and sign in. Open **Administration** using the settings icon, then create an individual student account for each colleague.
 
-The server runs in the startup terminal. Press **Ctrl+C** for a graceful shutdown. From a second Command Prompt, `scripts\stop.cmd` stops the process recorded by the startup script. Restart with `scripts\start.cmd`.
+If you downloaded the source ZIP, extract it, open Command Prompt inside `ai-expert-adda`, and start at `scripts\setup.cmd`.
+
+On subsequent runs, open Command Prompt in `ai-expert-adda` and run `scripts\start.cmd`. The server runs in that terminal. Press **Ctrl+C** for a graceful shutdown, or run `scripts\stop.cmd` from a second Command Prompt.
 
 Setup needs access to the approved Python and npm package registries. After setup, the application serves the compiled frontend, API, guide and fonts from the same machine and works without any external service.
 
