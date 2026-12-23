@@ -1,2 +1,3 @@
 @echo off
-powershell -NoProfile -File "%~dp0stop.ps1"
+cd /d "%~dp0.."
+"%CD%\.venv\Scripts\python.exe" -m backend.manage stop

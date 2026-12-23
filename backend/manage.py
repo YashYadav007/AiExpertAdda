@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import uvicorn
+from .server_control import request_stop, serve_with_lock
 from .storage import ROOT, database, db_path, migrate, password_hash
 
 def create_admin(username, name):
@@ -55,14 +56,11 @@ def serve():
                                 and not (cert and key and os.getenv("ADDA_SECURE_COOKIE")=="1")):
         raise SystemExit("Network hosting requires an approved TLS certificate, key and ADDA_SECURE_COOKIE=1.")
     port=int(os.getenv("ADDA_PORT","3000"))
-    pid=ROOT/"data"/"server.pid"
-    pid.parent.mkdir(exist_ok=True)
-    with pid.open("x",encoding="ascii") as file:
-        file.write(str(os.getpid()))
-    try:
-        uvicorn.run("backend.main:app",host=host,port=port,ssl_certfile=cert,ssl_keyfile=key,proxy_headers=False)
-    finally:
-        pid.unlink(missing_ok=True)
+    config = uvicorn.Config(
+        "backend.main:app", host=host, port=port, ssl_certfile=cert,
+        ssl_keyfile=key, proxy_headers=False,
+    )
+    serve_with_lock(config, ROOT / "data")
 
 def main():
     parser=argparse.ArgumentParser()
@@ -72,6 +70,7 @@ def main():
     admin.add_argument("name")
     commands.add_parser("migrate")
     commands.add_parser("serve")
+    commands.add_parser("stop")
     backup=commands.add_parser("backup")
     backup.add_argument("destination",nargs="?")
     restore=commands.add_parser("restore")
@@ -84,6 +83,8 @@ def main():
         migrate()
     elif args.command=="serve":
         serve()
+    elif args.command=="stop":
+        request_stop(ROOT / "data")
     elif args.command=="backup":
         stamp=datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S-%f")
         print(copy_database(db_path(),args.destination or ROOT/"backups"/f"adda-{stamp}.sqlite3"))

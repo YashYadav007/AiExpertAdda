@@ -26,6 +26,10 @@ On subsequent runs, open Command Prompt in the project folder and run `scripts\s
 
 Setup needs access to the approved Python and npm package registries. After setup, the application serves the compiled frontend, API, guide and fonts from the same machine and works without any external service.
 
+### If startup says server.pid already exists
+
+Older launchers left a PID file behind if the server window closed abruptly. Pull the latest update and restart. The launcher now uses an operating system lock that expires when the process exits. If a server is still running, use that window or stop it before starting again. For an older launch, press Ctrl+C in its terminal.
+
 ### If the page is blank
 
 Run `scripts\setup.cmd` again and check that it finishes successfully. Then run `scripts\start.cmd` and leave that terminal open. Wait for Uvicorn to print its listening address, then open that address in Chrome or Edge. The default is [http://127.0.0.1:3000](http://127.0.0.1:3000). The startup script serves both the page and its API. Opening `index.html` directly or serving the source folder with Live Server skips that startup path.
