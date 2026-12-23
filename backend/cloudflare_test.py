@@ -21,7 +21,7 @@ def main():
         raise SystemExit("Run scripts\\setup.cmd first.")
 
     with tempfile.TemporaryDirectory(prefix="adda-demo-") as folder:
-        os.environ.update(ADDA_DB=str(Path(folder) / "demo.sqlite3"), ADDA_SECURE_COOKIE="1")
+        os.environ.update(ADDA_DB=str(Path(folder) / "demo.sqlite3"), ADDA_SECURE_COOKIE="1", ADDA_GEMINI_GRADING="0")
         migrate()
         password = secrets.token_urlsafe(16)
         with database() as db:

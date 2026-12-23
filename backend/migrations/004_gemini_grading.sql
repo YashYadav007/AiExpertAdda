@@ -1,0 +1,2 @@
+ALTER TABLE attempts ADD COLUMN gemini INTEGER NOT NULL DEFAULT 0 CHECK(gemini IN (0,1));
+ALTER TABLE responses ADD COLUMN gemini_review TEXT;

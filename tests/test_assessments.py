@@ -170,6 +170,37 @@ class Attempts(unittest.TestCase):
         self.assertEqual(stats['correct'],sum(q['format']!='subjective' for q in a['questions']))
         self.assertLess(stats['estimate'],1)
 
+    def test_gemini_follow_up_and_points(self):
+        with patch("backend.assessment.gemini_grading.configured", return_value=True), patch(
+            "backend.assessment.gemini_grading.grade",
+            side_effect=[(.5, "Explain the denominator.", "Which group is eligible?"),
+                         (1, "Complete reasoning.", "")],
+        ) as grade_answer:
+            attempt = self.start(level='skill', scope='1.1.2', feedback='practice',
+                                 subjective=True, gemini=True, size=10)
+            positions = [i for i, q in enumerate(attempt['questions'], 1) if q['format'] == 'subjective']
+            i = positions[0]
+            answer = 'Partial response'
+            self.update(attempt, i, answer, 'check', 422)
+            attempt = self.update(attempt, i, answer, 'submit')
+            self.assertIsNone(attempt['points'])
+            path = f"{self.base}/{attempt['id']}/written/{i}"
+            self.assertEqual(self.login('student2').post(path, json={'action': 'grade'}).status_code, 404)
+
+            result = self.client.post(path, json={'action': 'grade'}).json()
+            self.assertEqual(result['questions'][i-1]['gemini_review']['follow_up'], 'Which group is eligible?')
+            self.assertNotIn('rubric', result['questions'][i-1])
+            self.assertEqual(self.client.post(path, json={'action': 'grade'}).json(), result)
+            self.assertEqual(grade_answer.call_count, 1)
+
+            result = self.client.post(path, json={'action': 'reply', 'reply': 'Users with an alert.'}).json()
+            self.assertEqual(result['points'], 30)
+            self.assertEqual(result['grading_pending'], 0)
+            self.assertEqual(result['questions'][i-1]['score'], 1)
+            self.assertEqual(self.client.get(self.base).json()[0]['points'], 30)
+            self.client.post(path, json={'action': 'reply', 'reply': 'Retry'})
+            self.assertEqual(grade_answer.call_count, 2)
+
     def test_exam_history_adaptation(self):
         config=Start(**self.config,request_id=uuid4())
         with database() as db:

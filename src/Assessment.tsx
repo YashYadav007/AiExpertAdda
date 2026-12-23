@@ -24,6 +24,14 @@ type Question = {
   answer?: string | string[];
   score?: number | null;
   explanation?: string;
+  gemini_review?: {
+    initial_score: number;
+    initial_feedback: string;
+    follow_up: string;
+    reply?: string;
+    skipped?: boolean;
+    final_feedback?: string;
+  } | null;
   rubric?: {
     criteria: string[];
     max_marks: number;
@@ -43,6 +51,9 @@ type Summary = {
   correct: number | null;
   total: number;
   size: number;
+  points: number | null;
+  gemini: number;
+  grading_pending: number;
 };
 type Attempt = Summary & {
   questions: Question[];
@@ -207,7 +218,7 @@ function Answer({
   if (q.format === "subjective")
     return (
       <label>
-        Your answer · self-review only
+        Your written answer
         <textarea
           rows={7}
           maxLength={8000}
@@ -252,14 +263,78 @@ function Answer({
     </>
   );
 }
-function Results({ a, go }: { a: Attempt; go: Props["go"] }) {
-  const objective = a.questions.filter((q) => !q.rubric);
+function WrittenGrade({
+  q, a, position, api, csrf, onUpdate,
+}: { q: Question; a: Attempt; position: number; onUpdate: (a: Attempt) => void } &
+   Pick<Props, "api" | "csrf">) {
+  const [reply, setReply] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const review = q.gemini_review;
+  const pending = q.score == null;
+  async function grade(action: "grade" | "reply" | "skip") {
+    setBusy(true);
+    setError("");
+    try {
+      onUpdate(await api<Attempt>(
+        `attempts/${a.id}/written/${position}`, "POST", { action, reply }, csrf,
+      ));
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <section className="solution">
+      {review && (
+        <>
+          <p>Gemini feedback — {review.final_feedback || review.initial_feedback}</p>
+          <p>{pending ? "Initial credit" : "Written answer credit"}{" "}
+             {Math.round(100 * (q.score ?? review.initial_score))}%</p>
+        </>
+      )}
+      {pending && !review && (
+        <button disabled={busy} onClick={() => void grade("grade")}>
+          Grade written answer with Gemini
+        </button>
+      )}
+      {review?.follow_up && (
+        <>
+          <p><strong>Follow-up for this question</strong></p>
+          <p>{review.follow_up}</p>
+          {pending ? (
+            <>
+              <label>
+                Your follow-up answer
+                <textarea maxLength={8000} rows={4} value={reply}
+                  onChange={(e) => setReply(e.target.value)} disabled={busy} />
+              </label>
+              <button disabled={busy || !reply.trim()} onClick={() => void grade("reply")}>
+                Grade follow-up
+              </button>{" "}
+              <button disabled={busy} onClick={() => void grade("skip")}>
+                Keep initial credit
+              </button>
+            </>
+          ) : review.reply ? <p>Your follow-up answer — {review.reply}</p> : <p>Follow-up skipped.</p>}
+        </>
+      )}
+      {busy && <p role="status">Waiting for Gemini…</p>}
+      {error && <p role="alert">{error}</p>}
+    </section>
+  );
+}
+
+function Results({ a, go, api, csrf, onUpdate }: {
+  a: Attempt; onUpdate: (value: Attempt) => void;
+} & Pick<Props, "go" | "api" | "csrf">) {
+  const objective = a.questions.filter((q) => q.format !== "subjective");
   const right = objective.filter((q) => q.score === 1).length;
   const wrong = objective.filter((q) => q.score === 0);
   const skipped = a.questions.filter((q) => !answered(q.value)).length;
-  const pending = a.questions.filter(
-    (q) => q.rubric && answered(q.value),
-  ).length;
+  const written = a.questions.filter((q) => q.format === "subjective");
+  const weak = a.questions.filter((q) => q.score != null && q.score < 1 && q.skill);
   function breakdown(by: "skill" | "format") {
     return (
       <section>
@@ -270,13 +345,14 @@ function Results({ a, go }: { a: Attempt; go: Props["go"] }) {
             <div className="result-row" key={key}>
               <span>{by === "skill" ? title(key) : labels[key]}</span>
               <b>
-                {set[0].rubric && by === "format"
-                  ? "Self-review"
-                  : set.filter((q) => !q.rubric).length
-                    ? set.filter((q) => q.score === 1).length +
-                      " / " +
-                      set.filter((q) => !q.rubric).length
-                    : "—"}
+                {(() => {
+                  const scored = set.filter((q) => q.format !== "subjective" || a.gemini);
+                  if (!scored.length) return "Self-review";
+                  if (scored.some((q) => q.format === "subjective" && answered(q.value) && q.score == null))
+                    return "Pending grading";
+                  const earned = scored.reduce((sum, q) => sum + (q.score ?? 0), 0);
+                  return earned + " / " + scored.length;
+                })()}
               </b>
             </div>
           );
@@ -286,28 +362,32 @@ function Results({ a, go }: { a: Attempt; go: Props["go"] }) {
   }
   return (
     <>
+      <p>Total score</p>
+      <h1>{a.points == null ? "Grading pending" : a.points + " / 300"}</h1>
+      {a.grading_pending > 0 && <p>Open the pending written answers below to finish grading.</p>}
       <p>Objective score</p>
-      <h1>
+      <h2>
         {objective.length
           ? right + " / " + objective.length
           : "No objective items"}
-      </h1>
+      </h2>
       <p>
         {right} correct · {wrong.length} incorrect · {skipped} unanswered ·{" "}
-        {pending} pending self-review
+        {a.gemini ? a.grading_pending + " written answers pending" : written.length + " self-review items"}
       </p>
       <p>
-        Unanswered objective questions count toward the total. Written answers
-        are excluded.
+        {a.gemini
+          ? "Objective and written questions have equal weight. Unanswered items earn zero."
+          : "The total uses objective questions. Written answers are for self-review."}
       </p>
       <div className="breakdown">
         {breakdown("skill")}
         {breakdown("format")}
       </div>
-      {wrong.length > 0 && (
+      {weak.length > 0 && (
         <>
           <h3>Revisit these lessons</h3>
-          {[...new Set(wrong.map((q) => q.skill!))].map((id) => (
+          {[...new Set(weak.map((q) => q.skill!))].map((id) => (
             <p key={id}>
               <a href={"#learn/" + id}>{title(id)}</a>
             </p>
@@ -316,7 +396,7 @@ function Results({ a, go }: { a: Attempt; go: Props["go"] }) {
       )}
       <h2>Answer review</h2>
       {a.questions.map((q, i) => (
-        <details key={q.id}>
+        <details key={q.id} open={a.gemini && q.format === "subjective" && answered(q.value) && q.score == null ? true : undefined}>
           <summary>
             {i + 1}. {q.prompt}{" "}
             <b>
@@ -324,8 +404,10 @@ function Results({ a, go }: { a: Attempt; go: Props["go"] }) {
               ·{" "}
               {!answered(q.value)
                 ? "Unanswered"
-                : q.rubric
-                  ? "Self-review"
+                : q.format === "subjective"
+                  ? a.gemini
+                    ? q.score == null ? "Pending grading" : Math.round(q.score * 100) + "% credit"
+                    : "Self-review"
                   : q.score
                     ? "Correct"
                     : "Incorrect"}
@@ -333,7 +415,10 @@ function Results({ a, go }: { a: Attempt; go: Props["go"] }) {
           </summary>
           <Graph q={q} />
           <p>Your answer — {display(q, q.value)}</p>
-          <Review q={q} />
+          {!!a.gemini && q.format === "subjective" && answered(q.value) && (
+            <WrittenGrade q={q} a={a} position={i + 1} api={api} csrf={csrf} onUpdate={onUpdate} />
+          )}
+          {(q.answer || q.explanation) && <Review q={q} />}
         </details>
       ))}
       <button onClick={() => go("test")}>Choose another test</button>
@@ -346,6 +431,15 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
     [level, L] = useState("domain"),
     [message, M] = useState(""),
     [busy, B] = useState(false);
+  const [geminiAvailable, setGeminiAvailable] = useState(false);
+  const [includeWritten, setIncludeWritten] = useState(true);
+  useEffect(() => {
+    if (!id && !historyOnly) {
+      api<{ enabled: boolean }>("attempts/grading")
+        .then((value) => setGeminiAvailable(value.enabled))
+        .catch(() => setGeminiAvailable(false));
+    }
+  }, [id, historyOnly]);
   const [saved, S] = useState(""),
     [confirm, C] = useState(false);
   const revision = useRef(0),
@@ -398,6 +492,7 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
           ...data,
           size: Number(data.size),
           subjective: !!data.subjective,
+          gemini: !!data.gemini,
           request_id: key,
         },
         csrf,
@@ -489,9 +584,7 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
           </span>
           <strong>
             {h.submitted_at
-              ? h.total
-                ? h.correct + " / " + h.total
-                : "Self-review"
+              ? h.points == null ? "Grading pending" : h.points + " / 300"
               : "Resume"}
           </strong>
         </button>
@@ -580,9 +673,18 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
                 </select>
               </label>
               <label className="check">
-                <input type="checkbox" name="subjective" defaultChecked />{" "}
-                Include written questions for self-review
+                <input type="checkbox" name="subjective" checked={includeWritten}
+                  onChange={(e) => setIncludeWritten(e.target.checked)} />{" "}
+                Include written questions
               </label>
+              {geminiAvailable && (
+                <label className="check">
+                  <input type="checkbox" name="gemini" disabled={!includeWritten} />{" "}
+                  Count written answers toward the score with Gemini. Your responses and the
+                  relevant question and rubric are sent to Google for grading. Partial credit
+                  can trigger one follow-up after submission.
+                </label>
+              )}
             </div>
             <button className="primary" disabled={busy}>
               Start test
@@ -593,7 +695,7 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
       ) : !a || !q ? (
         <p>Opening attempt…</p>
       ) : a.submitted_at ? (
-        <Results a={a} go={go} />
+        <Results a={a} go={go} api={api} csrf={csrf} onUpdate={A} />
       ) : (
         <>
           <div className="test-status">
@@ -641,7 +743,7 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
           {q.checked ? (
             <Review q={q} />
           ) : (
-            a.feedback === "practice" && (
+            a.feedback === "practice" && !(a.gemini && q.format === "subjective") && (
               <button
                 className="primary"
                 disabled={!answered(q.value) || busy}
