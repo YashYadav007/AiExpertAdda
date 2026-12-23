@@ -32,6 +32,31 @@ Run `scripts\setup.cmd` again and check that it finishes successfully. Then run 
 
 If Uvicorn reports that port 3000 is already in use, set `ADDA_PORT=3001` in `.env`, start again and open [http://127.0.0.1:3001](http://127.0.0.1:3001). If the correct address still fails, check the first red error in **F12 → Console** or the first failed `/assets/` request in **Network**.
 
+## Grade written answers with Gemini CLI on Windows
+
+From the project folder in Command Prompt, run these commands one at a time.
+
+~~~bat
+git pull --ff-only origin main
+scripts\setup.cmd
+scripts\gemini-setup.cmd
+gemini
+~~~
+
+In Gemini CLI, sign in with your authorized Google account. Exit the CLI after signing in. If the command is missing after installation, reopen Command Prompt. Stop any running Adda server with Ctrl+C, then run the command below.
+
+~~~bat
+scripts\start-gemini.cmd
+~~~
+
+Open http://127.0.0.1:3000 and select **Include written questions** and **Count written answers toward the score with Gemini** when setting up a test. Submitting starts written grading. If grading is interrupted, reopen the test and select **Grade written answer with Gemini** on the pending item. A partial answer gets one follow-up on the same question. Answer it for a chance to earn the remaining credit or keep the initial credit. A retry after an error uses the same follow-up.
+
+Test scores are shown out of **300**. All scored items have equal weight. In a five-item test with written grading enabled, full credit is 60 points per item. In a ten-item test it is 30. With self-review, the points are distributed over the objective items. An omitted scored item earns zero. When an answered written item still needs a grade or follow-up, the total stays pending. Adaptive tests direct more questions to weaker skills and concepts based on completed scoring, including written answers when available.
+
+Gemini runs under the Windows user who starts Adda. Google receives the written response, the question, its rubric and any follow-up answer. Use an authorized account and approved study material. Ordinary startup and the Cloudflare Quick Tunnel demo work without Gemini. If Gemini grading is temporarily unavailable, your answers stay saved and you can retry from the attempt history. The test setup checks whether the CLI is installed. Google sign-in and quota are verified when grading starts.
+
+If the CLI is installed in a custom location, set ADDA_GEMINI_ENTRY to the absolute path of the installed Gemini CLI dist/index.js before starting Adda. Use a dedicated CLI profile without custom context or extensions for grading.
+
 ## Test from a phone or another network with Cloudflare
 
 After setup, install Cloudflare's tunnel client once in Windows Command Prompt.
@@ -65,7 +90,7 @@ scripts\start.cmd
 
 Choose **Tests** in the main navigation. Pick the Statistics domain, one subdomain or one skill, then select five or ten questions. Standard spreads coverage, Adaptive uses your history and Revision starts with outstanding errors. Practice lets you check and lock individual answers. Exam withholds explanations until submission. Leave written questions enabled for rubric-based self-review or clear the checkbox for an entirely automatic score.
 
-Wait for **Saved** before refreshing. **My progress** lists unfinished and submitted attempts, lesson links, observed performance and estimated mastery. Blank objective responses remain in the score denominator. Written responses never count toward that score.
+Wait for **Saved** before refreshing. **My progress** lists unfinished and submitted attempts, lesson links, observed performance and estimated mastery. Blank scored items earn zero points. Written answers count toward the 300-point total when Gemini grading is enabled for that attempt.
 
 The [question bank report](QUESTION_BANK.md) documents coverage, sample questions and review limits. This public repository includes the keys for practice. These are original study exercises and carry no claim of official Workera exam content.
 
