@@ -59,6 +59,8 @@ Test scores are shown out of **300**. All scored items have equal weight. In a f
 
 Gemini runs under the Windows user who starts Adda. Google receives the written response, the question, its rubric and any follow-up answer. Use an authorized account and approved study material. Ordinary startup and the Cloudflare Quick Tunnel demo work without Gemini. If Gemini grading is temporarily unavailable, your answers stay saved and you can retry from the attempt history. The test setup checks whether the CLI is installed. Google sign-in and quota are verified when grading starts.
 
+If grading stalls or fails, run **scripts\\check-gemini.cmd** from the same CMD account. It sends a sample question through the same CLI grading code and reports a connection or sign-in problem. After fixing the issue, reopen the submitted Gemini attempt and retry from Answer review. If you created the test with Gemini grading off, start a new test with the Gemini checkbox selected.
+
 If the CLI is installed in a custom location, set ADDA_GEMINI_ENTRY to the absolute path of the installed Gemini CLI dist/index.js before starting Adda. Use a dedicated CLI profile without custom context or extensions for grading.
 
 ## Test from a phone or another network with Cloudflare

@@ -1,18 +1,31 @@
 import assert from "node:assert/strict";
 import { randomBytes } from "node:crypto";
 import { spawn, execFileSync } from "node:child_process";
-import { readFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
+import { readFileSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { chromium } from "playwright";
 
 const data = resolve("data");
 mkdirSync(data, { recursive: true });
 const dir = mkdtempSync(join(data, "browser-"));
+const geminiFixture = join(dir, "gemini-fixture.mjs");
+writeFileSync(geminiFixture, [
+  'import { readFileSync } from "node:fs";',
+  'const input = readFileSync(0, "utf8");',
+  'const data = JSON.parse(input.split("\\n").at(-1));',
+  'await new Promise((resolve) => setTimeout(resolve, 600));',
+  'const grade = data.follow_up_answer',
+  '  ? { criteria_awarded: [0, 1], feedback: "Complete reasoning.", follow_up: "" }',
+  '  : { criteria_awarded: [0], feedback: "Partially correct.", follow_up: "Which group is eligible?" };',
+  'console.log(JSON.stringify({ response: JSON.stringify(grade) }));',
+].join("\n"));
 const python = process.env.ADDA_TEST_PYTHON || "python";
 const env = {
   ...process.env,
   ADDA_DB: join(dir, "test.sqlite3"),
   ADDA_SECURE_COOKIE: "0",
+  ADDA_GEMINI_GRADING: "1",
+  ADDA_GEMINI_ENTRY: geminiFixture,
 };
 const password = randomBytes(24).toString("base64url");
 const url = "http://127.0.0.1:3107/";
@@ -421,6 +434,35 @@ try {
       ),
     );
   }
+  await page.goto(url + "#test");
+  await page.selectOption("[name=level]", "skill");
+  await page.selectOption("[name=scope]", "3.2.1");
+  await page.selectOption("[name=size]", "5");
+  await page.selectOption("[name=feedback]", "exam");
+  await page.check("[name=gemini]");
+  await button("Start test").click();
+  let wroteAnswer = false;
+  for (let i = 1; i <= 5; i++) {
+    await page.getByText("Question " + i + " of 5", { exact: true }).waitFor();
+    const field = page.getByLabel("Your written answer", { exact: true });
+    if (await field.count()) {
+      await field.fill("Partially correct browser test answer");
+      wroteAnswer = true;
+      break;
+    }
+    if (i < 5) await button("Next").click();
+  }
+  assert.ok(wroteAnswer, "Gemini tests must offer a written question");
+  await button("Submit test").click();
+  await page.getByText("Gemini will check your written answers after submission.").waitFor();
+  await button("Confirm submission").click();
+  await page.getByText("Gemini is checking written answers…", { exact: true }).waitFor();
+  await page.getByText("Which group is eligible?", { exact: true }).waitFor();
+  await page.getByLabel("Your follow-up answer", { exact: true }).fill("The eligible group");
+  await button("Grade follow-up").click();
+  await page.getByRole("heading", { name: "60 / 300", exact: true }).waitFor();
+  await page.getByText("Gemini feedback — Complete reasoning.", { exact: true }).waitFor();
+  console.log("Gemini browser submission and follow-up passed with a local CLI fixture.");
   console.log(
     "Assessment UI passed all six formats, three levels, saved answers, marking and history.",
   );

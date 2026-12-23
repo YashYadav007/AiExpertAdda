@@ -366,7 +366,11 @@ function Results({ a, go, api, csrf, onUpdate, autoGrading }: {
       <h1>{a.points == null ? "Grading pending" : a.points + " / 300"}</h1>
       {autoGrading
         ? <p role="status">Gemini is checking written answers…</p>
-        : a.grading_pending > 0 && <p>Open the pending written answers below to finish grading.</p>}
+        : a.grading_pending > 0
+          ? <p>Open the pending written answers below. Complete any follow-up or retry any answer that still needs grading.</p>
+          : !!a.gemini && !written.some((q) => answered(q.value)) && (
+              <p>Gemini had no written answers to check in this attempt.</p>
+            )}
       <p>Objective score</p>
       <h2>
         {objective.length
@@ -398,7 +402,7 @@ function Results({ a, go, api, csrf, onUpdate, autoGrading }: {
       )}
       <h2>Answer review</h2>
       {a.questions.map((q, i) => (
-        <details key={q.id} open={a.gemini && q.format === "subjective" && answered(q.value) && q.score == null ? true : undefined}>
+        <details key={q.id} open={a.gemini && q.format === "subjective" && answered(q.value) ? true : undefined}>
           <summary>
             {i + 1}. {q.prompt}{" "}
             <b>
@@ -433,13 +437,17 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
     [level, L] = useState("domain"),
     [message, M] = useState(""),
     [busy, B] = useState(false);
-  const [geminiAvailable, setGeminiAvailable] = useState(false);
+  const [geminiStatus, setGeminiStatus] = useState<{ enabled: boolean; reason?: string | null }>();
+  const geminiAvailable = geminiStatus?.enabled ?? false;
   const [includeWritten, setIncludeWritten] = useState(true);
   useEffect(() => {
     if (!id && !historyOnly) {
-      api<{ enabled: boolean }>("attempts/grading")
-        .then((value) => setGeminiAvailable(value.enabled))
-        .catch(() => setGeminiAvailable(false));
+      api<{ enabled: boolean; reason?: string | null }>("attempts/grading")
+        .then(setGeminiStatus)
+        .catch(() => setGeminiStatus({
+          enabled: false,
+          reason: "Couldn't check Gemini availability. Reload the test setup to try again.",
+        }));
     }
   }, [id, historyOnly]);
   const [saved, S] = useState(""),
@@ -462,7 +470,7 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
         .catch((e) => M(e.message));
   }, [historyOnly]);
   useEffect(() => {
-    if (saved !== "Saving…") return;
+    if (saved !== "Saving…" && saved !== "Submitting…") return;
     function warn(e: BeforeUnloadEvent) {
       e.preventDefault();
       e.returnValue = true;
@@ -516,7 +524,7 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
     };
     A(updated);
     if (action !== "save") B(true);
-    S("Saving…");
+    S(action === "submit" ? "Submitting…" : "Saving…");
     const task = chain.current
       .then(async () => {
         if (failed.current) return;
@@ -693,14 +701,19 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
                   onChange={(e) => setIncludeWritten(e.target.checked)} />{" "}
                 Include written questions
               </label>
-              {geminiAvailable && (
+              <div>
                 <label className="check">
-                  <input type="checkbox" name="gemini" disabled={!includeWritten} />{" "}
-                  Count written answers toward the score with Gemini. Your responses and the
-                  relevant question and rubric are sent to Google for grading. Partial credit
-                  can trigger one follow-up after submission.
+                  <input type="checkbox" name="gemini" disabled={!includeWritten || !geminiAvailable} />{" "}
+                  Count written answers toward the score with Gemini
                 </label>
-              )}
+                <small>
+                  {geminiStatus
+                    ? geminiAvailable
+                      ? "Written answers and their rubrics are sent to Google after submission."
+                      : geminiStatus.reason ?? "Gemini grading is unavailable on this server."
+                    : "Checking Gemini availability…"}
+                </small>
+              </div>
             </div>
             <button className="primary" disabled={busy}>
               Start test
@@ -752,6 +765,9 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
             </button>
           </div>
           <h2>{q.prompt}</h2>
+          {q.format === "subjective" && (
+            <p>{a.gemini ? "Gemini checks this written answer after you submit the test." : "This written question is for self-review."}</p>
+          )}
           <Graph q={q} />
           <fieldset disabled={busy || q.checked} key={q.id}>
             <Answer q={q} change={(value) => save({ value }, a.cursor)} />
@@ -800,6 +816,7 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
               Submit test
             </button>
           </div>
+          {saved === "Submitting…" && <p role="status">Submitting your test…</p>}
           {confirm && (
             <div
               className="confirmation"
@@ -810,6 +827,13 @@ export function Assessment({ api, csrf, go, id, historyOnly }: Props) {
                 {a.questions.filter((x) => !answered(x.value)).length}{" "}
                 unanswered · {a.questions.filter((x) => x.flagged).length}{" "}
                 flagged. Submission locks all answers.
+              </p>
+              <p>
+                {a.gemini
+                  ? a.questions.some((q) => q.format === "subjective" && answered(q.value))
+                    ? "Gemini will check your written answers after submission."
+                    : "There are no written answers for Gemini to check."
+                  : "Gemini grading is off for this attempt."}
               </p>
               <button autoFocus onClick={() => C(false)}>
                 Keep working

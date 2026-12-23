@@ -132,6 +132,8 @@ def select(db,uid,config):
             misses[concept_key] += 1 - row['score']
     adaptive_ready = config.mode == 'adaptive' and sum(skill_count.values()) >= 5
     weak = {skill for skill in skill_count if skill_count[skill] > right[skill]}
+    if config.gemini and not any(q['format'] == 'subjective' for q in pool):
+        raise HTTPException(409, 'No written questions are available in this scope.')
     chosen=[]
     used=Counter()
     types=Counter()
@@ -156,8 +158,11 @@ def select(db,uid,config):
         return (revision, -used[skill],-domains[skill[0]], not seen[key], -types[fmt],-topics[concept_key],
                 adaptive, -seen[key], -last.get(key,0),-formats[fmt],
                 config.level=='skill' and not has_plot and 'plot' in q['payload'],ties[key])
-    for _ in range(config.size):
-        q=max(pool,key=priority)
+    for position in range(config.size):
+        candidates = pool
+        if config.gemini and position == config.size - 1 and not types['subjective']:
+            candidates = (q for q in pool if q['format'] == 'subjective')
+        q = max(candidates, key=priority)
         pool.remove(q)
         chosen.append(q)
         has_plot |= 'plot' in q['payload']
@@ -181,7 +186,7 @@ def detail(db,uid,aid):
     earned = total = pending = 0
     for row in db.execute('SELECT * FROM responses WHERE attempt_id=? ORDER BY position',(aid,)):
         q=json.loads(row['snapshot'])
-        item={k:q[k] for k in ('id','format','prompt','payload')}
+        item={k:q[k] for k in ('id','skill','format','prompt','payload')}
         item.update(value=json.loads(row['answer_json'] or 'null'),flagged=bool(row['flagged']),checked=bool(row['checked']))
         written = q['format'] == 'subjective'
         review = json.loads(row['gemini_review']) if row['gemini_review'] else None
@@ -204,7 +209,8 @@ def router(identity):
 
     @routes.get('/grading')
     def grading_status(user=Depends(identity)):
-        return {"enabled": gemini_grading.configured()}
+        reason = gemini_grading.unavailable_reason()
+        return {"enabled": reason is None, "reason": reason}
 
     @routes.get('')
     def history(user=Depends(identity)):
@@ -291,7 +297,7 @@ def router(identity):
                 review['skipped'] = True
             else:
                 if not gemini_grading.configured():
-                    raise HTTPException(503, 'Start the app with Gemini grading enabled to continue.')
+                    raise HTTPException(503, gemini_grading.unavailable_reason() or 'Gemini grading is unavailable.')
                 reply = body.reply.strip() if body.action == 'reply' else None
                 if body.action == 'reply' and not reply:
                     raise HTTPException(422, 'Enter your follow-up answer or choose skip.')

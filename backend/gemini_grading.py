@@ -5,7 +5,6 @@ import shutil
 import subprocess
 import tempfile
 from pathlib import Path
-from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
@@ -41,14 +40,33 @@ def command():
     return [node, str(entry), "--approval-mode", "plan", "--output-format", "json"]
 
 
-def configured():
+def unavailable_reason():
     if os.getenv("ADDA_GEMINI_GRADING") != "1":
-        return False
+        return "Gemini grading is off. Start the local app with scripts\\start-gemini.cmd."
     try:
         command()
-    except GradingError:
-        return False
-    return True
+    except GradingError as exc:
+        return str(exc)
+    return None
+
+
+def configured():
+    return unavailable_reason() is None
+
+
+def cli_failure(exc):
+    output = ((exc.stderr or "") + (exc.stdout or "")).lower()
+    if any(signal in output for signal in ("quota", "429", "resource_exhausted", "rate limit")):
+        return "Gemini's quota or rate limit was reached. Retry from Answer review after the limit resets."
+    if any(signal in output for signal in (
+        "auth", "sign in", "login", "credentials", "401", "api key"
+    )):
+        return "Gemini CLI needs sign-in. Run gemini in CMD with the Windows account running Adda, then retry."
+    if any(signal in output for signal in ("enotfound", "econnrefused", "econnreset", "fetch failed", "certificate")):
+        return "Gemini CLI could not reach Google. Check your network or proxy, then retry."
+    if "unknown argument" in output or "invalid values" in output:
+        return "Gemini CLI rejected its startup options. Update it with scripts\\gemini-setup.cmd, then retry."
+    return f"Gemini CLI exited with code {exc.returncode}. Check sign-in and the CLI version, then retry."
 
 
 def grade(question, answer, follow_up=None, reply=None):
@@ -83,8 +101,12 @@ def grade(question, answer, follow_up=None, reply=None):
                 cwd=path, env=env, input=instruction + "\n" + json.dumps(data, ensure_ascii=False),
                 encoding="utf-8", capture_output=True, timeout=90, check=True,
             )
-        except (OSError, UnicodeError, subprocess.SubprocessError) as exc:
-            raise GradingError("Gemini CLI could not grade the answer. Check sign-in, network or quota, then retry.") from exc
+        except subprocess.TimeoutExpired as exc:
+            raise GradingError("Gemini took over 90 seconds to respond. Your answer is saved. Retry from Answer review.") from exc
+        except subprocess.CalledProcessError as exc:
+            raise GradingError(cli_failure(exc)) from exc
+        except (OSError, UnicodeError) as exc:
+            raise GradingError("Gemini CLI could not start or return UTF-8 output. Run scripts\\check-gemini.cmd.") from exc
     try:
         envelope = json.loads(result.stdout)
         payload = envelope["response"].strip()
@@ -103,3 +125,23 @@ def grade(question, answer, follow_up=None, reply=None):
     if 0 < score < 1 and follow_up is None and not prompt:
         prompt = "Can you complete the reasoning for your answer to this question?"
     return score, parsed.feedback.strip(), prompt
+
+
+def check_connection():
+    sample = {
+        "prompt": "What is the mean of 2 and 4?",
+        "answer": "3",
+        "rubric": {"criteria": ["The answer gives the mean of 3."]},
+    }
+    print("Checking Gemini CLI with a sample question. This can take up to 90 seconds.", flush=True)
+    try:
+        score, _, _ = grade(sample, "3")
+    except GradingError as exc:
+        raise SystemExit(str(exc)) from None
+    if score != 1:
+        raise SystemExit("Gemini responded, but its sample grade did not match the expected result.")
+    print("Gemini CLI connected and graded the sample successfully.")
+
+
+if __name__ == "__main__":
+    check_connection()
