@@ -84,19 +84,54 @@ def configured():
 
 
 def cli_failure(exc):
-    output = ((exc.stderr or "") + (exc.stdout or "")).lower()
-    if any(signal in output for signal in ("quota", "429", "resource_exhausted", "rate limit")):
-        return "Gemini's quota or rate limit was reached. Retry from Answer review after the limit resets."
-    if any(signal in output for signal in (
-        "auth", "sign in", "login", "credentials", "401", "api key"
+    # Gemini JSON mode reports the error separately from diagnostic logs and model text.
+    stdout = exc.stdout or ""
+    stderr = exc.stderr or ""
+    provider_code = None
+    try:
+        error = json.loads(stdout).get("error", {})
+        if isinstance(error, dict):
+            provider_code = error.get("code")
+            message = error.get("message")
+            if isinstance(message, str) and message:
+                stdout, stderr = message, ""
+    except (ValueError, AttributeError):
+        pass
+
+    output = (stderr + " " + stdout).lower()
+    if provider_code in (429, "429") or any(signal in output for signal in (
+        "quota exceeded", "quota or rate limit", "resource_exhausted", "rate limit",
+        "exhausted your capacity", "too many requests",
     )):
-        return "Gemini CLI needs sign-in. Run gemini in CMD with the Windows account running Adda, then retry."
-    if any(signal in output for signal in ("enotfound", "econnrefused", "econnreset", "fetch failed", "certificate")):
+        return "Gemini's quota or rate limit was reached. Retry from Answer review after the limit resets."
+    if "google_cloud_project" in output or "google_cloud_project_id" in output:
+        return (
+            "This Gemini account requires a Google Cloud project. Ask your organization "
+            "which project to use and set GOOGLE_CLOUD_PROJECT in the CMD window that starts Adda."
+        )
+    if any(signal in output for signal in (
+        "enotfound", "econnrefused", "econnreset", "fetch failed", "certificate", "etimedout",
+    )):
         return "Gemini CLI could not reach Google. Check your network or proxy, then retry."
     if "unknown argument" in output or "invalid values" in output:
         return "Gemini CLI rejected its startup options. Update it with scripts\\gemini-setup.cmd, then retry."
-    return f"Gemini CLI exited with code {exc.returncode}. Check sign-in and the CLI version, then retry."
-
+    if provider_code in (403, "403") or any(signal in output for signal in (
+        "permission_denied", "access denied", "not authorized", "not eligible",
+    )):
+        return "Google denied access. Check that your Gemini account or Cloud project has permission to use this model."
+    if "please set an auth method" in output or "no authentication is configured" in output:
+        return (
+            "Gemini has no sign-in configured for this Windows user. Run gemini in this "
+            "CMD window, finish sign-in, then type /quit and rerun the check."
+        )
+    if provider_code in (41, "41", 401, "401") or exc.returncode == 41 or any(signal in output for signal in (
+        "invalid_grant", "invalid credentials", "authentication required", "unauthenticated",
+    )):
+        return (
+            "Gemini could not authenticate in background mode. Run "
+            'gemini -p "Reply only OK" in this CMD window to see Google’s sign-in error.'
+        )
+    return f"Gemini CLI exited with code {exc.returncode}. Check scripts\\check-gemini.cmd and the CLI version."
 
 def grade(question, answer, follow_up=None, reply=None):
     rubric = question["rubric"]
@@ -157,6 +192,9 @@ def grade(question, answer, follow_up=None, reply=None):
 
 
 def check_connection():
+    # Use the app's environment loading so the check and server use the same settings.
+    from . import storage  # noqa: F401
+
     sample = {
         "prompt": "What is the mean of 2 and 4?",
         "answer": "3",
