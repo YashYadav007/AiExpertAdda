@@ -61,7 +61,7 @@ Gemini runs under the Windows user who starts Adda. Google receives the written 
 
 If grading stalls or fails, run **scripts\\check-gemini.cmd** from the same CMD account. It sends a sample question through the same CLI grading code and reports a connection or sign-in problem. After fixing the issue, reopen the submitted Gemini attempt and retry from Answer review. If you created the test with Gemini grading off, start a new test with the Gemini checkbox selected.
 
-If the CLI is installed in a custom location, set ADDA_GEMINI_ENTRY to the absolute path of the installed Gemini CLI dist/index.js before starting Adda. Use a dedicated CLI profile without custom context or extensions for grading.
+Adda detects the entry point from the installed Gemini CLI package. If you previously set ADDA_GEMINI_ENTRY to an old path, clear it with `set ADDA_GEMINI_ENTRY=` in CMD and remove any stale setting from .env. For custom installations, the optional override should point to the absolute JavaScript path listed under bin.gemini in the installed package.json. Use a dedicated CLI profile without custom context or extensions for grading.
 
 ## Test from a phone or another network with Cloudflare
 

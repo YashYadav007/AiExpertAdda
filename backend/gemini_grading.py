@@ -20,25 +20,54 @@ class Grade(BaseModel):
     follow_up: str = Field(max_length=500)
 
 
+def npm_entry(directory):
+    package = (directory / "node_modules" / "@google" / "gemini-cli").resolve()
+    try:
+        metadata = json.loads((package / "package.json").read_text(encoding="utf-8-sig"))
+        if not isinstance(metadata, dict):
+            return None
+        executable = metadata.get("bin")
+        if isinstance(executable, dict):
+            executable = executable.get("gemini")
+        if isinstance(executable, str) and executable:
+            entry = (package / executable).resolve()
+            if entry.is_relative_to(package) and entry.is_file():
+                return entry
+    except (OSError, ValueError, RuntimeError):
+        pass
+    return None
+
+
 def command():
     node = shutil.which("node")
     if not node:
         raise GradingError("Node.js was not found. Install it and restart AI Expert Adda.")
     override = os.getenv("ADDA_GEMINI_ENTRY")
-    cli = shutil.which("gemini")
     if override:
-        entry = Path(override).resolve()
-    elif cli:
-        candidate = Path(cli).resolve()
-        entry = candidate if candidate.suffix == ".js" else (
-            candidate.parent / "node_modules/@google/gemini-cli/dist/index.js"
-        )
+        entry = Path(override).expanduser()
+        if not entry.is_absolute() or not entry.is_file():
+            raise GradingError(
+                "ADDA_GEMINI_ENTRY does not point to an absolute CLI file. "
+                "Clear the override in CMD or .env to use automatic detection."
+            )
     else:
-        raise GradingError("Gemini CLI was not found. Install it and restart AI Expert Adda.")
-    if not entry.is_file():
-        raise GradingError("Gemini CLI entry was not found. Set ADDA_GEMINI_ENTRY to its absolute dist/index.js path.")
-    return [node, str(entry), "--approval-mode", "plan", "--output-format", "json"]
-
+        cli = shutil.which("gemini")
+        if not cli:
+            raise GradingError("Gemini CLI was not found. Run scripts\\gemini-setup.cmd and reopen CMD.")
+        launcher = Path(cli)
+        resolved = launcher.resolve()
+        if resolved.suffix.lower() in {".js", ".mjs", ".cjs"} and resolved.is_file():
+            entry = resolved
+        else:
+            entry = npm_entry(launcher.parent)
+            if entry is None and resolved.parent != launcher.parent:
+                entry = npm_entry(resolved.parent)
+            if entry is None:
+                raise GradingError(
+                    "Gemini's npm package entry point could not be found. "
+                    "Run scripts\\gemini-setup.cmd, then reopen CMD and retry."
+                )
+    return [node, str(entry.resolve()), "--approval-mode", "plan", "--output-format", "json"]
 
 def unavailable_reason():
     if os.getenv("ADDA_GEMINI_GRADING") != "1":
